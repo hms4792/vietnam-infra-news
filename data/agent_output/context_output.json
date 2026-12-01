@@ -1,89 +1,17 @@
 {
-  "generated_at": "2026-11-28 08:59",
+  "generated_at": "2026-11-30 23:58",
   "model": "claude-haiku-4-5-20251001",
-  "total_articles": 84,
+  "total_articles": 86,
   "haiku_used": 9,
   "stage_summary": {
-    "PLANNING": 40,
+    "PLANNING": 42,
     "TENDERING": 11,
-    "CONSTRUCTION": 17,
-    "COMPLETION": 7,
-    "OPERATION": 8,
+    "CONSTRUCTION": 20,
+    "COMPLETION": 5,
+    "OPERATION": 7,
     "UNKNOWN": 1
   },
   "articles": [
-    {
-      "date": "2026-11-21",
-      "province": "",
-      "sector": "General",
-      "title_ko": "아파트 내 잘못된 장소에 쓰레기를 버리는 경우 최대 1백만 VND의 벌금이 부과될 수 있습니다.",
-      "title_en": "Throwing trash in the wrong place in the apartment can be fined up to 1 million VND",
-      "summary_ko": "베트남의 아파트에서 규정된 장소가 아닌 곳에 쓰레기를 버리는 행위에 대해 최대 100만 동의 벌금이 부과될 수 있다는 내용의 기사입니다. 주거지역의 올바른 쓰레기 처리를 강제하기 위한 환경 규제 정책입니다.",
-      "summary_en": "In order to strengthen discipline in environmental protection, Decree 412/2026/ND-CP stipulates fines from 500,000 VND to 1 million VND for the act of throwing, disposing of trash or dumping wastewater in the wrong place in an apartment complex. Notably, many violations related to environmental permits are also subject to higher penalties, with fines reaching up to billions of dong.",
-      "source": "Moi truong & Cuoc song",
-      "url": "https://moitruong.net.vn/vut-rac-sai-noi-quy-dinh-tai-chung-cu-co-the-bi-phat-den-1-trieu-dong-104557.html",
-      "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-SWM-NATIONAL-2030",
-      "plan_id": "VN-SWM-NATIONAL-2030",
-      "rule_stage": "PLANNING",
-      "rule_conf": 1.0,
-      "stage": "PLANNING",
-      "confidence": 1.0,
-      "milestone": "정책·법령 발표",
-      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
-      "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 1.00)",
-      "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
-    },
-    {
-      "date": "2026-11-21",
-      "province": "",
-      "sector": "Solid Waste",
-      "title_ko": "전자제품 폐기물 4배 이상 증가, 자발적인 해체 지점으로 인한 오염 위험",
-      "title_en": "Electronic waste has increased more than 4 times, the risk of pollution from spontaneous dismantling points",
-      "summary_ko": "베트남에서 발생하는 전자 폐기물의 양은 8년 만에 4배 이상 증가해 2022년까지 약 516,000톤에 달합니다. 그러나 공식 수거 및 재활용 네트워크는 여전히 요구 사항을 충족하지 못하여 많은 오래된 장치가 자발적인 구매 및 해체 경로로 들어가 잠재적으로 오염 물질을 확산시키고 환경 불안을 야기합니다.",
-      "summary_en": "The amount of electronic waste generated in Vietnam has increased more than 4 times within 8 years, to about 516,000 tons by 2022. However, the official collection and recycling network still does not meet requirements, causing many old devices to go into spontaneous purchasing and dismantling channels, potentially spreading pollutants and causing environmental insecurity.",
-      "source": "Moi truong & Cuoc song",
-      "url": "https://moitruong.net.vn/rac-thai-dien-tu-tang-gap-hon-4-lan-nguy-co-o-nhiem-tu-nhung-diem-thao-do-tu-phat-104519.html",
-      "ctx_grade": "MEDIUM",
-      "ctx_plans": "",
-      "plan_id": "VN-SWM-NATIONAL-2030",
-      "rule_stage": "TENDERING",
-      "rule_conf": 1.0,
-      "stage": "TENDERING",
-      "confidence": 1.0,
-      "milestone": "입찰·계약 진행",
-      "next_watch": "낙찰자 선정 및 계약 서명 일정 확인",
-      "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 1.00)",
-      "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
-    },
-    {
-      "date": "2026-11-22",
-      "province": "",
-      "sector": "Solid Waste",
-      "title_ko": "수십 년 동안 오염된 쓰레기로 가득 차 있던 Nhue 강은 75조 VND 규모의 대규모 프로젝트 덕분에 부활할 기회를 맞이했습니다.",
-      "title_en": "Nhue River, filled with polluted trash for decades, faces a chance to revive thanks to a major project worth VND 75,000 billion.",
-      "summary_ko": "①누에 강 복구 프로젝트 ②총사업비 7만5천억 동(약 3,750억 원) ③계획 단계 ④하노이시 정부, 환경부 ⑤사업 추진 중. 오염된 누에 강(하노이 구간 61.5km)을 되살리기 위한 대규모 환경정화 프로젝트. 수십 년간 산업폐기물과 미처리 하수로 오염된 강을 복원하여 지역 주민 건강 위협 해소 목표",
-      "summary_en": "For decades, the once clear Nhue River has turned into a \"dead river\" because of garbage and polluted wastewater. With a mega renovation project worth more than 75,000 billion VND just started, the people of the Capital are hoping for a new look for their hometown river.",
-      "source": "thanhnien_vn",
-      "url": "https://thanhnien.vn/song-nhue-ngap-rac-o-nhiem-hang-thap-ky-dung-truoc-co-hoi-hoi-sinh-nho-dai-du-an-75000-ti-dong-185261121223621639.htm",
-      "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-SWM-NATIONAL-2030",
-      "plan_id": "VN-SWM-NATIONAL-2030",
-      "rule_stage": "PLANNING",
-      "rule_conf": 1.0,
-      "stage": "PLANNING",
-      "confidence": 1.0,
-      "milestone": "정책·법령 발표",
-      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
-      "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 1.00)",
-      "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
-    },
     {
       "date": "2026-11-23",
       "province": "Ho Chi Minh City",
@@ -106,7 +34,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-23",
@@ -130,7 +58,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-24",
@@ -154,7 +82,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-24",
@@ -178,7 +106,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-25",
@@ -202,7 +130,79 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
+    },
+    {
+      "date": "2026-11-25",
+      "province": "",
+      "sector": "Solid Waste",
+      "title_ko": "석탄재: 오염 위험을 통제하기 위한 투명성",
+      "title_en": "Fly ash from waste-to-energy plants: Transparency to control the risk of pollution",
+      "summary_ko": "①사업명: 폐기물-에너지 발전소 소각재(Fly ash) 관리 ②규모: 구체적 수치 미명시 ③단계: 계획/정책단계 ④기관: 베트남 정부(환경부), 지역 당국 ⑤일정: VN-SWM-NATIONAL-2030 마스터플랜에 따른 투명성 강화 및 오염 위험 제어 추진 중",
+      "summary_en": "Hanoi is facing pressure to treat the large amount of fly ash generated by waste-to-energy plants, of which the Soc Son Waste-to-Energy Plant alone has accumulated more than 91,000 tons. Finding an outlet for this type of waste is an urgent need, but more importantly, it is necessary to strictly control the risk of pollution and ensure data transparency.",
+      "source": "cand_vn",
+      "url": "https://cand.vn/tro-bay-dien-rac-minh-bach-de-kiem-soat-nguy-co-o-nhiem-post828666.html",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "VN-SWM-NATIONAL-2030",
+      "plan_id": "VN-SWM-NATIONAL-2030",
+      "rule_stage": "PLANNING",
+      "rule_conf": 1.0,
+      "stage": "PLANNING",
+      "confidence": 1.0,
+      "milestone": "정책·법령 발표",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-11-30 23:58"
+    },
+    {
+      "date": "2026-11-26",
+      "province": "",
+      "sector": "General",
+      "title_ko": "Gia Lai는 2개의 폐기물 처리 및 재활용 공장을 건설하기 위해 1,970억 VND 이상을 투자했습니다.",
+      "title_en": "Gia Lai invested more than 197 billion VND to build two waste treatment and recycling plants",
+      "summary_ko": "베트남 자라이성이 폐기물 처리 및 재활용 시설 건설에 197억 동(약 1천만 달러)을 투자한다. 두 개의 폐기물 처리 공장을 건설하여 지역 환경 개선과 순환경제 발전을 추진한다.",
+      "summary_en": "With a total investment of more than 197.5 billion VND, two domestic solid waste treatment and construction waste recycling plants in Gao commune, Gia Lai province are expected to improve waste treatment capacity, limit illegal dumping and promote local circular economy.",
+      "source": "Moi truong & Cuoc song",
+      "url": "https://moitruong.net.vn/gia-lai-dau-tu-hon-197-ty-dong-xay-dung-hai-nha-may-xu-ly-tai-che-chat-thai-104701.html",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "VN-SWM-NATIONAL-2030",
+      "plan_id": "VN-SWM-NATIONAL-2030",
+      "rule_stage": "CONSTRUCTION",
+      "rule_conf": 1.0,
+      "stage": "CONSTRUCTION",
+      "confidence": 1.0,
+      "milestone": "착공·건설 진행 중",
+      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-11-30 23:58"
+    },
+    {
+      "date": "2026-11-28",
+      "province": "",
+      "sector": "Solid Waste",
+      "title_ko": "지역에서는 가정용 고형 폐기물을 적극적으로 분류합니다.",
+      "title_en": "Localities proactively classify household solid waste",
+      "summary_ko": "가정용 고형 폐기물에 대한 압력이 증가함에 따라 환경 보호법의 여러 조항을 개정 및 보완하는 법률에서는 분류 강화, 재사용 우선 순위, 재활용 및 매립 처리해야 하는 폐기물 양의 감소를 요구합니다. 지방 인민위원회는 정부가 규정한 로드맵을 기반으로 구현을 조직하고 현지 기술 인프라 조건을 준수할 것입니다.",
+      "summary_en": "Faced with increasing pressure on domestic solid waste, the Law amending and supplementing a number of articles of the Law on Environmental Protection requires strengthening classification, prioritizing reuse, recycling and reducing the amount of waste that must be treated by landfilling. The Provincial People's Committee will base on the roadmap prescribed by the Government to organize implementation, ensuring compliance with local technical infrastructure conditions.",
+      "source": "Moi truong & Cuoc song",
+      "url": "https://moitruong.net.vn/dia-phuong-chu-dong-lo-trinh-phan-loai-chat-thai-ran-sinh-hoat-104791.html",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "",
+      "plan_id": "VN-SWM-NATIONAL-2030",
+      "rule_stage": "PLANNING",
+      "rule_conf": 0.849,
+      "stage": "PLANNING",
+      "confidence": 0.849,
+      "milestone": "정책·법령 발표",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 0.85)",
+      "haiku_used": false,
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-23",
@@ -226,7 +226,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-23",
@@ -250,7 +250,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-23",
@@ -274,7 +274,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.84)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-27",
@@ -298,7 +298,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-28",
@@ -322,7 +322,31 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.67)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
+    },
+    {
+      "date": "2026-11-30",
+      "province": "Lao Cai",
+      "sector": "Water Supply/Drainage",
+      "title_ko": "라오까이 지속 가능한 도시 및 인프라 개발 프로젝트",
+      "title_en": "Lao Cai Sustainable Urban and Infrastructure Development Project",
+      "summary_ko": "ADB의 2026년 잠정 국가 프로그램의 일환으로, 이 제안된 프로젝트는 라오까이 성의 지속가능한 도시 및 인프라 개발 이니셔티브를 위한 7,500만 달러 규모의 대출을 포함합니다.",
+      "summary_en": "As part of ADB's 2026 Indicative Country Program, this proposed project involves a $75.0 million loan for sustainable urban and infrastructure development initiatives in Lao Cai Province.",
+      "source": "Asian Development Bank (Indicative Country Program)",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeS1xo5laOKYpyUbaPpV8GenatxgPsieajM0Ss6HwZVIdoXA8kui5UG7m5z1ZcAx9uFT5Oaoyuu1knS28bjYI9HjHd4N3GrEfIWQ4MhFvbOzgQDzt3gLRZQ-4Ltfz9ZxohyVZeeoGXyB9rJMvBzcDqjnLuiR8bBEz2AnYWVCZ54zbTFwA278anq5mAmR5Y1nMmmjHyuwNmWuQ",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "",
+      "plan_id": "VN-WAT-RESOURCES",
+      "rule_stage": "CONSTRUCTION",
+      "rule_conf": 1.0,
+      "stage": "CONSTRUCTION",
+      "confidence": 1.0,
+      "milestone": "착공·건설 진행 중",
+      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-23",
@@ -346,7 +370,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-23",
@@ -370,7 +394,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-23",
@@ -394,7 +418,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.84)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-25",
@@ -418,7 +442,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-27",
@@ -442,7 +466,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-27",
@@ -466,7 +490,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-27",
@@ -490,31 +514,31 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
-      "date": "2026-11-21",
-      "province": "Hanoi",
-      "sector": "Waste Water",
-      "title_ko": "하노이에 Yen Xa 폐수처리장 가동",
-      "title_en": "Yen Xa Wastewater Treatment Plant commissioned in Hanoi",
-      "summary_ko": "접근 불가",
-      "summary_en": "Hanoi's Yen Xa Wastewater Treatment Plant, designed for 270,000 m³/day, was commissioned in 2025.",
-      "source": "IWA Publishing",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMjmYSkxeQUcE08Ldmip6YzIjN5-bZDY0XfCdNGCsHApoyvoiQ1ae6_2n413u_G47itmmKMH4reDRTYe6IdRB6umyPf1minSexxgK6tvGAavOEUxoaXTkQ9jDhh52DpcypOmr3Nj9PsnzOLnWndEUerj3_M8IsSLm1Jgf-6S2jUcbuOVRr7ssxLCj2z0_ox8m_j3iK3-V7c-TD8S3lKKM=",
-      "ctx_grade": "LOW",
+      "date": "2026-11-30",
+      "province": "Lao Cai",
+      "sector": "Water Supply/Drainage",
+      "title_ko": "라오까이 지속 가능한 도시 및 인프라 개발 프로젝트",
+      "title_en": "Lao Cai Sustainable Urban and Infrastructure Development Project",
+      "summary_ko": "ADB의 2026년 잠정 국가 프로그램의 일환으로, 이 제안된 프로젝트는 라오까이 성의 지속가능한 도시 및 인프라 개발 이니셔티브를 위한 7,500만 달러 규모의 대출을 포함합니다.",
+      "summary_en": "As part of ADB's 2026 Indicative Country Program, this proposed project involves a $75.0 million loan for sustainable urban and infrastructure development initiatives in Lao Cai Province.",
+      "source": "Asian Development Bank (Indicative Country Program)",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeS1xo5laOKYpyUbaPpV8GenatxgPsieajM0Ss6HwZVIdoXA8kui5UG7m5z1ZcAx9uFT5Oaoyuu1knS28bjYI9HjHd4N3GrEfIWQ4MhFvbOzgQDzt3gLRZQ-4Ltfz9ZxohyVZeeoGXyB9rJMvBzcDqjnLuiR8bBEz2AnYWVCZ54zbTFwA278anq5mAmR5Y1nMmmjHyuwNmWuQ",
+      "ctx_grade": "MEDIUM",
       "ctx_plans": "",
-      "plan_id": "VN-WW-2030",
-      "rule_stage": "COMPLETION",
-      "rule_conf": 0.9,
-      "stage": "COMPLETION",
-      "confidence": 0.9,
-      "milestone": "준공·운영 개시",
-      "next_watch": "상업운전 성과 지표 (처리량·발전량) 첫 보고",
+      "plan_id": "VN-WAT-URBAN",
+      "rule_stage": "CONSTRUCTION",
+      "rule_conf": 1.0,
+      "stage": "CONSTRUCTION",
+      "confidence": 1.0,
+      "milestone": "착공·건설 진행 중",
+      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
       "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 0.90)",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-23",
@@ -538,7 +562,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.87)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-24",
@@ -562,7 +586,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-25",
@@ -586,7 +610,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.78)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-26",
@@ -610,7 +634,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.99)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-27",
@@ -629,12 +653,12 @@
       "rule_conf": 0.545,
       "stage": "COMPLETION",
       "confidence": 0.95,
-      "milestone": "66.5ha 산업단지 준공 완료",
-      "next_watch": "2024년 운영 개시 후 입주기업 유치 및 가동률 모니터링",
-      "insight": "흥옌성 주요 산업거점으로 청정·첨단산업 유치 본격화. 50년 장기 운영 계약으로 안정적 수익창출 가능성 높음",
-      "stage_reason": "준공 완료 단계, 2026년 기준 운영 초기 단계",
+      "milestone": "스타비안 흥옌 산업단지 준공 완료",
+      "next_watch": "2024년부터 시작된 50년 운영 체제의 입주 기업 유치 현황",
+      "insight": "66.5ha 규모의 준공된 산업단지로 전력·용수·폐수처리 등 기반시설 완비. 청정·첨단산업 입주로 가동률 제고 필요",
+      "stage_reason": "기사에서 '준공' 명시, 기반시설 완성 상태 확인",
       "haiku_used": true,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-28",
@@ -658,20 +682,44 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
-      "date": "None",
+      "date": "2026-11-29",
       "province": "",
       "sector": "Waste Water",
-      "title_ko": "None",
-      "title_en": "Hanoi Yen Xa WWTP begins trial operation — milestone for To Lich river cleanup",
-      "summary_ko": "",
-      "summary_en": "",
-      "source": "Unknown",
-      "url": "",
+      "title_ko": "메콩강 협력에서 베트남의 역할: 전략적 연결에서 공유 번영까지",
+      "title_en": "Vietnam’s role in Mekong cooperation: From strategic connectivity to shared prosperity",
+      "summary_ko": "메콩강 소지역 국가들이 세계 경제의 심오한 변화, 지정학적 경쟁 심화, 환경적 압박 증가에 따라 지역 협력 강화가 점점 더 중요해지고 있습니다. 제12차 캄보디아-라오스-미얀마-베트남(CLMV) 정상회담과 제11차 Ay",
+      "summary_en": "As countries in the Mekong subregion navigate profound changes in the global economy, intensifying geopolitical competition and mounting environmental pressures, strengthening regional cooperation has become increasingly important. The 12th Cambodia-Laos-Myanmar-Vietnam (CLMV) Summit and the 11th Ay",
+      "source": "vietnamplus",
+      "url": "https://en.vietnamplus.vn/vietnams-role-in-mekong-cooperation-from-strategic-connectivity-to-shared-prosperity-post356245.vnp",
       "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-WW-2030",
+      "ctx_plans": "",
+      "plan_id": "VN-WW-2030",
+      "rule_stage": "TENDERING",
+      "rule_conf": 0.905,
+      "stage": "TENDERING",
+      "confidence": 0.905,
+      "milestone": "입찰·계약 진행",
+      "next_watch": "낙찰자 선정 및 계약 서명 일정 확인",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 0.91)",
+      "haiku_used": false,
+      "analyzed_at": "2026-11-30 23:58"
+    },
+    {
+      "date": "2026-11-30",
+      "province": "",
+      "sector": "Waste Water",
+      "title_ko": "하노이는 배수 및 폐수 처리 서비스에 대한 가격을 책정합니다(제10과): 법적 규정 및 국민 권리 준수를 보장해야 합니다.",
+      "title_en": "Hanoi sets prices for drainage and wastewater treatment services (Lesson 10): Need to ensure compliance with legal regulations and people's rights",
+      "summary_ko": "하노이는 2027년부터 적용될 것으로 예상되는 로드맵과 함께 배수 및 폐수 처리 서비스에 대한 가격을 발행하기 위한 결정 초안에 대한 협의를 조직하고 있습니다. 가격 메커니즘 구축은 도시 배수 시스템의 관리, 운영 및 유지 관리를 위한 재정 자원을 창출하는 것을 목표로 할 뿐만 아니라 법적 근거, 가격 책정 방법, 사람과 기업의 권리와 이익과 관련된 많은 문제를 제기합니다.",
+      "summary_en": "Hanoi is organizing a consultation on the draft decision to issue prices for drainage and wastewater treatment services, with an expected roadmap for application from 2027. Building a price mechanism not only aims to create financial resources for the management, operation and maintenance of urban drainage systems, but also raises many issues related to the legal basis, pricing methods as well as the rights and interests of people and businesses.",
+      "source": "Moi truong & Cuoc song",
+      "url": "https://moitruong.net.vn/ha-noi-xay-dung-gia-dich-vu-thoat-nuoc-va-xu-ly-nuoc-thai-bai-10-can-bao-dam-dung-quy-dinh-phap-luat-va-quyen-loi-nguoi-dan-104824.html",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "",
       "plan_id": "VN-WW-2030",
       "rule_stage": "PLANNING",
       "rule_conf": 1.0,
@@ -682,7 +730,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-23",
@@ -706,7 +754,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-24",
@@ -723,14 +771,14 @@
       "plan_id": "VN-ENV-IND-1894",
       "rule_stage": "UNKNOWN",
       "rule_conf": 0.0,
-      "stage": "OPERATION",
-      "confidence": 0.7,
-      "milestone": "나푸 만 침출수 긴급 처리 착수",
-      "next_watch": "카인호아성 환경오염 개선 효과 모니터링",
-      "insight": "기존 폐기물 처리시설의 운영 단계에서 환경문제 대응 중. 시설 보완·확충 투자 기회 존재",
-      "stage_reason": "현재 진행 중인 긴급 처리 조치",
+      "stage": "PLANNING",
+      "confidence": 0.6,
+      "milestone": "나푸 만 침출수 긴급 처리 대책 추진",
+      "next_watch": "환경 개선 사업 구체적 추진일정 및 예산 공시",
+      "insight": "베트남 카인호아성의 환경 인프라 개선 필요성 대두. 침출수 처리 사업화 시 수질 개선 및 관광지 보호 가치 있음",
+      "stage_reason": "환경 문제 대응 초기 단계, 구체적 사업 계획 수립 중",
       "haiku_used": true,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-23",
@@ -754,7 +802,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-23",
@@ -774,11 +822,11 @@
       "stage": "OPERATION",
       "confidence": 0.95,
       "milestone": "베트남 석유가스산업 65주년 기념행사 개최",
-      "next_watch": "PVN 및 BSR의 향후 에너지 정책 실행 계획 발표",
-      "insight": "산업 운영 단계에서 국가 에너지 정책 추진 중. 석유가스 프로젝트의 안정적 운영 및 확장 추진 예상",
-      "stage_reason": "운영 중인 산업의 기념행사 개최로 성숙 단계 확인",
+      "next_watch": "PVN·BSR의 에너지 정책 추진 및 산업 확장 계획",
+      "insight": "산업 운영 성숙단계 진입. 국가 에너지 정책 연계로 장기 안정성 확보. 향후 확장·투자 기회 모색 필요",
+      "stage_reason": "기념행사 개최 및 운영중 단계 명시",
       "haiku_used": true,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-23",
@@ -802,7 +850,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.85)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-23",
@@ -826,7 +874,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-24",
@@ -850,7 +898,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.98)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-24",
@@ -874,7 +922,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.67)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-26",
@@ -898,7 +946,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-26",
@@ -922,7 +970,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.69)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-23",
@@ -946,7 +994,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-24",
@@ -970,7 +1018,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-25",
@@ -994,7 +1042,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.73)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-25",
@@ -1018,7 +1066,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.70)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-25",
@@ -1042,7 +1090,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.80)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-25",
@@ -1066,7 +1114,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-25",
@@ -1085,12 +1133,12 @@
       "rule_conf": 0.645,
       "stage": "PLANNING",
       "confidence": 0.95,
-      "milestone": "2050년 전력망 확장 마스터플랜 수립 및 투자액 추정",
-      "next_watch": "2026-2030년 1,349억 달러 투자 배분 세부계획 및 사업별 발주 공고",
-      "insight": "LNG 포함 에너지 다각화 전략 진행 중. 2026-2030년 집중 투자 시기로 대형 발전·송전 프로젝트 입찰 단계 진입 예상",
-      "stage_reason": "부처 차원 거시 계획 수립 단계, 구체적 사업 계약 미체결",
+      "milestone": "2050년 장기 전력망 확장 마스터플랜 수립",
+      "next_watch": "2026-2030년 1,349억 달러 투자 배분 세부 사업 공시",
+      "insight": "LNG, 해상풍력, 원자력 등 대규모 발전 프로젝트 본격화 예상. 송전망 투자(204억 달러)도 동반되며 연쇄 사업 발주 가능성 높음",
+      "stage_reason": "부처 차원의 중장기 투자 계획 발표 단계",
       "haiku_used": true,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-25",
@@ -1108,13 +1156,13 @@
       "rule_stage": "CONSTRUCTION",
       "rule_conf": 0.642,
       "stage": "PLANNING",
-      "confidence": 0.45,
-      "milestone": "전력망 확장 및 해상풍력 투자 계획 수립",
-      "next_watch": "베트남 LNG 발전소 구체적 입찰 공고 및 계약 체결 시기",
-      "insight": "전선·케이블 시장 성장(CAGR 5.32%) 예측은 베트남 전력 인프라 수요 증가를 반영하나, 해당 기사는 LNG 발전소 사업과 직접 연계 정보 부족",
-      "stage_reason": "시장 전망 보도일 뿐 사업별 구체적 진행상황 미기재",
+      "confidence": 0.6,
+      "milestone": "전력망 확장 계획 수립 단계",
+      "next_watch": "베트남 LNG 발전소 구체적 투자 계약 체결 여부",
+      "insight": "전선·케이블 시장 성장 예측(2027-2032년 5.32% CAGR)으로 인프라 수요 증가 전망. 아태지역 38.76% 시장점유율로 베트남 사업 필요성 강화",
+      "stage_reason": "시장 수요 분석 단계, 구체적 착공 근거 부재",
       "haiku_used": true,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-23",
@@ -1138,7 +1186,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-24",
@@ -1162,7 +1210,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-24",
@@ -1186,7 +1234,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.99)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-25",
@@ -1210,7 +1258,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.73)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-25",
@@ -1234,7 +1282,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.70)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-25",
@@ -1258,7 +1306,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-25",
@@ -1282,7 +1330,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.70)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-25",
@@ -1306,7 +1354,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.80)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-23",
@@ -1330,7 +1378,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-23",
@@ -1354,7 +1402,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.89)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-24",
@@ -1378,7 +1426,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-24",
@@ -1402,7 +1450,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.67)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-25",
@@ -1426,7 +1474,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.73)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-25",
@@ -1450,7 +1498,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.70)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-25",
@@ -1474,7 +1522,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.80)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-25",
@@ -1498,7 +1546,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-27",
@@ -1522,7 +1570,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.72)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-27",
@@ -1546,7 +1594,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.87)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-28",
@@ -1570,7 +1618,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-23",
@@ -1594,7 +1642,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-27",
@@ -1618,7 +1666,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-25",
@@ -1637,12 +1685,12 @@
       "rule_conf": 0.607,
       "stage": "OPERATION",
       "confidence": 0.75,
-      "milestone": "2026년 북부·남부 산업단지 공급 확대 단계",
-      "next_watch": "고부가가치 제조업 유치 성과 및 물류 연결성 개선 모니터링",
-      "insight": "북부(하이퐁, 박닌)와 남부(호치민, 동나이, 떠이닝) 산업 용지·공장 공급 확충으로 운영 중이며, 대규모 운송·에너지 프로젝트가 진행 중입니다.",
-      "stage_reason": "이미 착공된 산업단지와 공장이 운영 단계에 있으며, 추가 공급 확대 진행 중",
+      "milestone": "2026년 북부·남부 산업단지 공급 확대 중",
+      "next_watch": "운송·에너지 인프라 완공 시기와 제조업 유치 성과",
+      "insight": "기존 산업단지 운영 중 추가 용지·공장 공급 확대 단계. 고부가가치 제조업 유치를 위한 인프라 투자 진행 중으로 운영 확장 국면",
+      "stage_reason": "2026년 기준 산업단지 공급 확대·운영 중이며, 대규모 인프라 투자 진행",
       "haiku_used": true,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-26",
@@ -1666,7 +1714,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-26",
@@ -1690,7 +1738,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-26",
@@ -1714,7 +1762,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.95)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-27",
@@ -1738,7 +1786,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.79)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-27",
@@ -1762,7 +1810,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-27",
@@ -1786,7 +1834,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-27",
@@ -1810,7 +1858,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-23",
@@ -1830,11 +1878,11 @@
       "stage": "COMPLETION",
       "confidence": 0.95,
       "milestone": "2026년 12월 완공 예정, 동나이성 10km 구간 11월 개통",
-      "next_watch": "12월 전체 구간 완공 및 상업운전 개시 여부 확인",
-      "insight": "22km 확장사업이 최종 단계로 진입. 예정된 일정 준수 여부가 개통 시점 결정. 동나이성 구간 선개통으로 단계적 운영 시작 가능성 높음.",
-      "stage_reason": "준공 단계 진행중, 완공일 2개월 이내로 임박",
+      "next_watch": "12월 최종 준공 및 전체 개통 여부 확인",
+      "insight": "22km 구간 4→10차선 확대로 호찌민-롱탄 교통 혼잡 완화 기대. 총투자액 5.8억 달러 대규모 프로젝트로 2026년 말 완공 임박",
+      "stage_reason": "현재 준공 단계, 부분개통 진행 중",
       "haiku_used": true,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-12-01",
@@ -1853,145 +1901,49 @@
       "rule_conf": 1.0,
       "stage": "OPERATION",
       "confidence": 0.95,
-      "milestone": "2026년12월 상업운영 개시 완료",
-      "next_watch": "공항 운영 안정화 및 도로 순환망 성능 모니터링",
-      "insight": "공항 접근성 개선으로 호치민시 대도시권 항공 수송 허브 역할 본격화. 향후 운영 효율성과 수익성 창출 단계 진입.",
-      "stage_reason": "기사 작성일(2026-12-01) 기준 상업운영 개시 예정 완료",
+      "milestone": "2026년 12월 상업운영 개시",
+      "next_watch": "공항 연결도로 및 순환도로3 운영 안정화",
+      "insight": "롱탄공항 기본 인프라 완성으로 호치민시 대도시권 항공 접근성 개선. 도시개발 및 주변 경제 활성화 기대",
+      "stage_reason": "2026년 12월 상업운영 개시 완료로 OPERATION 진입",
       "haiku_used": true,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
-      "date": "2026-11-21",
-      "province": "",
-      "sector": "Transport",
-      "title_ko": "베트남 최대 공항 롱탄(Long Thanh), 하노이행 항공편 개항",
-      "title_en": "Vietnam's largest airport Long Thanh to open with flights to Hanoi",
-      "summary_ko": "<a href=\"https://e.vnexpress.net/news/news/traffic/vietnam-s-largest-airport-long-thanh-to-open-with-flights-to-hanoi-5147456.html\"><img src=\"https://vcdn1-english.vnecdn.net/2026/11/21/233a6661jpeg179507024617950292- 8016-2517-1795251161.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=Smk5HTUt7xJB8umV6TiLqQ\" /></a><br />베트남항공과 비엣젯항공은 개장일인 12월 24일 롱탄 신공항에서 하노이까지 비행한 뒤 하이퐁, 빈, 공항에 노선을 추가할 계획이다.",
-      "summary_en": "<a href=\"https://e.vnexpress.net/news/news/traffic/vietnam-s-largest-airport-long-thanh-to-open-with-flights-to-hanoi-5147456.html\"><img src=\"https://vcdn1-english.vnecdn.net/2026/11/21/233a6661jpeg179507024617950292-8016-2517-1795251161.jpg?w=900&amp;h=0&amp;q=100&amp;dpr=1&amp;fit=crop&amp;s=Smk5HTUt7xJB8umV6TiLqQ\" /></a><br />Vietnam Airlines and Vietjet plan to fly from the new Long Thanh International Airport to Hanoi on Dec. 24, its opening day, before adding routes to Hai Phong, Vinh and ",
-      "source": "VnExpress International",
-      "url": "https://e.vnexpress.net/news/news/traffic/vietnam-s-largest-airport-long-thanh-to-open-with-flights-to-hanoi-5147456.html",
+      "date": "2026-11-23",
+      "province": "Binh Dinh",
+      "sector": "General",
+      "title_ko": "300명 이상이 충칭에서 열리는 ASEAN-중국 주간에 참여합니다. ASEAN 관계자, 교통이 경제를 연결한다고 말함",
+      "title_en": "300+ Join ASEAN-China Week in Chongqing; ASEAN Official Says Transport Connects Economies",
+      "summary_ko": "사업명: ASEAN-중국 주간 운송·경제 연계 프로젝트\n사업규모: 300명 이상 참여\n진행단계: 운영 중 (2026년 11월 행사 개최)\n주요기관: ASEAN 사무국, 중국 충칭시\n핵심일정: 2026년 11월 23일 개최, 운송 인프라를 통한 ASEAN-중국 경제 연결성 강화 논의",
+      "summary_en": "CHONGQING, China, Nov. 23, 2026 /PRNewswire/ -- A news report from iChongqing - The 2026 ASEAN-China Week opened in Chongqing on November 23, bringing together more than 300 participants from government, business, academia and cultural sectors to strengthen cooperation between China and the 11 ASEAN",
+      "source": "en_prnasisa",
+      "url": "https://en.prnasia.com/story/557709-0.shtml",
       "ctx_grade": "MEDIUM",
-      "ctx_plans": "",
+      "ctx_plans": "VN-TRAN-2055",
       "plan_id": "VN-TRAN-2055",
       "rule_stage": "COMPLETION",
-      "rule_conf": 1.0,
+      "rule_conf": 0.75,
       "stage": "COMPLETION",
-      "confidence": 1.0,
+      "confidence": 0.75,
       "milestone": "준공·운영 개시",
       "next_watch": "상업운전 성과 지표 (처리량·발전량) 첫 보고",
       "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "stage_reason": "규칙기반 (신뢰도 0.75)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
-      "date": "2026-11-21",
+      "date": "2026-11-23",
       "province": "",
       "sector": "Transport",
-      "title_ko": "ICE, 신경과학 컨퍼런스 후 공항에서 중국 태생 프린스턴 박사과정 학생 구금",
-      "title_en": "ICE detains Chinese-born Princeton PhD student at airport after neuroscience conference",
-      "summary_ko": "<a href=\"https://e.vnexpress.net/news/news/ice-detains-chinese-born-princeton-phd-student-at-airport-after-neuroscience-conference-5147463.html\"><img src=\"https://vcdn1-english.vnecdn.net/2026/11/21/xie179523774273481795238014png- 4916-7261-1795252535.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=ffyoYPhIGBM8reNvjX6EdA\" /></a><br />미국 이민국 요원들은 목요일에 중국 태생의 프린스턴 대학교 박사과정 학생이 비행기를 타고 집으로 돌아갈 준비를 하던 중 워싱턴 공항에서 구금했습니다.",
-      "summary_en": "<a href=\"https://e.vnexpress.net/news/news/ice-detains-chinese-born-princeton-phd-student-at-airport-after-neuroscience-conference-5147463.html\"><img src=\"https://vcdn1-english.vnecdn.net/2026/11/21/xie179523774273481795238014png-4916-7261-1795252535.jpg?w=900&amp;h=0&amp;q=100&amp;dpr=1&amp;fit=crop&amp;s=ffyoYPhIGBM8reNvjX6EdA\" /></a><br />U.S. immigration agents detained a Chinese-born Princeton University doctoral student at a Washington airport on Thursday as she prepared to fly home from a",
-      "source": "VnExpress International",
-      "url": "https://e.vnexpress.net/news/news/ice-detains-chinese-born-princeton-phd-student-at-airport-after-neuroscience-conference-5147463.html",
+      "title_ko": "총리, 하이퐁에서 10억 달러 규모의 항구 및 첨단 소재 프로젝트 착공식에 참석",
+      "title_en": "PM attends groundbreaking of 1 bln USD port and high-tech materials projects in Hai Phong",
+      "summary_ko": "라크후옌항만 4개 컨테이너 부두 및 고순도 소재 공장 건설 프로젝트가 2026년 11월 23일 착공. 사업규모 26.4조동(10억 달러), 항만은 1,800m 부두에 1만2천~1만8천TEU급 선박 수용. 라크후옌항만투자공사·카인안산업단지공사 발주, 총리 주재 착공식 개최. 준공 시 하이퐁 화물처리량 증대 및 북부 국제무역 거점 강화 기대.",
+      "summary_en": "Prime Minister Le Minh Hung on November 23 attended a groundbreaking ceremony for two major projects worth a combined 26.4 trillion VND (about 1 billion USD) in the northern port city of Hai Phong, including four new container berths at Lach Huyen port and a factory producing high-purity materials f",
+      "source": "vietnamplus",
+      "url": "https://en.vietnamplus.vn/pm-attends-groundbreaking-of-1-bln-usd-port-and-high-tech-materials-projects-in-hai-phong-post355957.vnp",
       "ctx_grade": "MEDIUM",
-      "ctx_plans": "",
-      "plan_id": "VN-TRAN-2055",
-      "rule_stage": "UNKNOWN",
-      "rule_conf": 0.0,
-      "stage": "UNKNOWN",
-      "confidence": 1.0,
-      "milestone": "해당 없음",
-      "next_watch": "해당 없음",
-      "insight": "본 기사는 미국 이민국의 학생 구금 사건으로 베트남 인프라 사업과 무관합니다.",
-      "stage_reason": "인프라 사업 무관 뉴스",
-      "haiku_used": true,
-      "analyzed_at": "2026-11-28 08:59"
-    },
-    {
-      "date": "2026-11-21",
-      "province": "",
-      "sector": "Transport",
-      "title_ko": "베트남 최대 공항 롱탄(Long Thanh)으로 가는 도로가 10차선으로 확장된다",
-      "title_en": "Road to Vietnam's largest airport Long Thanh widens to 10 lanes",
-      "summary_ko": "<a href=\"https://e.vnexpress.net/photo/traffic/road-to-vietnams-largest-airport-long-thanh-widens-to-10-lanes-5147479.html\"><img src=\"https://vcdn1-vnexpress.vnecdn.net/2026/11/21/dji-d-1795241698.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=OKMbwwf915F6qGnEgwydwQ\" /></a><br />약 10km에 달하는 호치민시-동나이(Dong Nai)의 롱탄(Long Thanh) 고속도로가 10차선으로 확장되었으며 일요일부터 개통됩니다.",
-      "summary_en": "<a href=\"https://e.vnexpress.net/photo/traffic/road-to-vietnams-largest-airport-long-thanh-widens-to-10-lanes-5147479.html\"><img src=\"https://vcdn1-vnexpress.vnecdn.net/2026/11/21/dji-d-1795241698.jpg?w=900&amp;h=0&amp;q=100&amp;dpr=1&amp;fit=crop&amp;s=OKMbwwf915F6qGnEgwydwQ\" /></a><br />A nearly 10 km stretch of the Ho Chi Minh City-Long Thanh Expressway in Dong Nai has been widened to 10 lanes and will open to traffic on Sunday.",
-      "source": "VnExpress International",
-      "url": "https://e.vnexpress.net/photo/traffic/road-to-vietnams-largest-airport-long-thanh-widens-to-10-lanes-5147479.html",
-      "ctx_grade": "MEDIUM",
-      "ctx_plans": "",
-      "plan_id": "VN-TRAN-2055",
-      "rule_stage": "COMPLETION",
-      "rule_conf": 0.95,
-      "stage": "COMPLETION",
-      "confidence": 0.95,
-      "milestone": "준공·운영 개시",
-      "next_watch": "상업운전 성과 지표 (처리량·발전량) 첫 보고",
-      "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 0.95)",
-      "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
-    },
-    {
-      "date": "2026-11-21",
-      "province": "Ho Chi Minh City, Dong Nai",
-      "sector": "Transport",
-      "title_ko": "호치민시-롱탄 고속도로 확장 2026년 12월까지 대폭 완료",
-      "title_en": "Ho Chi Minh City-Long Thanh Expressway Widening Substantially Complete by December 2026",
-      "summary_ko": "롱탄 공항으로 가는 핵심 연결 도로인 호치민-롱탄-저우자이 고속도로가 10차선으로 확장되고 있으며, 2026년 12월까지 상당 부분 완료될 예정이다. 이 확장 공사는 도로 용량을 크게 늘려 호치민시와 롱탄 공항 간의 접근성을 향상시킬 것이다. 전체 프로젝트는 22km 구간을 포함하며, 14조 9,450억 동(약 5억 8천만 달러) 이상이 투자되었다.",
-      "summary_en": "HCMC-Long Thanh-Dau Giay Expressway, crucial for Long Thanh Airport, 10-lane expansion mostly done by Dec 2026.",
-      "source": "VnExpress International",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmkHH4i4Js-ZCWTimHfvjKiaqTK224-TxKjq-tsOiwdbpcrwQ2BTcIF5hYyg2AgvLRd1WCQQwlDz7GOelRJcuu2dqaDF-GzbRJggZ40fhiinwHQF17yckxDNn7O6jeGIQJfi9gGzUYMYtVHhxYGS2FqOUZGrA3ikVxij1YqqUDRnJSZjuvEJqEYet5ksBCyOTqGn4pfzll_81xu6StIkjHXpM-whce3nCyPE4=",
-      "ctx_grade": "MEDIUM",
-      "ctx_plans": "",
-      "plan_id": "VN-TRAN-2055",
-      "rule_stage": "OPERATION",
-      "rule_conf": 0.665,
-      "stage": "OPERATION",
-      "confidence": 0.665,
-      "milestone": "운영 성과 업데이트",
-      "next_watch": "분기 성과 및 확장 투자 계획 발표 여부",
-      "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 0.67)",
-      "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
-    },
-    {
-      "date": "2026-11-21",
-      "province": "Ho Chi Minh City, Dong Nai",
-      "sector": "Transport",
-      "title_ko": "호치민시-롱탄-다우야이 고속도로가 공항 연결을 위해 10차선으로 확장되었습니다.",
-      "title_en": "Ho Chi Minh City–Long Thanh–Dau Giay Expressway expanded to 10 lanes for airport connectivity",
-      "summary_ko": "호찌민시-롱탄-저우자이 고속도로 중 약 10km 구간이 10차선으로 확장되어 2026년 11월에 개통되었습니다. 총 14조 9,450억 동(약 5억 7천만~5억 8천만 달러)이 투자된 전체 8-10차선 확장 프로젝트는 2026년 12월까지 대부분 완료될 예정입니다. 이 확장은 롱탄 국제공항으로의 접근성을 크게 향상시킬 것입니다.",
-      "summary_en": "A 10km section of the Ho Chi Minh City–Long Thanh–Dau Giay Expressway widened to 10 lanes opened in November 2026. The full expansion project to 8-10 lanes, costing over VND14.945 trillion, is expected to be substantially completed by December 2026, enhancing access to Long Thanh Airport.",
-      "source": "VnExpress International, Tuoi tre news, evisas vietnam",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF1TcY-I7mhzBguLUl1kVSE5MMmi0Lg4uwnUXBd9O8EftmNrhtdwSI6bp-pjFeHW5ZQvX1OvV-SVeiQsM9O_jgIdgd_dSdRpz6JPb2KD2CVrxIl0C1Z37H77A56nQ3tLUswDPiIu-y-jnoDfnAulcfaAqye1x3N7ZPdiSYk9mnfLwanl68-kYw9UZFFEKFo22U7ueZSFNreJr1RQMkCpZjT3mPG0sRaJpBVroe",
-      "ctx_grade": "MEDIUM",
-      "ctx_plans": "",
-      "plan_id": "VN-TRAN-2055",
-      "rule_stage": "COMPLETION",
-      "rule_conf": 1.0,
-      "stage": "COMPLETION",
-      "confidence": 1.0,
-      "milestone": "준공·운영 개시",
-      "next_watch": "상업운전 성과 지표 (처리량·발전량) 첫 보고",
-      "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 1.00)",
-      "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
-    },
-    {
-      "date": "2026-11-21",
-      "province": "",
-      "sector": "Transport",
-      "title_ko": "Dong Nai, Long Thanh 공항 주변 오염원 통제 강화",
-      "title_en": "Dong Nai strengthens control of pollution sources around Long Thanh airport",
-      "summary_ko": "환경 모니터링 결과 Long Thanh 공항 인근 5개 지역 모두의 대기질이 기준을 충족하는 것으로 나타났습니다. 그러나 일부 건설 현장의 총 부유 먼지는 여전히 허용 기준치를 초과하는 경우가 있습니다. 공항 운영 준비 요구 사항에 직면하여 동나이는 해당 지역의 먼지, 배출 및 폐기물 원인에 대한 검토 및 통제를 강화하고 있습니다.",
-      "summary_en": "Environmental monitoring results show that air quality at all 5 locations in the vicinity of Long Thanh airport all meet standards. However, total suspended dust in some construction areas still sometimes exceeds the allowable threshold. Faced with the requirement to prepare the airport for operation, Dong Nai is strengthening the review and control of sources of dust, emissions and waste in the area.",
-      "source": "Moi truong & Cuoc song",
-      "url": "https://moitruong.net.vn/dong-nai-tang-cuong-kiem-soat-nguon-gay-o-nhiem-quanh-san-bay-long-thanh-104560.html",
-      "ctx_grade": "MEDIUM",
-      "ctx_plans": "",
+      "ctx_plans": "VN-TRAN-2055",
       "plan_id": "VN-TRAN-2055",
       "rule_stage": "CONSTRUCTION",
       "rule_conf": 1.0,
@@ -2002,7 +1954,103 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
+    },
+    {
+      "date": "2026-11-23",
+      "province": "",
+      "sector": "Transport",
+      "title_ko": "차관, 문화의 날 맞아 문화 생활화 노력 촉구",
+      "title_en": "Deputy Minister urges efforts to bring culture into daily life on Culture Day",
+      "summary_ko": "문화체육관광부 Trinh Thi Thuy 차관은 Sai Gon Giai Phong 신문과의 인터뷰에서 공식 행사에서 문화적 가치를 일상적인 가족 및 지역 사회 생활에 접목하는 경험으로 전환하는 방법에 대해 이야기했습니다.",
+      "summary_en": "Deputy Minister of Culture, Sports and Tourism Trinh Thi Thuy spoke with Sai Gon Giai Phong Newspaper about shifting from formal ceremonies to experiences that weave cultural values into daily family and community life.",
+      "source": "sggp_org_vn",
+      "url": "https://en.sggp.org.vn/deputy-minister-urges-efforts-to-bring-culture-into-daily-life-on-culture-day-post131180.html",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "VN-TRAN-2055",
+      "plan_id": "VN-TRAN-2055",
+      "rule_stage": "UNKNOWN",
+      "rule_conf": 0.0,
+      "stage": "UNKNOWN",
+      "confidence": 0.95,
+      "milestone": "문화 정책 추진",
+      "next_watch": "인프라 사업 관련 발표 모니터링",
+      "insight": "기사는 문화 생활화 정책에 관한 것으로 VN-TRAN-2055 인프라 사업과 무관함",
+      "stage_reason": "인프라 사업과 완전 무관",
+      "haiku_used": true,
+      "analyzed_at": "2026-11-30 23:58"
+    },
+    {
+      "date": "2026-11-23",
+      "province": "",
+      "sector": "Bilateral",
+      "title_ko": "고속철도, 지하철, 해상 풍력 발전 문제를 해결하기 위해 50개국에서 1,500명 이상의 전문가가 하노이를 방문하고 있습니다.",
+      "title_en": "More than 1,500 experts from 50 countries are coming to Hanoi to solve the problem of high-speed rail, metro and offshore wind power.",
+      "summary_ko": "①GEOTEC HANOI 2026 국제 지반공학 컨퍼런스 ②50개국 1,500명 이상 참석 ③계획 단계 ④국제터널협회(ITA-AITES), 베트남 정부 ⑤2026년 11월 26-27일 개최. 고속철도·지하철·해상풍력 등 대규모 인프라 사업의 지반공학적 과제 해결을 위한 국제 전문가 회의",
+      "summary_en": "Expected to gather more than 1,500 delegates from more than 50 countries, GEOTEC HANOI 2026 promises to be an exciting and quality reunion when \"great minds\" in the field of geotechnical engineering around the world come to give lectures.",
+      "source": "cafef",
+      "url": "https://cafef.vn/hon-1500-chuyen-gia-tu-50-quoc-gia-sap-ve-ha-noi-giai-bai-toan-duong-sat-toc-do-cao-metro-va-dien-gio-ngoai-khoi-188261123135208897.chn",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "VN-TRAN-2055",
+      "plan_id": "VN-TRAN-2055",
+      "rule_stage": "PLANNING",
+      "rule_conf": 1.0,
+      "stage": "PLANNING",
+      "confidence": 1.0,
+      "milestone": "정책·법령 발표",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-11-30 23:58"
+    },
+    {
+      "date": "2026-11-23",
+      "province": "",
+      "sector": "Transport",
+      "title_ko": "하노이는 베트남 문화의 날에 무료 버스 및 도시철도 티켓을 제공합니다.",
+      "title_en": "Hanoi offers free bus and urban rail tickets on Vietnamese Culture Day",
+      "summary_ko": "2026년 베트남 문화의 날 동안 일반 시민과 관광객은 현재 하노이에서 운행 중인 129개 버스 노선과 2개 지하철 노선의 무료 티켓을 받게 됩니다.",
+      "summary_en": "During Vietnam Culture Day 2026, people and tourists will receive free tickets on all 129 subsidized bus routes and two metro lines currently operating in Hanoi.",
+      "source": "Moi truong & Cuoc song",
+      "url": "https://moitruong.net.vn/ha-noi-mien-phi-ve-xe-buyt-duong-sat-do-thi-trong-ngay-van-hoa-viet-nam-104625.html",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "",
+      "plan_id": "VN-TRAN-2055",
+      "rule_stage": "OPERATION",
+      "rule_conf": 1.0,
+      "stage": "OPERATION",
+      "confidence": 1.0,
+      "milestone": "운영 성과 업데이트",
+      "next_watch": "분기 성과 및 확장 투자 계획 발표 여부",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-11-30 23:58"
+    },
+    {
+      "date": "2026-11-24",
+      "province": "Dong Nai",
+      "sector": "Transport",
+      "title_ko": "롱탄 국제공항, 2026년 12월 상업 운영 개시 예정",
+      "title_en": "Long Thanh International Airport Set to Begin Commercial Operations in December 2026",
+      "summary_ko": "①롱탄국제공항 ②설계용량 기준 6-10% 운영(1단계 일일 20-30편) ③준공 예정(2026년 12월 24일 개항) ④베트남공항공사(ACV) ⑤2026년 12월 24일 상용운영 개시, 3단계 운영계획(1단계: 12월-3월, 2단계: 4-10월, 3단계: 10월 이후)",
+      "summary_en": "Vietnam's largest Long Thanh International Airport, Dong Nai, scheduled for commercial operations on Dec 24, 2026.",
+      "source": "evisas vietnam",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9ehbDQ0dEOAjQXJqy1z17Xd0shPpp1BLX3dLSyB9w1XLkHIEzOj_7vdC6HgKxjN4kPHnEfV7EPN2_EZuSGwO9xLbxAQzr1t5Rz22yz5VcnC3mwzMZ_PgrihOyVbqUQx0tEcCXIeGasn6ODFlC3zPQllx_Rk-9_EDfMx-KIVIzzfLDRklPRLxy523UeLt0J7cch_24V0-oYWW_VhRL7iY=",
+      "ctx_grade": "LOW",
+      "ctx_plans": "VN-TRAN-2055",
+      "plan_id": "VN-TRAN-2055",
+      "rule_stage": "COMPLETION",
+      "rule_conf": 1.0,
+      "stage": "COMPLETION",
+      "confidence": 1.0,
+      "milestone": "준공·운영 개시",
+      "next_watch": "상업운전 성과 지표 (처리량·발전량) 첫 보고",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-11-30 23:58"
     },
     {
       "date": "2026-11-26",
@@ -2026,7 +2074,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-11-28 08:59"
+      "analyzed_at": "2026-11-30 23:58"
     }
   ]
 }

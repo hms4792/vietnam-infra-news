@@ -1,48 +1,41 @@
 {
-  "generated_at": "2026-11-28 08:59",
+  "generated_at": "2026-11-30 23:58",
   "plans": {
     "VN-SWM-NATIONAL-2030": {
       "plan_id": "VN-SWM-NATIONAL-2030",
       "title_ko": "VN-SWM-NATIONAL-2030",
       "sector": "Solid Waste",
       "area": "환경 인프라 (Environment)",
-      "current_stage": "OPERATION",
-      "stage_label_ko": "운영·확장 단계",
-      "stage_color": "6366F1",
-      "stage_order": 5,
+      "current_stage": "PLANNING",
+      "stage_label_ko": "계획·승인 단계",
+      "stage_color": "3B82F6",
+      "stage_order": 1,
       "stage_history": [
+        {
+          "date": "2026-11-28",
+          "stage": "PLANNING",
+          "milestone": "정책·법령 발표",
+          "source": "Moi truong & Cuoc song",
+          "title_ko": "지역에서는 가정용 고형 폐기물을 적극적으로 분류합니다."
+        },
+        {
+          "date": "2026-11-26",
+          "stage": "CONSTRUCTION",
+          "milestone": "착공·건설 진행 중",
+          "source": "Moi truong & Cuoc song",
+          "title_ko": "Gia Lai는 2개의 폐기물 처리 및 재활용 공장을 건설하기 위해 1,970억 VND 이상을 투자했습니다."
+        },
         {
           "date": "2026-11-25",
           "stage": "OPERATION",
           "milestone": "운영 성과 업데이트",
           "source": "petrotimes",
           "title_ko": "11월 25일 특집 뉴스 시장 관리팀은 약 2,900건의 위반 사항을 처리했습니다."
-        },
-        {
-          "date": "2026-11-24",
-          "stage": "CONSTRUCTION",
-          "milestone": "착공·건설 진행 중",
-          "source": "tienphong_vn",
-          "title_ko": "하노이: Nguyen Van Tuyet 거리에서 대규모 폭발이 발생해 많은 희생자가 응급실로 이송되었습니다."
-        },
-        {
-          "date": "2026-11-24",
-          "stage": "PLANNING",
-          "milestone": "정책·법령 발표",
-          "source": "Moi truong & Cuoc song",
-          "title_ko": "EU 플라스틱 폐기물 수출 금지: 베트남 재활용 산업에 대한 압력과 기회"
-        },
-        {
-          "date": "2026-11-21",
-          "stage": "TENDERING",
-          "milestone": "입찰·계약 진행",
-          "source": "Moi truong & Cuoc song",
-          "title_ko": "전자제품 폐기물 4배 이상 증가, 자발적인 해체 지점으로 인한 오염 위험"
         }
       ],
-      "next_watch": "분기 성과 및 확장 투자 계획 발표 여부",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
-      "latest_article_date": "2026-11-25",
+      "latest_article_date": "2026-11-28",
       "article_count": 8,
       "haiku_count": 0,
       "kpi_targets": []
@@ -52,11 +45,18 @@
       "title_ko": "VN-WAT-RESOURCES",
       "sector": "Water Supply/Drainage",
       "area": "환경 인프라 (Environment)",
-      "current_stage": "TENDERING",
-      "stage_label_ko": "입찰·계약 단계",
-      "stage_color": "F59E0B",
-      "stage_order": 2,
+      "current_stage": "CONSTRUCTION",
+      "stage_label_ko": "건설·시공 단계",
+      "stage_color": "EF4444",
+      "stage_order": 3,
       "stage_history": [
+        {
+          "date": "2026-11-30",
+          "stage": "CONSTRUCTION",
+          "milestone": "착공·건설 진행 중",
+          "source": "Asian Development Bank (Indicative Country Program)",
+          "title_ko": "라오까이 지속 가능한 도시 및 인프라 개발 프로젝트"
+        },
         {
           "date": "2026-11-28",
           "stage": "TENDERING",
@@ -66,23 +66,16 @@
         },
         {
           "date": "2026-11-23",
-          "stage": "CONSTRUCTION",
-          "milestone": "착공·건설 진행 중",
-          "source": "Vertex AI Search (News article from CPG Click Oil and Gas)",
-          "title_ko": "다낭 메가프로젝트: 지역 연결성 및 기후 탄력성을 위한 인프라 개발"
-        },
-        {
-          "date": "2026-11-23",
           "stage": "PLANNING",
           "milestone": "정책·법령 발표",
           "source": "Asian Development Bank (ADB)",
           "title_ko": "500-kV Son La 1 변전소 및 관련 송전선로 프로젝트"
         }
       ],
-      "next_watch": "낙찰자 선정 및 계약 서명 일정 확인",
+      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
       "latest_insight": "",
-      "latest_article_date": "2026-11-28",
-      "article_count": 5,
+      "latest_article_date": "2026-11-30",
+      "article_count": 6,
       "haiku_count": 0,
       "kpi_targets": []
     },
@@ -91,11 +84,18 @@
       "title_ko": "VN-WAT-URBAN",
       "sector": "Water Supply/Drainage",
       "area": "환경 인프라 (Environment)",
-      "current_stage": "PLANNING",
-      "stage_label_ko": "계획·승인 단계",
-      "stage_color": "3B82F6",
-      "stage_order": 1,
+      "current_stage": "CONSTRUCTION",
+      "stage_label_ko": "건설·시공 단계",
+      "stage_color": "EF4444",
+      "stage_order": 3,
       "stage_history": [
+        {
+          "date": "2026-11-30",
+          "stage": "CONSTRUCTION",
+          "milestone": "착공·건설 진행 중",
+          "source": "Asian Development Bank (Indicative Country Program)",
+          "title_ko": "라오까이 지속 가능한 도시 및 인프라 개발 프로젝트"
+        },
         {
           "date": "2026-11-27",
           "stage": "PLANNING",
@@ -109,19 +109,12 @@
           "milestone": "입찰·계약 진행",
           "source": "Moi truong & Cuoc song",
           "title_ko": "칸호아(Khanh Hoa): 모든 집에 깨끗한 물을 공급하고 라글라이(Raglai) 민족 지역의 수자원 보호에 대한 인식 제고"
-        },
-        {
-          "date": "2026-11-23",
-          "stage": "CONSTRUCTION",
-          "milestone": "착공·건설 진행 중",
-          "source": "Vertex AI Search (News article from CPG Click Oil and Gas)",
-          "title_ko": "다낭 메가프로젝트: 지역 연결성 및 기후 탄력성을 위한 인프라 개발"
         }
       ],
-      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
       "latest_insight": "",
-      "latest_article_date": "2026-11-27",
-      "article_count": 7,
+      "latest_article_date": "2026-11-30",
+      "article_count": 8,
       "haiku_count": 0,
       "kpi_targets": []
     },
@@ -136,25 +129,25 @@
       "stage_order": 1,
       "stage_history": [
         {
-          "date": "None",
+          "date": "2026-11-30",
           "stage": "PLANNING",
           "milestone": "정책·법령 발표",
-          "source": "Unknown",
-          "title_ko": "None"
+          "source": "Moi truong & Cuoc song",
+          "title_ko": "하노이는 배수 및 폐수 처리 서비스에 대한 가격을 책정합니다(제10과): 법적 규정 및 국민 권리 준수를 보장해야 합니다."
+        },
+        {
+          "date": "2026-11-29",
+          "stage": "TENDERING",
+          "milestone": "입찰·계약 진행",
+          "source": "vietnamplus",
+          "title_ko": "메콩강 협력에서 베트남의 역할: 전략적 연결에서 공유 번영까지"
         },
         {
           "date": "2026-11-27",
           "stage": "COMPLETION",
-          "milestone": "66.5ha 산업단지 준공 완료",
+          "milestone": "스타비안 흥옌 산업단지 준공 완료",
           "source": "stockbiz",
           "title_ko": "Hung Yen에는 66헥타르가 넘는 추가 산업 클러스터가 있습니다."
-        },
-        {
-          "date": "2026-11-26",
-          "stage": "TENDERING",
-          "milestone": "입찰·계약 진행",
-          "source": "vertexaisearch.cloud.google.com",
-          "title_ko": "SUEZ, Thu Duc 물 복원력 공장을 위한 30년 PPP 확보"
         },
         {
           "date": "2026-11-23",
@@ -162,18 +155,11 @@
           "milestone": "운영 성과 업데이트",
           "source": "Moi truong & Cuoc song",
           "title_ko": "하노이는 배수 및 폐수 처리 서비스에 대한 수수료를 징수합니다(제7과): 징수된 돈은 어떻게 사용됩니까?"
-        },
-        {
-          "date": "2026-11-21",
-          "stage": "COMPLETION",
-          "milestone": "준공·운영 개시",
-          "source": "IWA Publishing",
-          "title_ko": "하노이에 Yen Xa 폐수처리장 가동"
         }
       ],
       "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
-      "latest_article_date": "None",
+      "latest_article_date": "2026-11-30",
       "article_count": 8,
       "haiku_count": 1,
       "kpi_targets": []
@@ -183,15 +169,15 @@
       "title_ko": "VN-ENV-IND-1894",
       "sector": "Environment",
       "area": "환경 인프라 (Environment)",
-      "current_stage": "OPERATION",
-      "stage_label_ko": "운영·확장 단계",
-      "stage_color": "6366F1",
-      "stage_order": 5,
+      "current_stage": "PLANNING",
+      "stage_label_ko": "계획·승인 단계",
+      "stage_color": "3B82F6",
+      "stage_order": 1,
       "stage_history": [
         {
           "date": "2026-11-24",
-          "stage": "OPERATION",
-          "milestone": "나푸 만 침출수 긴급 처리 착수",
+          "stage": "PLANNING",
+          "milestone": "나푸 만 침출수 긴급 처리 대책 추진",
           "source": "Moi truong & Cuoc song",
           "title_ko": "[영상] Khanh Hoa는 Nha Phu Bay로 직접 유입되는 침출수를 긴급 처리합니다."
         },
@@ -203,8 +189,8 @@
           "title_ko": "오염 방지를 위해 태국은 희토류 채굴 화학물질의 수출을 금지할 계획입니다."
         }
       ],
-      "next_watch": "카인호아성 환경오염 개선 효과 모니터링",
-      "latest_insight": "기존 폐기물 처리시설의 운영 단계에서 환경문제 대응 중. 시설 보완·확충 투자 기회 존재",
+      "next_watch": "환경 개선 사업 구체적 추진일정 및 예산 공시",
+      "latest_insight": "베트남 카인호아성의 환경 인프라 개선 필요성 대두. 침출수 처리 사업화 시 수질 개선 및 관광지 보호 가치 있음",
       "latest_article_date": "2026-11-24",
       "article_count": 2,
       "haiku_count": 1,
@@ -283,14 +269,14 @@
         {
           "date": "2026-11-25",
           "stage": "PLANNING",
-          "milestone": "2050년 전력망 확장 마스터플랜 수립 및 투자액 추정",
+          "milestone": "2050년 장기 전력망 확장 마스터플랜 수립",
           "source": "The financial news",
           "title_ko": "베트남, 2050년까지 전력망 확장에 9,430억 달러 투자 예정"
         },
         {
           "date": "2026-11-25",
           "stage": "PLANNING",
-          "milestone": "전력망 확장 및 해상풍력 투자 계획 수립",
+          "milestone": "전력망 확장 계획 수립 단계",
           "source": "menafn",
           "title_ko": "모르도르 인텔리전스(Mordor Intelligence) 보고서에 따르면, 전력망 확장 및 해상 풍력 발전 투자에 힘입어 전선 및 케이블 시장 규모가 2032년까지 3,340억 달러를 초과할 것으로 예상됩니다."
         }
@@ -464,7 +450,7 @@
         {
           "date": "2026-11-25",
           "stage": "OPERATION",
-          "milestone": "2026년 북부·남부 산업단지 공급 확대 단계",
+          "milestone": "2026년 북부·남부 산업단지 공급 확대 중",
           "source": "Various (e.g., Cushman & Wakefield, CBRE Vietnam, AHK Vietnam)",
           "title_ko": "2026년 베트남 산업단지와 인프라 투자 붐"
         }
@@ -489,9 +475,16 @@
         {
           "date": "2026-12-01",
           "stage": "OPERATION",
-          "milestone": "2026년12월 상업운영 개시 완료",
+          "milestone": "2026년 12월 상업운영 개시",
           "source": "Wikipedia",
           "title_ko": "롱탄(Long Thanh) 국제공항 도로 접근 및 순환도로 3 완성"
+        },
+        {
+          "date": "2026-11-24",
+          "stage": "COMPLETION",
+          "milestone": "준공·운영 개시",
+          "source": "evisas vietnam",
+          "title_ko": "롱탄 국제공항, 2026년 12월 상업 운영 개시 예정"
         },
         {
           "date": "2026-11-23",
@@ -501,36 +494,36 @@
           "title_ko": "호치민시-롱탄 고속도로 확장, 2026년 12월 완공 예정"
         },
         {
-          "date": "2026-11-21",
-          "stage": "COMPLETION",
-          "milestone": "준공·운영 개시",
-          "source": "VnExpress International",
-          "title_ko": "베트남 최대 공항 롱탄(Long Thanh), 하노이행 항공편 개항"
-        },
-        {
-          "date": "2026-11-21",
-          "stage": "UNKNOWN",
-          "milestone": "해당 없음",
-          "source": "VnExpress International",
-          "title_ko": "ICE, 신경과학 컨퍼런스 후 공항에서 중국 태생 프린스턴 박사과정 학생 구금"
-        },
-        {
-          "date": "2026-11-21",
-          "stage": "OPERATION",
-          "milestone": "운영 성과 업데이트",
-          "source": "VnExpress International",
-          "title_ko": "호치민시-롱탄 고속도로 확장 2026년 12월까지 대폭 완료"
-        },
-        {
-          "date": "2026-11-21",
+          "date": "2026-11-23",
           "stage": "CONSTRUCTION",
           "milestone": "착공·건설 진행 중",
+          "source": "vietnamplus",
+          "title_ko": "총리, 하이퐁에서 10억 달러 규모의 항구 및 첨단 소재 프로젝트 착공식에 참석"
+        },
+        {
+          "date": "2026-11-23",
+          "stage": "UNKNOWN",
+          "milestone": "문화 정책 추진",
+          "source": "sggp_org_vn",
+          "title_ko": "차관, 문화의 날 맞아 문화 생활화 노력 촉구"
+        },
+        {
+          "date": "2026-11-23",
+          "stage": "PLANNING",
+          "milestone": "정책·법령 발표",
+          "source": "cafef",
+          "title_ko": "고속철도, 지하철, 해상 풍력 발전 문제를 해결하기 위해 50개국에서 1,500명 이상의 전문가가 하노이를 방문하고 있습니다."
+        },
+        {
+          "date": "2026-11-23",
+          "stage": "OPERATION",
+          "milestone": "운영 성과 업데이트",
           "source": "Moi truong & Cuoc song",
-          "title_ko": "Dong Nai, Long Thanh 공항 주변 오염원 통제 강화"
+          "title_ko": "하노이는 베트남 문화의 날에 무료 버스 및 도시철도 티켓을 제공합니다."
         }
       ],
-      "next_watch": "공항 운영 안정화 및 도로 순환망 성능 모니터링",
-      "latest_insight": "공항 접근성 개선으로 호치민시 대도시권 항공 수송 허브 역할 본격화. 향후 운영 효율성과 수익성 창출 단계 진입.",
+      "next_watch": "공항 연결도로 및 순환도로3 운영 안정화",
+      "latest_insight": "롱탄공항 기본 인프라 완성으로 호치민시 대도시권 항공 접근성 개선. 도시개발 및 주변 경제 활성화 기대",
       "latest_article_date": "2026-12-01",
       "article_count": 8,
       "haiku_count": 3,
