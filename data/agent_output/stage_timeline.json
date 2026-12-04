@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 13:11",
+  "generated_at": "2026-12-04 19:40",
   "plans": {
     "VN-SWM-NATIONAL-2030": {
       "plan_id": "VN-SWM-NATIONAL-2030",
@@ -45,11 +45,25 @@
       "title_ko": "VN-WAT-RESOURCES",
       "sector": "Water Supply/Drainage",
       "area": "환경 인프라 (Environment)",
-      "current_stage": "CONSTRUCTION",
-      "stage_label_ko": "건설·시공 단계",
-      "stage_color": "EF4444",
-      "stage_order": 3,
+      "current_stage": "PLANNING",
+      "stage_label_ko": "계획·승인 단계",
+      "stage_color": "3B82F6",
+      "stage_order": 1,
       "stage_history": [
+        {
+          "date": "2026-12-03",
+          "stage": "PLANNING",
+          "milestone": "정책·법령 발표",
+          "source": "Asian Development Bank",
+          "title_ko": "ADB, 베트남, 민간 부문 성장 및 경쟁력 강화를 위해 5억 달러 대출 체결"
+        },
+        {
+          "date": "2026-12-03",
+          "stage": "COMPLETION",
+          "milestone": "준공·운영 개시",
+          "source": "vietnamplus",
+          "title_ko": "떠이닌(Tay Ninh)에서 순교자 200명의 유해를 추모하고 매장식 거행"
+        },
         {
           "date": "2026-11-30",
           "stage": "CONSTRUCTION",
@@ -65,10 +79,10 @@
           "title_ko": "[동영상] Da River 물을 Nhue - Day River로 가져오고 47개 폐수 처리 시스템에 투자"
         }
       ],
-      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
-      "latest_article_date": "2026-11-30",
-      "article_count": 3,
+      "latest_article_date": "2026-12-03",
+      "article_count": 5,
       "haiku_count": 0,
       "kpi_targets": []
     },
@@ -77,11 +91,25 @@
       "title_ko": "VN-WAT-URBAN",
       "sector": "Water Supply/Drainage",
       "area": "환경 인프라 (Environment)",
-      "current_stage": "CONSTRUCTION",
-      "stage_label_ko": "건설·시공 단계",
-      "stage_color": "EF4444",
-      "stage_order": 3,
+      "current_stage": "PLANNING",
+      "stage_label_ko": "계획·승인 단계",
+      "stage_color": "3B82F6",
+      "stage_order": 1,
       "stage_history": [
+        {
+          "date": "2026-12-03",
+          "stage": "PLANNING",
+          "milestone": "정책·법령 발표",
+          "source": "Asian Development Bank",
+          "title_ko": "ADB, 베트남, 민간 부문 성장 및 경쟁력 강화를 위해 5억 달러 대출 체결"
+        },
+        {
+          "date": "2026-12-03",
+          "stage": "COMPLETION",
+          "milestone": "준공·운영 개시",
+          "source": "vietnamplus",
+          "title_ko": "떠이닌(Tay Ninh)에서 순교자 200명의 유해를 추모하고 매장식 거행"
+        },
         {
           "date": "2026-11-30",
           "stage": "CONSTRUCTION",
@@ -91,23 +119,16 @@
         },
         {
           "date": "2026-11-27",
-          "stage": "PLANNING",
-          "milestone": "정책·법령 발표",
-          "source": "vneconomy",
-          "title_ko": "도시. 호치민: 2030년까지 전기와 녹색에너지를 사용하는 버스와 택시의 100% 목표"
-        },
-        {
-          "date": "2026-11-27",
           "stage": "TENDERING",
           "milestone": "입찰·계약 진행",
           "source": "Moi truong & Cuoc song",
           "title_ko": "칸호아(Khanh Hoa): 모든 집에 깨끗한 물을 공급하고 라글라이(Raglai) 민족 지역의 수자원 보호에 대한 인식 제고"
         }
       ],
-      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
-      "latest_article_date": "2026-11-30",
-      "article_count": 4,
+      "latest_article_date": "2026-12-03",
+      "article_count": 6,
       "haiku_count": 0,
       "kpi_targets": []
     },
@@ -116,11 +137,18 @@
       "title_ko": "VN-WW-2030",
       "sector": "Waste Water",
       "area": "환경 인프라 (Environment)",
-      "current_stage": "COMPLETION",
-      "stage_label_ko": "준공·개통 완료",
-      "stage_color": "10B981",
-      "stage_order": 4,
+      "current_stage": "PLANNING",
+      "stage_label_ko": "계획·승인 단계",
+      "stage_color": "3B82F6",
+      "stage_order": 1,
       "stage_history": [
+        {
+          "date": "2026-12-04",
+          "stage": "PLANNING",
+          "milestone": "정책·법령 발표",
+          "source": "cafef",
+          "title_ko": "호안끼엠 호수 옆 Gelex의 약 1헥타르 부지: 전력 산업 공장에서 호수 전망을 갖춘 5성급 호텔까지"
+        },
         {
           "date": "2026-12-03",
           "stage": "COMPLETION",
@@ -131,16 +159,9 @@
         {
           "date": "2026-12-02",
           "stage": "OPERATION",
-          "milestone": "폐수 처리 인프라 운영 중 문제 발생",
+          "milestone": "폐수 처리 시스템 운영 중",
           "source": "Moi truong & Cuoc song",
           "title_ko": "빈 고대 성채의 장기간 오염: 폐수 처리 문제는 아직 해결되지 않았습니다"
-        },
-        {
-          "date": "2026-11-30",
-          "stage": "PLANNING",
-          "milestone": "정책·법령 발표",
-          "source": "Moi truong & Cuoc song",
-          "title_ko": "하노이는 배수 및 폐수 처리 서비스에 대한 가격을 책정합니다(제10과): 법적 규정 및 국민 권리 준수를 보장해야 합니다."
         },
         {
           "date": "2026-11-29",
@@ -157,9 +178,9 @@
           "title_ko": "Hung Yen에는 66헥타르가 넘는 추가 산업 클러스터가 있습니다."
         }
       ],
-      "next_watch": "상업운전 성과 지표 (처리량·발전량) 첫 보고",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
-      "latest_article_date": "2026-12-03",
+      "latest_article_date": "2026-12-04",
       "article_count": 8,
       "haiku_count": 2,
       "kpi_targets": []
@@ -175,18 +196,18 @@
       "stage_order": 2,
       "stage_history": [
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "stage": "TENDERING",
           "milestone": "입찰·계약 진행",
-          "source": "cafef",
-          "title_ko": "현금흐름자산이 인기를 끌 때, 전문가들은 가까운 시일 내에 주목해야 할 부동산 부문을 꼽는다."
+          "source": "Viet Nam News",
+          "title_ko": "2050년까지 베트남의 전력 부문을 개발하려면 거의 1조 달러가 필요합니다."
         },
         {
-          "date": "2026-11-30",
+          "date": "2026-12-02",
           "stage": "PLANNING",
           "milestone": "정책·법령 발표",
-          "source": "SGGP",
-          "title_ko": "호치민시, 전력 부족 위험을 억제하기 위해 1억 1,800만 달러 규모의 옥상 태양광 인센티브 계획"
+          "source": "Moi truong & Cuoc song",
+          "title_ko": "합법적인 학습놀이터를 통해 에너지의 경제적이고 효율적인 사용에 대한 인식 확산"
         },
         {
           "date": "2026-11-30",
@@ -205,7 +226,7 @@
       ],
       "next_watch": "낙찰자 선정 및 계약 서명 일정 확인",
       "latest_insight": "",
-      "latest_article_date": "2026-12-01",
+      "latest_article_date": "2026-12-02",
       "article_count": 8,
       "haiku_count": 1,
       "kpi_targets": []
@@ -233,19 +254,12 @@
           "milestone": "운영 성과 업데이트",
           "source": "en_prnasisa",
           "title_ko": "2026년 세계 청소년 에너지 투어: 젊은 대표자들이 섬 에너지 전환을 탐구합니다."
-        },
-        {
-          "date": "2026-11-26",
-          "stage": "TENDERING",
-          "milestone": "입찰·계약 진행",
-          "source": "vietnamplus",
-          "title_ko": "세금 인센티브는 기업이 기술을 습득하도록 장려합니다."
         }
       ],
       "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
       "latest_article_date": "2026-11-30",
-      "article_count": 4,
+      "article_count": 3,
       "haiku_count": 0,
       "kpi_targets": []
     },
@@ -260,11 +274,11 @@
       "stage_order": 1,
       "stage_history": [
         {
-          "date": "2026-12-01",
+          "date": "2026-12-04",
           "stage": "PLANNING",
           "milestone": "정책·법령 발표",
-          "source": "soha",
-          "title_ko": "국가에너지전환전략에서 원자력"
+          "source": "Moi truong & Cuoc song",
+          "title_ko": "베트남은 2035년까지 기술 자립과 원자력 안전 관리를 목표로 하고 있다."
         },
         {
           "date": "2026-11-30",
@@ -283,7 +297,7 @@
       ],
       "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
-      "latest_article_date": "2026-12-01",
+      "latest_article_date": "2026-12-04",
       "article_count": 6,
       "haiku_count": 0,
       "kpi_targets": []
@@ -311,19 +325,12 @@
           "milestone": "운영 성과 업데이트",
           "source": "en_prnasisa",
           "title_ko": "2026년 세계 청소년 에너지 투어: 젊은 대표자들이 섬 에너지 전환을 탐구합니다."
-        },
-        {
-          "date": "2026-11-26",
-          "stage": "TENDERING",
-          "milestone": "입찰·계약 진행",
-          "source": "vietnamplus",
-          "title_ko": "세금 인센티브는 기업이 기술을 습득하도록 장려합니다."
         }
       ],
       "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
       "latest_article_date": "2026-11-30",
-      "article_count": 4,
+      "article_count": 3,
       "haiku_count": 0,
       "kpi_targets": []
     },
@@ -340,7 +347,7 @@
         {
           "date": "2026-12-03",
           "stage": "UNKNOWN",
-          "milestone": "베트남 인프라와 무관",
+          "milestone": "해당 없음",
           "source": "menafn",
           "title_ko": "Azeri Light는 이탈리아 Augusta 항에서 배럴당 105달러 이상 상승"
         },
@@ -352,8 +359,8 @@
           "title_ko": "베트남 석유가스 산업 65년: 발전에 대한 열망에서 녹색 미래에 대한 책임으로"
         }
       ],
-      "next_watch": "VN-OG-2030 관련 기사 모니터링",
-      "latest_insight": "아제르바이잔 석유 국제 유가 정보로 베트남 오일가스 사업과 직접 연관성 없음",
+      "next_watch": "베트남 인프라 사업 관련 기사 모니터링",
+      "latest_insight": "아제르바이잔 석유가격 변동으로 국제 유가 추이를 보여주지만 VN-OG-2030 사업과는 무관한 기사",
       "latest_article_date": "2026-12-03",
       "article_count": 4,
       "haiku_count": 1,
@@ -370,17 +377,17 @@
       "stage_order": 1,
       "stage_history": [
         {
-          "date": "2026-11-27",
+          "date": "2026-12-04",
           "stage": "PLANNING",
           "milestone": "정책·법령 발표",
-          "source": "vietnamplus",
-          "title_ko": "보건부는 APEC 2027 지역에 대한 의료 지원 계획에 대한 의견을 수집합니다."
+          "source": "tienphong_vn",
+          "title_ko": "노면 확장 계획 전 Huu Street 보도까지"
         }
       ],
       "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
-      "latest_article_date": "2026-11-27",
-      "article_count": 1,
+      "latest_article_date": "2026-12-04",
+      "article_count": 2,
       "haiku_count": 0,
       "kpi_targets": []
     },
@@ -389,17 +396,31 @@
       "title_ko": "VN-IP-NORTH-2030",
       "sector": "Industrial Parks",
       "area": "도시·교통·산업 (Urban & Transport)",
-      "current_stage": "TENDERING",
-      "stage_label_ko": "입찰·계약 단계",
-      "stage_color": "F59E0B",
-      "stage_order": 2,
+      "current_stage": "OPERATION",
+      "stage_label_ko": "운영·확장 단계",
+      "stage_color": "6366F1",
+      "stage_order": 5,
       "stage_history": [
         {
-          "date": "2026-11-30",
+          "date": "2026-12-01",
+          "stage": "OPERATION",
+          "milestone": "2026년 11월 FDI 등록 완료, 제조설비 운영 중",
+          "source": "vietnambriefing",
+          "title_ko": "응에안성 25억 달러 규모의 FDI 급증: 제조업체에 미치는 영향"
+        },
+        {
+          "date": "2026-12-01",
           "stage": "TENDERING",
           "milestone": "입찰·계약 진행",
-          "source": "vietnamnews_vn",
-          "title_ko": "푸토(Phú Thọ), 베트남 북부 산업 네트워크에서의 입지 강화"
+          "source": "VnExpress Business",
+          "title_ko": "베트남-싱가포르 산업단지, 30년간 320억 달러 투자 유치"
+        },
+        {
+          "date": "2026-12-01",
+          "stage": "PLANNING",
+          "milestone": "Long Thanh 데이터센터 허브 개발 계획 수립",
+          "source": "VnExpress Business",
+          "title_ko": "Long Thanh은 AI 붐 속에 잠재적인 하이퍼스케일 데이터 센터 허브로 부상"
         },
         {
           "date": "2026-11-27",
@@ -414,20 +435,13 @@
           "milestone": "정책·법령 발표",
           "source": "sggp_org_vn",
           "title_ko": "호치민시, Cai Mep-Thi Vai 항구 단지, 연결 계획 가속화"
-        },
-        {
-          "date": "2026-11-26",
-          "stage": "COMPLETION",
-          "milestone": "준공·운영 개시",
-          "source": "en_prnasisa",
-          "title_ko": "Prodezi 산업단지는 베트남 남부의 친환경 산업 개발 및 투자 준비를 향상시킵니다."
         }
       ],
-      "next_watch": "낙찰자 선정 및 계약 서명 일정 확인",
-      "latest_insight": "",
-      "latest_article_date": "2026-11-30",
+      "next_watch": "응에안성 추가 FDI 유입 규모 및 생산량 확대 추이",
+      "latest_insight": "응에안성이 주요 제조허브로 성장 중. 전자부품·음향장비 생산 본격화로 베트남 북부 산업단지 경쟁력 강화 추세",
+      "latest_article_date": "2026-12-01",
       "article_count": 8,
-      "haiku_count": 0,
+      "haiku_count": 2,
       "kpi_targets": []
     },
     "VN-TRAN-2055": {
@@ -450,62 +464,51 @@
         {
           "date": "2026-12-01",
           "stage": "COMPLETION",
-          "milestone": "2026년 12월 상업운영 개시 예정",
+          "milestone": "2026년 12월 상업운영 개시",
           "source": "Wikipedia",
           "title_ko": "롱탄(Long Thanh) 국제공항 도로 접근 및 순환도로 3 완성"
         },
         {
-          "date": "2026-11-26",
+          "date": "2026-11-27",
           "stage": "COMPLETION",
           "milestone": "준공·운영 개시",
-          "source": "VNA",
-          "title_ko": "롱탄 공항: 2026년 12월 완공을 앞두고 있는 주요 접근 도로"
+          "source": "VnExpress International, B&Company, Southeast Asia Infrastructure, Wikipedia",
+          "title_ko": "호치민시 지하철 1호선 완전 가동, 2026년 착공"
         },
         {
-          "date": "2026-11-26",
+          "date": "2026-11-27",
+          "stage": "UNKNOWN",
+          "milestone": "APEC 2027 개최국 역할 수행",
+          "source": "vietnamplus",
+          "title_ko": "베트남, APEC 2027을 통해 지역 경제 유대 강화"
+        },
+        {
+          "date": "2026-11-27",
+          "stage": "PLANNING",
+          "milestone": "기사 내용 접근 불가",
+          "source": "vietnamnews_vn",
+          "title_ko": "포럼은 베트남의 자금 흐름 개발을 촉진합니다"
+        },
+        {
+          "date": "2026-11-27",
+          "stage": "UNKNOWN",
+          "milestone": "기사 내용 분석 불가",
+          "source": "vietnamnews_vn",
+          "title_ko": "중앙은행, 결제 시스템 모니터링 지표 강화"
+        },
+        {
+          "date": "2026-11-27",
           "stage": "PLANNING",
           "milestone": "정책·법령 발표",
-          "source": "VNA, Long Thanh Airport Set To Open In December 2026: What Travelers Need to Know, Long Thanh Airport to boost economic growth and transport connectivity",
-          "title_ko": "비엔호아 – 붕타우 고속도로 및 호치민시 순환도로 3, 2026년 12월 완공 예정"
-        },
-        {
-          "date": "2026-11-26",
-          "stage": "PLANNING",
-          "milestone": "SEMIEXPO Vietnam 2026 개최 (12월)",
-          "source": "sggp_org_vn",
-          "title_ko": "호치민시, 글로벌 반도체 물결을 포착하기 위해 인프라 가속화"
+          "source": "news_tuoitre_vn",
+          "title_ko": "독일 헤센은 호치민시에 있는 베트남 국제 금융 센터를 위해 프랑크푸르트 전문 지식을 공유하고 싶어합니다."
         }
       ],
-      "next_watch": "롱탄공항 개항 시기(2026년말~2027-28년)에 따른 연계 개통",
-      "latest_insight": "도로망 확장사업이 착공 중(80% 진행률)이며 2026년 완공 예정. 롱탄공항 개항 연동으로 보아 사업 완료 후 운영단계 진입 임박한 상황.",
+      "next_watch": "2026년 말 완공 여부 및 롱탄공항 개항 일정 확인",
+      "latest_insight": "익스프레스웨이 확장 거의 완료 단계. 롱탄공항 개항(2026-2028년)과 연계된 운영 단계로의 전환 임박. 교통 연결성 개선으로 인프라 완성도 높음.",
       "latest_article_date": "2026-12-01",
       "article_count": 8,
-      "haiku_count": 3,
-      "kpi_targets": []
-    },
-    "VN-URB-METRO-2030": {
-      "plan_id": "VN-URB-METRO-2030",
-      "title_ko": "VN-URB-METRO-2030",
-      "sector": "Smart City",
-      "area": "도시·교통·산업 (Urban & Transport)",
-      "current_stage": "CONSTRUCTION",
-      "stage_label_ko": "건설·시공 단계",
-      "stage_color": "EF4444",
-      "stage_order": 3,
-      "stage_history": [
-        {
-          "date": "2026-11-26",
-          "stage": "CONSTRUCTION",
-          "milestone": "착공·건설 진행 중",
-          "source": "bazaarvietnam_vn",
-          "title_ko": "롱샴 Xuân Hè 2027: Một làn sóng thời trang Pháp kiểu mới"
-        }
-      ],
-      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
-      "latest_insight": "",
-      "latest_article_date": "2026-11-26",
-      "article_count": 1,
-      "haiku_count": 0,
+      "haiku_count": 5,
       "kpi_targets": []
     },
     "VN-SMART-2025": {
