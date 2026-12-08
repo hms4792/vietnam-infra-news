@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-08 00:22",
+  "generated_at": "2026-12-08 22:19",
   "model": "claude-haiku-4-5-20251001",
-  "total_articles": 53,
-  "haiku_used": 14,
+  "total_articles": 57,
+  "haiku_used": 13,
   "stage_summary": {
-    "PLANNING": 18,
-    "TENDERING": 7,
-    "CONSTRUCTION": 8,
-    "COMPLETION": 7,
-    "OPERATION": 7,
-    "UNKNOWN": 6
+    "PLANNING": 20,
+    "TENDERING": 8,
+    "CONSTRUCTION": 10,
+    "COMPLETION": 5,
+    "OPERATION": 9,
+    "UNKNOWN": 5
   },
   "articles": [
     {
@@ -34,7 +34,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:21"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-01",
@@ -53,12 +53,12 @@
       "rule_conf": 0.524,
       "stage": "OPERATION",
       "confidence": 0.85,
-      "milestone": "2026년 110호 규정 발효 및 시행",
-      "next_watch": "수거·재활용 인프라 고도화 완성도 및 60% 처리 목표 달성",
-      "insight": "EPR 의무시행(2024년~)이 진행 중이며 규정 발효로 운영 단계 진입. 재활용 인프라 고도화는 사업 확장·성과관리 필수 과제",
-      "stage_reason": "2024년 의무시행 중, 2026년 규정 발효로 운영 단계 진행",
+      "milestone": "2026년 110호 규정 시행 및 수거·재활용 인프라 고도화",
+      "next_watch": "연간 2,530만톤 중 60% 처리 목표 달성률 모니터링",
+      "insight": "EPR 의무시행(2024년~)이 진행 중이며, 규정 발효(2026.5.25)로 본격 운영 단계 진입. 수거·재활용 인프라 고도화 투자 기회 확대 예상",
+      "stage_reason": "2024년 의무시행 중이며 2026년 규정 발효로 운영 확대 단계",
       "haiku_used": true,
-      "analyzed_at": "2026-12-08 00:21"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-02",
@@ -82,7 +82,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:21"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-02",
@@ -106,7 +106,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:21"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-02",
@@ -130,7 +130,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.67)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:21"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-02",
@@ -154,7 +154,55 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.98)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:21"
+      "analyzed_at": "2026-12-08 22:18"
+    },
+    {
+      "date": "2026-12-08",
+      "province": "",
+      "sector": "Solid Waste",
+      "title_ko": "하버드 박사 기계공학과 출신, 석유 및 가스 장비 관련 업무를 하던 사람 발견: 16년 만에 베트남으로 귀국, 50세 이상, 새우 머리와 껍질을 수집하여 가공하여 국내외 판매 제품으로 가공하는 회사 설립",
+      "title_en": "Discovered a former Mechanical Engineering student with a Harvard PhD, used to work related to oil and gas equipment: Returned to Vietnam after 16 years, over 50 years old, established a company to collect shrimp heads and shells, processing them into products sold throughout the country and abroad",
+      "summary_ko": "①사업명: 새우 머리·껍질 수거 및 가공 사업 ②규모: 국내·해외 판매 확대 중(구체적 수치 미상) ③진행단계: 운영 중 ④주요기관: 개인 창업사(Harvard PhD 보유 귀국 사업가) ⑤일정: 지속적 사업 확장 진행 중. 국가 폐기물 관리정책(VN-SWM-NATIONAL-2030)과 연계한 순환경제 모델로 수산업 부산물의 고부가가치화 추진.",
+      "summary_en": "From the parts that are often discarded in the process of processing fish and seafood, the Harvard Master's business has researched and developed a series of valuable products.",
+      "source": "kenh14",
+      "url": "https://kenh14.vn/phat-hien-cuu-sinh-vien-ky-thuat-co-khi-co-bang-ts-harvard-tung-lam-viec-lien-quan-thiet-bi-dau-khi-ve-viet-nam-sau-16-nam-ngoai-50-tuoi-lap-cong-ty-thu-gom-dau-vo-tom-che-thanh-san-pham-ban-khap-ca-nuoc-va-nuoc-ngoai-215261208120322606.chn",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "VN-SWM-NATIONAL-2030",
+      "plan_id": "VN-SWM-NATIONAL-2030",
+      "rule_stage": "OPERATION",
+      "rule_conf": 0.867,
+      "stage": "OPERATION",
+      "confidence": 0.867,
+      "milestone": "운영 성과 업데이트",
+      "next_watch": "분기 성과 및 확장 투자 계획 발표 여부",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 0.87)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-08 22:18"
+    },
+    {
+      "date": "2026-12-08",
+      "province": "",
+      "sector": "Solid Waste",
+      "title_ko": "공예 마을이 오염의 중심지가 됨",
+      "title_en": "Craft villages become pollution hotspots",
+      "summary_ko": "①수공예마을 폐기물 오염 관리 ②경상북도 흥옌성 명카이마을 폐플라스틱 재활용단지 ③운영 중 ④베트남 환경부, 지방정부 ⑤폐기물 분류체계 개선 및 근로환경 안전기준 수립 필요. VN-SWM-NATIONAL-2030 마스터플랜에 따른 종합폐기물관리 정책 추진 단계로, 개별 소규모 재활용업체의 환경오염·보건문제 해결을 위한 제도적 개선 시급",
+      "summary_en": "Scrap recycling contributes to utilizing resources, creating jobs and maintaining livelihoods for thousands of workers. But behind the rudimentary activities in many craft villages are countless consequences for the environment and human health. Going to some craft villages, I had the opportunity to \"see the market\" and clearly feel the level of pollution",
+      "source": "nhandan_vn",
+      "url": "https://nhandan.vn/nhung-lang-nghe-thanh-diem-nong-o-nhiem-post1008228.html",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "VN-SWM-NATIONAL-2030",
+      "plan_id": "VN-SWM-NATIONAL-2030",
+      "rule_stage": "PLANNING",
+      "rule_conf": 1.0,
+      "stage": "PLANNING",
+      "confidence": 1.0,
+      "milestone": "정책·법령 발표",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-03",
@@ -178,7 +226,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.82)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:21"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-03",
@@ -202,7 +250,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:21"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-07",
@@ -210,23 +258,47 @@
       "sector": "Bilateral",
       "title_ko": "신기술 혁신으로 공기 중 신선한 물을 포착하여 햇빛을 깨끗한 연료로 전환",
       "title_en": "New technology breakthrough captures fresh water from the air, turning sunlight into clean fuel",
-      "summary_ko": "베트남이 공기 중 담수를 채취하고 태양광을 청정 연료로 전환하는 획기적인 신기술을 개발했다. 이 기술은 물 자원 부족 문제 해결과 재생에너지 확대에 기여할 것으로 예상된다.",
+      "summary_ko": "기사 제목만 제공되고 본문 내용이 없어 정확한 분석이 불가합니다. 제목 기반으로는 ①공기에서 담수 추출 및 태양광 연료 기술 ②구체적 규모 미상 ③계획/연구 단계로 추정 ④발주처·시공사 미상 ⑤일정 미상입니다. 완전한 기사 본문 제공 필요합니다.",
       "summary_en": "Materials that collect fresh water from the air using new materials and solar energy, \"artificial lotus leaves\" that produce clean fuel right on the sea surface or liquid metal textiles that warn of diseases... Scientific breakthroughs that go beyond traditional boundaries are opening up practical solutions to the problem of source security.",
       "source": "vneconomy",
       "url": "https://vneconomy.vn/dot-pha-cong-nghe-moi-thu-nuoc-ngot-tu-khong-khi-bien-anh-nang-thanh-nhien-lieu-sach.htm",
       "ctx_grade": "MEDIUM",
       "ctx_plans": "VN-WAT-RESOURCES",
       "plan_id": "VN-WAT-RESOURCES",
-      "rule_stage": "UNKNOWN",
-      "rule_conf": 0.0,
-      "stage": "UNKNOWN",
-      "confidence": 0.95,
-      "milestone": "신기술 개발 완료",
-      "next_watch": "기술 상용화 및 파일럿 프로젝트 추진 여부",
-      "insight": "물 자원 부족 해결과 재생에너지 확대를 위한 기초 기술 개발 단계로, 실제 인프라 사업화까지는 추가 계획 단계 필요",
-      "stage_reason": "VN-WAT-RESOURCES 사업과 직접 연계 없는 순수 기술 개발 기사",
-      "haiku_used": true,
-      "analyzed_at": "2026-12-08 00:21"
+      "rule_stage": "CONSTRUCTION",
+      "rule_conf": 0.982,
+      "stage": "CONSTRUCTION",
+      "confidence": 0.982,
+      "milestone": "착공·건설 진행 중",
+      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 0.98)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-08 22:18"
+    },
+    {
+      "date": "2026-12-08",
+      "province": "",
+      "sector": "General",
+      "title_ko": "수자원 계획을 현실화하는 것: 언론의 연결 역할",
+      "title_en": "Bringing water resources planning to life: The connecting role of the press",
+      "summary_ko": "베트남 수자원 계획을 실생활에 반영하기 위한 언론의 연결 역할을 다룬 기사. 101주년 혁명 언론의 날을 기념하며 수자원 관리와 환경 문제에 대한 언론의 중요성을 강조하고 있습니다.",
+      "summary_en": "With 10 years of companionship in the field of water resources and environment, Environment and Life e-Magazine has contributed to spreading specialized information, connecting policy with practice. Evaluating these contributions, Mr. Trieu Duc Huy, Deputy General Director of the National Center for Water Resources Planning and Investigation (NAWAPI), shared about the role of the Journal, the effectiveness of coordination between the two units and expectations of expanding cooperation in the future.",
+      "source": "Moi truong & Cuoc song",
+      "url": "https://moitruong.net.vn/de-quy-hoach-tai-nguyen-nuoc-di-vao-cuoc-song-vai-tro-ket-noi-cua-bao-chi-105058.html",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "VN-WAT-RESOURCES",
+      "plan_id": "VN-WAT-RESOURCES",
+      "rule_stage": "PLANNING",
+      "rule_conf": 1.0,
+      "stage": "PLANNING",
+      "confidence": 1.0,
+      "milestone": "정책·법령 발표",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-03",
@@ -250,7 +322,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.82)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:21"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-03",
@@ -274,7 +346,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:21"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-02",
@@ -293,12 +365,12 @@
       "rule_conf": 0.65,
       "stage": "OPERATION",
       "confidence": 0.75,
-      "milestone": "폐수 처리 시스템 운영 중 결함 발생",
-      "next_watch": "해자 오염 개선을 위한 폐수처리 시설 개선 계획 수립",
-      "insight": "수천억 동 투자 프로젝트가 준공되었으나 운영 단계에서 폐수 처리 문제 미해결. 시설 성능 개선 및 유지보수 강화 필요",
-      "stage_reason": "준공 후 운영 중 환경 문제 지속 발생",
+      "milestone": "폐수처리 인프라 완공 후 운영 단계",
+      "next_watch": "폐수처리 시스템 개선 및 오염 개선 모니터링",
+      "insight": "준공 후 운영 단계에서 폐수처리 기능 부재로 인한 환경 문제 발생. 인프라 개선 투자 필요성 증대",
+      "stage_reason": "준공된 인프라의 운영 문제 발생 단계",
       "haiku_used": true,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-03",
@@ -319,10 +391,10 @@
       "confidence": 0.95,
       "milestone": "시베리안웰니스 호치민시 사무소 개설",
       "next_watch": "VN-WW-2030 사업과의 연관성 확인 필요",
-      "insight": "기사 내용이 단순 상업용 사무소 개설로, 베트남 국가 인프라 사업과 무관한 민간기업 활동",
-      "stage_reason": "인프라 사업과 완전히 무관한 기사",
+      "insight": "기사는 개별 기업의 사무소 개설로, VN-WW-2030 마스터플랜과 무관한 순수 비즈니스 뉴스입니다.",
+      "stage_reason": "인프라 사업과 무관한 기업 활동",
       "haiku_used": true,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-04",
@@ -330,23 +402,23 @@
       "sector": "Waste Water",
       "title_ko": "호안끼엠 호수 옆 Gelex의 약 1헥타르 부지: 전력 산업 공장에서 호수 전망을 갖춘 5성급 호텔까지",
       "title_en": "Gelex's nearly 1 hectare plot of land next to Hoan Kiem Lake: From the power industry factory to a 5-star hotel with lake view",
-      "summary_ko": "①Fairmont Hanoi(페어몬트 하노이) ②약 1ha(9,934m²) ③준공(운영 중) ④발주처: 하노이시, 시공사/투자자: Gelex(지렉스그룹) ⑤2017년 투자승인, 2020년 계획조정 완료 후 개발 진행 중. 호안끼엠호수 인접 프리미엄 위치에서 전자산업 공장 시설을 5성급 호텔·상업·오피스 복합시설로 재개발하는 도시재생 프로젝트",
+      "summary_ko": "①페어몬트 하노이 호텔 복합개발사업 ②부지면적 9,934m² ③승인단계(2017년 투자승인, 2020년 조정) ④발주처: 하노이시정부, 시공사: Gelex그룹 ⑤호안끼엠 호수 인근 프리미엄 5성 호텔·상업·오피스 복합단지로 개발 중",
       "summary_en": "Once a factory area and guest house of electricity industry enterprises, Gelex's nearly 1 hectare land area close to Hoan Kiem Lake has now become the Fairmont Hanoi hotel. Notably, the clearance of a series of neighboring projects in 2026 has opened up a direct view of Hoan Kiem Lake for the hotel.",
       "source": "cafef",
       "url": "https://cafef.vn/khu-dat-gan-1ha-sat-ho-guom-cua-gelex-tu-nha-xuong-nganh-dien-den-khach-san-5-sao-view-ho-188261204102819951.chn",
       "ctx_grade": "MEDIUM",
       "ctx_plans": "VN-WW-2030",
       "plan_id": "VN-WW-2030",
-      "rule_stage": "COMPLETION",
-      "rule_conf": 0.649,
-      "stage": "OPERATION",
-      "confidence": 0.95,
-      "milestone": "Fairmont Hanoi 호텔 준공 및 운영 개시",
-      "next_watch": "복합시설 상업화 진행 및 점유율 확대 추이",
-      "insight": "호안끼엠 호수 인접 프리미엄 입지에서 도시재생을 통한 고부가가치 복합개발 완료. 5성급 호텔·상업·오피스 복합시설 운영 개시로 도심 관광·비즈니스 거점 역할 수행 중.",
-      "stage_reason": "2020년 계획조정 후 준공 완료, 현재 운영 단계",
-      "haiku_used": true,
-      "analyzed_at": "2026-12-08 00:22"
+      "rule_stage": "CONSTRUCTION",
+      "rule_conf": 0.77,
+      "stage": "CONSTRUCTION",
+      "confidence": 0.77,
+      "milestone": "착공·건설 진행 중",
+      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 0.77)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-04",
@@ -364,13 +436,13 @@
       "rule_stage": "UNKNOWN",
       "rule_conf": 0.0,
       "stage": "UNKNOWN",
-      "confidence": 1.0,
+      "confidence": 0.95,
       "milestone": "자동차 모터쇼 개최",
-      "next_watch": "Geely 베트남 시장 진출 추이 모니터링",
-      "insight": "본 기사는 인프라 사업과 무관한 자동차 마케팅 이벤트로, VN-WW-2030 마스터플랜과 직접 연관성 없음",
-      "stage_reason": "자동차 판매 이벤트로 인프라 사업과 무관",
+      "next_watch": "Geely 베트남 시장 진출 규모 및 판매 성과",
+      "insight": "자동차 제조업체의 소비자 마케팅 활동으로 인프라 사업과 무관. 베트남 모빌리티 쇼는 차량 전시·판매 프로모션 이벤트이며 교통 인프라 개발과 직접 연관성 없음.",
+      "stage_reason": "자동차 판매 마케팅으로 인프라 사업 무관",
       "haiku_used": true,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-07",
@@ -378,23 +450,23 @@
       "sector": "Waste Water",
       "title_ko": "로봇은 TECHFEST Hung Yen 2026에서 수십억 달러의 비용과 일련의 뛰어난 기술을 사용합니다.",
       "title_en": "Robots cost billions and a series of outstanding technologies at TECHFEST Hung Yen 2026",
-      "summary_ko": "①TECHFEST 흥옌 2026 ②수십억 동 규모 로봇 및 첨단기술 전시 ③계획/전시 단계 ④흥옌성 정부, 베트남 과학기술부 ⑤2026년 12월 개최. 차세대 로봇, 폐수처리(VN-WW-2030) 관련 환경기술 등 미래 산업 기술 전시로 과학기술 혁신 추진",
+      "summary_ko": "①TECHFEST 흥옌 2026 과학기술혁신 축제 ②로봇 가격 4-5만 달러, 휴머노이드 로봇 전시 ③운영 중(2026년 12월 7일 개최) ④흥옌성 주최, 로봇기술팀 ⑤AI 베트남어 음성인식 최적화 중, 자동 운영 준비 진행",
       "summary_en": "(Dan Tri) - Dancing humanoid robots, students practicing chest compressions to save lives, flying devices that help create urban replicas, and electric powered bicycles are technological highlights at TECHFEST Hung Yen 2026.",
       "source": "dantri_vn",
       "url": "https://dantri.com.vn/cong-nghe/robot-gia-tien-ty-va-loat-cong-nghe-noi-bat-tai-techfest-hung-yen-2026-20261207185146886.htm",
       "ctx_grade": "MEDIUM",
       "ctx_plans": "VN-WW-2030",
       "plan_id": "VN-WW-2030",
-      "rule_stage": "PLANNING",
+      "rule_stage": "OPERATION",
       "rule_conf": 1.0,
-      "stage": "PLANNING",
+      "stage": "OPERATION",
       "confidence": 1.0,
-      "milestone": "정책·법령 발표",
-      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "milestone": "운영 성과 업데이트",
+      "next_watch": "분기 성과 및 확장 투자 계획 발표 여부",
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-07",
@@ -418,7 +490,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "None",
@@ -442,7 +514,31 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
+    },
+    {
+      "date": "2026-12-08",
+      "province": "",
+      "sector": "Industrial Parks",
+      "title_ko": "환경보호 메시지 확산 및 생태산업단지 조성 촉진",
+      "title_en": "Spread the message of environmental protection and promote the development of eco-industrial parks",
+      "summary_ko": "베트남이 환경보호 메시지를 확산하고 생태산업단지 발전을 추진하고 있습니다. 페트로 VN 등 주요 기업들이 참여하여 환경 친화적 산업 개발을 도모하고 있으며, 지속가능한 발전을 위한 환경정책이 강화되는 추세입니다.",
+      "summary_en": "Appreciating the contributions of Environment and Life Magazine, Mr. Truong Van Phong, Deputy Head of the Management Board of Export Processing and Industrial Zones of the City. Ho Chi Minh City (HEPZA), expects the Magazine to continue to promote its role as a bridge, contributing to promoting the development of eco-industrial parks.",
+      "source": "Moi truong & Cuoc song",
+      "url": "https://moitruong.net.vn/lan-toa-thong-diep-bao-ve-moi-truong-thuc-day-phat-trien-khu-cong-nghiep-sinh-thai-105123.html",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "VN-ENV-IND-1894",
+      "plan_id": "VN-ENV-IND-1894",
+      "rule_stage": "PLANNING",
+      "rule_conf": 1.0,
+      "stage": "PLANNING",
+      "confidence": 1.0,
+      "milestone": "정책·법령 발표",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-08",
@@ -450,23 +546,23 @@
       "sector": "General",
       "title_ko": "온라인 경쟁에서 인식 변화까지: 환경 보호에 대한 지식 확산",
       "title_en": "From online competition to changing awareness: Spreading knowledge about environmental protection",
-      "summary_ko": "온라인 대회를 통한 환경보호 인식 제고 및 지식 확산을 다룬 기사. 베트남에서 환경 보호 관련 온라인 경진대회 개최로 국민의 환경 의식 변화와 지식 전파를 추진하고 있습니다.",
+      "summary_ko": "① 환경보호 인식 제고 온라인 경진대회\n② 구체적 예산/규모 미기재\n③ 계획·진행 중\n④ 베트남 환경미디어센터(MOI TRUONG CS)\n⑤ 2026년 12월 8일 보도, 지속적 환경교육 캠페인 추진 중. VN-ENV-NATURA 마스터플랜과 연계된 국가 환경 인식 개선 이니셔티브",
       "summary_en": "The online quiz \"Learn about Environmental Protection\" organized by the Vietnam Water and Environment Association, Environment and Life e-Magazine in collaboration with Hanoi University of Natural Resources and Environment has contributed to bringing environmental knowledge, policies and laws closer to people through a new, practical and interactive form of communication.",
       "source": "Moi truong & Cuoc song",
       "url": "https://moitruong.net.vn/tu-cuoc-thi-truc-tuyen-den-thay-doi-nhan-thuc-lan-toa-kien-thuc-bao-ve-moi-truong-105056.html",
       "ctx_grade": "MEDIUM",
       "ctx_plans": "VN-ENV-NATURA",
       "plan_id": "VN-ENV-NATURA",
-      "rule_stage": "COMPLETION",
-      "rule_conf": 0.9,
-      "stage": "COMPLETION",
-      "confidence": 0.9,
-      "milestone": "준공·운영 개시",
-      "next_watch": "상업운전 성과 지표 (처리량·발전량) 첫 보고",
+      "rule_stage": "PLANNING",
+      "rule_conf": 0.971,
+      "stage": "PLANNING",
+      "confidence": 0.971,
+      "milestone": "정책·법령 발표",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 0.90)",
+      "stage_reason": "규칙기반 (신뢰도 0.97)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-01",
@@ -490,7 +586,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.95)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-02",
@@ -514,7 +610,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.89)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-02",
@@ -538,7 +634,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.97)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-03",
@@ -562,7 +658,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-03",
@@ -581,12 +677,12 @@
       "rule_conf": 0.6,
       "stage": "UNKNOWN",
       "confidence": 0.95,
-      "milestone": "교육·취업 연계 프로그램",
-      "next_watch": "인프라 사업과 무관한 교육 뉘스",
-      "insight": "본 기사는 VN-PWR-PDP8 마스터플랜과 완전히 무관한 대학-기업 연계 교육 프로그램 관련 콘텐츠로, 전력·인프라 사업 추적 대상 아님",
-      "stage_reason": "인프라 사업과 무관",
+      "milestone": "교육 프로그램 운영",
+      "next_watch": "인프라 사업과 무관한 교육·채용 관련 뉘스",
+      "insight": "본 기사는 VN-PWR-PDP8 마스터플랜과 무관한 대학-기업 연계 교육 프로그램으로 인프라 사업 진행상황 추적에 불필요",
+      "stage_reason": "인프라 사업 무관 교육 뉘스",
       "haiku_used": true,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-03",
@@ -610,7 +706,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.75)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-03",
@@ -634,7 +730,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-04",
@@ -658,7 +754,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.70)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-01",
@@ -682,7 +778,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-04",
@@ -706,7 +802,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-04",
@@ -714,7 +810,7 @@
       "sector": "Power",
       "title_ko": "전원 및 그리드에 대한 투자를 가속화하여 성장 여지를 창출합니다.",
       "title_en": "Accelerate investment in power sources and grids, creating room for growth",
-      "summary_ko": "①전력원 및 송배전망 투자 가속화 프로젝트 ②구체적 규모 미상(에너지 성장 동력 확보 목표) ③계획 단계 ④베트남 정부(에너지부, 발전공사 등) ⑤재생에너지 중심 전력 공급망 확대를 위한 투자 추진(2026년 말 발표 기준)",
+      "summary_ko": "①전력원 및 전력망 투자 가속화 프로젝트 ②재정재원 지원 필요(구체적 규모 미제시) ③계획단계 ④베트남 정부·전력부문 관계기관 ⑤2026년 말 발표기사로 향후 세부 투자계획 수립 필요. PDP8 재생에너지 목표달성을 위한 정책 추진 단계",
       "summary_en": "Ensuring energy security is not only about meeting enough electricity in the short term, but also requires long-term, synchronous investment capacity from the generation source to the transmission system. Faced with large capital needs and bottlenecks in mechanisms, premises, and technology, EVN is focusing on implementing key projects and diversifying sources.",
       "source": "cand_vn",
       "url": "https://cand.vn/tang-toc-dau-tu-nguon-luoi-dien-tao-du-dia-tang-truong-post829545.html",
@@ -722,15 +818,15 @@
       "ctx_plans": "VN-PWR-PDP8-RENEWABLE",
       "plan_id": "VN-PWR-PDP8-RENEWABLE",
       "rule_stage": "PLANNING",
-      "rule_conf": 0.748,
+      "rule_conf": 1.0,
       "stage": "PLANNING",
-      "confidence": 0.748,
+      "confidence": 1.0,
       "milestone": "정책·법령 발표",
       "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 0.75)",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-04",
@@ -748,13 +844,13 @@
       "rule_stage": "UNKNOWN",
       "rule_conf": 0.0,
       "stage": "UNKNOWN",
-      "confidence": 0.9,
-      "milestone": "해당 없음",
-      "next_watch": "베트남 수소 에너지 정책 동향 모니터링",
-      "insight": "기사는 글로벌 수소 시장의 일반적 동향을 다루며, VN-PWR-PDP8-RENEWABLE 사업의 구체적 진행 현황과 무관한 내용으로 판단됨",
-      "stage_reason": "사업 특정 정보 부재",
+      "confidence": 0.95,
+      "milestone": "수소 시장 현황 분석",
+      "next_watch": "베트남 수소 에너지 정책 발표 모니터링",
+      "insight": "글로벌 수소 시장의 성숙기 진입으로 베트남의 재생에너지 전환 전략 재검토 필요. 구체적인 사업 추진 현황 미확인",
+      "stage_reason": "기사는 글로벌 수소 시장 분석으로 VN-PWR-PDP8-RENEWABLE 사업 진행단계와 무관",
       "haiku_used": true,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-04",
@@ -762,7 +858,7 @@
       "sector": "Power",
       "title_ko": "Petronas thay ExxonMobil tại mỏ Cá Voi Xanh, dầu khí Viet Nam sắp đón hàng tỷ USD",
       "title_en": "Petronas thay ExxonMobil tại mỏ Cá Voi Xanh, dầu khí Việt Nam sắp đón hàng tỷ USD",
-      "summary_ko": "①카 보이 싱(Cá Voi Xanh) 가스전 개발사업 ②총 매장량 248억m³ 가스, 연간 70억m³생산, 정부수익 200억달러 이상 ③승인단계(투자등록증 획득, FID는 2027년4분기~2028년1분기 예정) ④발주처:베트남 상공부, 개발사:페트로나스(53.75%), PVEP(21.25%), 페트로베트남(25%) ⑤2030년4분기 가스공급 개시, 2027년말 최종투자결정(FID) 목표",
+      "summary_ko": "①카 보이 싱(Cá Voi Xanh) 가스전 개발사업 ②총 매장량 248억m³(예상 회수량 150억m³), 연간 70억m³공급 가능, 정부 수익 200억 달러 이상 ③승인(투자등록증 획득) ④페트로나스(PCVL 53.75%), 베트남석유공사(25%), PVEP(21.25%), 베트남 상무부 ⑤2027년 4분기~2028년 1분기 최종투자결정(FID), 2030년 4분기 초기 가스 공급 예정",
       "summary_en": "Việc Petronas tiếp quản dự án khí Cá Voi Xanh được kỳ vọng tạo động lực mới cho ngành dầu khí Việt Nam. Theo Chứng khoán Vietcap, vốn đầu tư thăm dò và khai thác dầu khí trong giai đoạn 2026-2030 có thể đạt 12,4 tỷ USD, trong bối cảnh nhu cầu năng lượng trong nước tiếp tục tăng cao.",
       "source": "sputniknews",
       "url": "https://kevesko.vn/20261204/petronas-thay-exxonmobil-tai-mo-ca-voi-xanh-dau-khi-viet-nam-sap-don-hang-ty-usd--45281974.html",
@@ -770,15 +866,15 @@
       "ctx_plans": "VN-PWR-PDP8-RENEWABLE",
       "plan_id": "VN-PWR-PDP8-RENEWABLE",
       "rule_stage": "PLANNING",
-      "rule_conf": 0.826,
-      "stage": "PLANNING",
-      "confidence": 0.826,
-      "milestone": "정책·법령 발표",
-      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
-      "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 0.83)",
-      "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "rule_conf": 0.609,
+      "stage": "TENDERING",
+      "confidence": 0.85,
+      "milestone": "2027년 4분기~2028년 1분기 최종투자결정(FID)",
+      "next_watch": "FID 승인 및 EPC 계약 체결, 2030년 가스 생산 일정 진행",
+      "insight": "페트로나스 주도의 카 보이 싱 가스전이 투자등록증 획득 후 FID 단계 진입. 2030년 연간 70억m³ 공급으로 베트남 에너지 안보 강화 예상. 정부 200억 달러 이상 수익 기대.",
+      "stage_reason": "투자등록증 획득 완료, FID 임박한 입찰·투자 단계",
+      "haiku_used": true,
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-03",
@@ -796,13 +892,13 @@
       "rule_stage": "UNKNOWN",
       "rule_conf": 0.0,
       "stage": "UNKNOWN",
-      "confidence": 0.95,
-      "milestone": "베트남 인프라 사업과 무관",
-      "next_watch": "VN-OG-2030 관련 공식 발표 모니터링",
-      "insight": "국제 유가 변동 소식으로 베트남 에너지 인프라 사업과 직접적 연관성 없음. 마스터플랜 진행상황 추적 불가.",
-      "stage_reason": "베트남 인프라와 완전히 무관한 아제르바이잔 석유가격 기사",
+      "confidence": 1.0,
+      "milestone": "해당 없음",
+      "next_watch": "베트남 인프라 관련 기사 모니터링",
+      "insight": "본 기사는 아제르바이잔 석유 가격 변동을 다루고 있으며 베트남 OG-2030 사업과 무관합니다.",
+      "stage_reason": "베트남 인프라와 완전히 무관",
       "haiku_used": true,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-04",
@@ -826,7 +922,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-04",
@@ -834,7 +930,7 @@
       "sector": "General",
       "title_ko": "노면 확장 계획 전 Huu Street 보도까지",
       "title_en": "To Huu Street sidewalk before the road surface expansion plan",
-      "summary_ko": "①사업명: 떠우 거리 보도 및 도로 확장 사업 ②규모: 떠우 거리 보도 및 도로면 확장 ③진행단계: 계획 ④주요기관: 하노이시 도시개발 담당부처 ⑤일정: 도로 확장 방안 검토 중",
+      "summary_ko": "①사업명: 토후 거리 보도 및 도로 확장 사업 ②규모: 미상(하노이 도시 기반시설) ③진행단계: 계획 ④주요기관: 하노이시 정부, 도시개발부처 ⑤일정: 진행 중인 도로 보수 및 지하시설 공사 완료 필요",
       "summary_en": "Hanoi plans to cut sidewalks and widen To Huu street from 1 m to 3.5 m on each side, extending 3.15 km. Along the route, many sidewalks are under underground infrastructure construction, patched up, and encroached by vehicles. During rush hour, some motorbikes enter the BRT lane or climb onto the sidewalk. Underpasses and bridge piers in Hanoi before being covered with green trees",
       "source": "tienphong_vn",
       "url": "https://tienphong.vn/via-he-duong-to-huu-truoc-phuong-an-mo-rong-mat-duong-post1900002.tpo",
@@ -842,15 +938,15 @@
       "ctx_plans": "VN-HAN-URBAN-2045",
       "plan_id": "VN-HAN-URBAN-2045",
       "rule_stage": "PLANNING",
-      "rule_conf": 1.0,
+      "rule_conf": 0.804,
       "stage": "PLANNING",
-      "confidence": 1.0,
+      "confidence": 0.804,
       "milestone": "정책·법령 발표",
       "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "stage_reason": "규칙기반 (신뢰도 0.80)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-01",
@@ -869,12 +965,12 @@
       "rule_conf": 0.0,
       "stage": "OPERATION",
       "confidence": 0.85,
-      "milestone": "2026년 11월 FDI 등록 완료, 제조 운영 개시",
-      "next_watch": "응에안성 추가 FDI 유입 규모 및 고어텍비나 등 기업 생산 확대 현황",
-      "insight": "응에안성이 제조업 중심의 FDI 허브로 성장 중. 전자부품·스피커 생산으로 북부 산업기지 강화. 지속적 인프라 투자 필요.",
-      "stage_reason": "이미 등록완료, 제조 운영 중단계",
+      "milestone": "2026년 11월 FDI 등록완료, 전자부품 생산 중",
+      "next_watch": "응에안성 추가 FDI 유입 및 제조업 확장 모니터링",
+      "insight": "응에안성은 25.1억 달러 FDI로 제조업 중심지로 성장 중. 럭스셰어-ICT 등 주요 기업 진출로 전자부품·스피커 등 생산 확대 중",
+      "stage_reason": "등록완료·생산 중이므로 운영단계",
       "haiku_used": true,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-01",
@@ -898,7 +994,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-01",
@@ -917,12 +1013,12 @@
       "rule_conf": 0.0,
       "stage": "PLANNING",
       "confidence": 0.6,
-      "milestone": "Long Thanh 데이터센터 허브 타당성 검토 중",
-      "next_watch": "AI 수요 기반 구체적 개발계획 및 투자자 참여 모색",
-      "insight": "AI 붐에 따른 데이터센터 수요 증가로 Long Thanh이 전략적 위치로 재평가 중. 전력·냉각·연결성 조건 충족 필요",
-      "stage_reason": "개념 단계, 구체적 사업화 계획 미수립",
+      "milestone": "Long Thanh 데이터센터 허브 조성 검토",
+      "next_watch": "정부 정책 승인 및 부지 선정 현황",
+      "insight": "AI 수요 증가로 베트남 데이터센터 투자 관심 증대. Long Thanh의 인프라 잠재력 평가 단계",
+      "stage_reason": "초기 개념 검토 단계, 구체적 추진 근거 부족",
       "haiku_used": true,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-02",
@@ -946,7 +1042,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-02",
@@ -970,7 +1066,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-02",
@@ -994,7 +1090,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.85)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-02",
@@ -1018,7 +1114,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.87)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-02",
@@ -1042,7 +1138,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.91)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:18"
     },
     {
       "date": "2026-12-01",
@@ -1062,11 +1158,11 @@
       "stage": "CONSTRUCTION",
       "confidence": 0.95,
       "milestone": "2026년 완공 예정, 현재 80% 진행률",
-      "next_watch": "롱탄공항 개항(2026년 말~2027-2028년) 연계 개통 일정",
-      "insight": "주요 인프라 연결도로 최종 단계. 공항 개항 지연 시 완공 후 운영 개시 시점 불확실성 존재. 호치민 광역 교통망 완성 임박.",
-      "stage_reason": "공사 진행 중(80%), 2026년 완공 목표로 준공 직전 단계",
+      "next_watch": "2026년 말 완공 여부 및 롱탄공항 개항 연동 추적",
+      "insight": "HCMC-롱탄 익스프레스웨이 80% 시공 중이며 2026년 완공 임박. 롱탄공항 개항(2026-2028)과 연계되어 주요 교통 인프라로 기능할 예정.",
+      "stage_reason": "22km 익스프레스웨이 80% 착공 진행 중",
       "haiku_used": true,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:19"
     },
     {
       "date": "2026-12-01",
@@ -1083,14 +1179,14 @@
       "plan_id": "VN-TRAN-2055",
       "rule_stage": "COMPLETION",
       "rule_conf": 1.0,
-      "stage": "COMPLETION",
+      "stage": "OPERATION",
       "confidence": 0.95,
       "milestone": "2026년 12월 상업운영 개시",
-      "next_watch": "공항 순환도로 3 및 터미널 1 완전 운영 안정화",
-      "insight": "기술개통(2025.12) 완료 후 상업운영(2026.12) 예정으로 최종 단계 진입. 공항 접근성 개선으로 호치민 대도시권 광역 교통망 완성.",
-      "stage_reason": "기술개통 완료 및 상업운영 개시 임박",
+      "next_watch": "공항 연계 도로망 추가 확충 및 운영 효율성 모니터링",
+      "insight": "롱탄공항 완전 개통으로 호치민 대도시권 교통 인프라 고도화. 항공 수요 증대 예상되며 추가 도로·물류시설 투자 기회 창출",
+      "stage_reason": "기사 작성일 2026년 12월, 상업운영 개시 단계 진입",
       "haiku_used": true,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:19"
     },
     {
       "date": "2026-12-01",
@@ -1109,12 +1205,12 @@
       "rule_conf": 0.0,
       "stage": "COMPLETION",
       "confidence": 0.85,
-      "milestone": "2026년 12월 Long Thanh 공항 개항 예정",
-      "next_watch": "미완성 시설 준공 및 교통 연결성 개선 진행",
-      "insight": "공항 개항이 임박했으나 주요 시설 미완성과 연결성 문제로 개통 지연 위험 존재. 단계적 운영 개시 가능성 주목",
-      "stage_reason": "12월 개항 예정이나 시설 미완성으로 준공 단계 판단",
+      "milestone": "Long Thanh 공항 12월 개통 예정",
+      "next_watch": "시설 완공 및 교통 연결성 확보 현황",
+      "insight": "주요 시설 미완성으로 개통 지연 우려. 인프라 완성도와 서비스 준비 상황 모니터링 필요",
+      "stage_reason": "12월 개통 임박한 완공 단계이나 미완성 시설 존재",
       "haiku_used": true,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:19"
     },
     {
       "date": "2026-12-01",
@@ -1138,7 +1234,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:19"
     },
     {
       "date": "2026-12-01",
@@ -1162,7 +1258,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:19"
     },
     {
       "date": "2026-12-01",
@@ -1186,7 +1282,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:19"
     },
     {
       "date": "2026-12-01",
@@ -1210,7 +1306,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:19"
     },
     {
       "date": "2026-12-01",
@@ -1234,7 +1330,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.87)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:19"
     },
     {
       "date": "2026-12-04",
@@ -1258,7 +1354,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:19"
     },
     {
       "date": "2026-12-02",
@@ -1282,7 +1378,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-08 00:22"
+      "analyzed_at": "2026-12-08 22:19"
     }
   ]
 }
