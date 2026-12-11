@@ -1,16 +1,30 @@
 {
-  "generated_at": "2026-12-10 01:22",
+  "generated_at": "2026-12-11 04:09",
   "plans": {
     "VN-SWM-NATIONAL-2030": {
       "plan_id": "VN-SWM-NATIONAL-2030",
       "title_ko": "VN-SWM-NATIONAL-2030",
       "sector": "Solid Waste",
       "area": "환경 인프라 (Environment)",
-      "current_stage": "TENDERING",
-      "stage_label_ko": "입찰·계약 단계",
-      "stage_color": "F59E0B",
-      "stage_order": 2,
+      "current_stage": "PLANNING",
+      "stage_label_ko": "계획·승인 단계",
+      "stage_color": "3B82F6",
+      "stage_order": 1,
       "stage_history": [
+        {
+          "date": "2026-12-10",
+          "stage": "PLANNING",
+          "milestone": "정책·법령 발표",
+          "source": "cafef",
+          "title_ko": "42세 요리사의 죽음으로 뉴욕 지하철 시스템의 안전에 대한 경고가 울렸습니다."
+        },
+        {
+          "date": "2026-12-10",
+          "stage": "UNKNOWN",
+          "milestone": "SASCO 지속가능성 평가 11년 연속 인정",
+          "source": "sggp_org_vn",
+          "title_ko": "SASCO 11위 베트남 상위 10위권"
+        },
         {
           "date": "2026-12-09",
           "stage": "TENDERING",
@@ -21,23 +35,16 @@
         {
           "date": "2026-12-08",
           "stage": "UNKNOWN",
-          "milestone": "포장재 정책 권장",
+          "milestone": "포장 소재 전환 정책 권고",
           "source": "nhandan_vn",
           "title_ko": "친환경 포장으로 전환"
         },
         {
           "date": "2026-12-08",
-          "stage": "UNKNOWN",
-          "milestone": "식품가공사업으로 인프라와 무관",
+          "stage": "OPERATION",
+          "milestone": "운영 성과 업데이트",
           "source": "kenh14",
           "title_ko": "하버드 박사 기계공학과 출신, 석유 및 가스 장비 관련 업무를 하던 사람 발견: 16년 만에 베트남으로 귀국, 50세 이상, 새우 머리와 껍질을 수집하여 가공하여 국내외 판매 제품으로 가공하는 회사 설립"
-        },
-        {
-          "date": "2026-12-08",
-          "stage": "PLANNING",
-          "milestone": "정책·법령 발표",
-          "source": "nhandan_vn",
-          "title_ko": "공예 마을이 오염의 중심지가 됨"
         },
         {
           "date": "2026-12-08",
@@ -47,10 +54,10 @@
           "title_ko": "응에안(Nghe An): 자발적인 폐기물 수거 장소를 처리하기 위해 군대를 파견했습니다."
         }
       ],
-      "next_watch": "낙찰자 선정 및 계약 서명 일정 확인",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
-      "latest_article_date": "2026-12-09",
-      "article_count": 5,
+      "latest_article_date": "2026-12-10",
+      "article_count": 7,
       "haiku_count": 2,
       "kpi_targets": []
     },
@@ -70,19 +77,12 @@
           "milestone": "정책·법령 발표",
           "source": "Moi truong & Cuoc song",
           "title_ko": "하띤은 2030년까지 농촌 가구의 80%가 깨끗한 물을 섭취할 수 있도록 노력하고 있습니다."
-        },
-        {
-          "date": "2026-12-03",
-          "stage": "COMPLETION",
-          "milestone": "준공·운영 개시",
-          "source": "vietnamplus",
-          "title_ko": "떠이닌(Tay Ninh)에서 순교자 200명의 유해를 추모하고 매장식 거행"
         }
       ],
       "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
       "latest_article_date": "2026-12-09",
-      "article_count": 6,
+      "article_count": 4,
       "haiku_count": 0,
       "kpi_targets": []
     },
@@ -91,37 +91,30 @@
       "title_ko": "VN-WAT-URBAN",
       "sector": "Water Supply/Drainage",
       "area": "환경 인프라 (Environment)",
-      "current_stage": "CONSTRUCTION",
-      "stage_label_ko": "건설·시공 단계",
-      "stage_color": "EF4444",
-      "stage_order": 3,
+      "current_stage": "PLANNING",
+      "stage_label_ko": "계획·승인 단계",
+      "stage_color": "3B82F6",
+      "stage_order": 1,
       "stage_history": [
+        {
+          "date": "2026-12-11",
+          "stage": "PLANNING",
+          "milestone": "정책·법령 발표",
+          "source": "Moi truong & Cuoc song",
+          "title_ko": "[동영상] 베트남은 2030년까지 도시 인구의 100%가 깨끗한 물에 접근할 수 있다는 목표를 세웠습니다."
+        },
         {
           "date": "2026-12-09",
           "stage": "CONSTRUCTION",
           "milestone": "착공·건설 진행 중",
           "source": "vietnamplus",
           "title_ko": "건설산업의 녹색전환: 정책에서 실제 사업으로"
-        },
-        {
-          "date": "2026-12-09",
-          "stage": "PLANNING",
-          "milestone": "정책·법령 발표",
-          "source": "Moi truong & Cuoc song",
-          "title_ko": "하띤은 2030년까지 농촌 가구의 80%가 깨끗한 물을 섭취할 수 있도록 노력하고 있습니다."
-        },
-        {
-          "date": "2026-12-03",
-          "stage": "COMPLETION",
-          "milestone": "준공·운영 개시",
-          "source": "vietnamplus",
-          "title_ko": "떠이닌(Tay Ninh)에서 순교자 200명의 유해를 추모하고 매장식 거행"
         }
       ],
-      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
-      "latest_article_date": "2026-12-09",
-      "article_count": 5,
+      "latest_article_date": "2026-12-11",
+      "article_count": 4,
       "haiku_count": 0,
       "kpi_targets": []
     },
@@ -130,11 +123,18 @@
       "title_ko": "VN-WW-2030",
       "sector": "Waste Water",
       "area": "환경 인프라 (Environment)",
-      "current_stage": "PLANNING",
-      "stage_label_ko": "계획·승인 단계",
-      "stage_color": "3B82F6",
-      "stage_order": 1,
+      "current_stage": "COMPLETION",
+      "stage_label_ko": "준공·개통 완료",
+      "stage_color": "10B981",
+      "stage_order": 4,
       "stage_history": [
+        {
+          "date": "2026-12-10",
+          "stage": "COMPLETION",
+          "milestone": "준공·운영 개시",
+          "source": "Moi truong & Cuoc song",
+          "title_ko": "하노이: 도시 지역 중 10/52개만이 배수 시스템 이관을 완료했습니다."
+        },
         {
           "date": "2026-12-09",
           "stage": "PLANNING",
@@ -159,23 +159,16 @@
         {
           "date": "2026-12-04",
           "stage": "UNKNOWN",
-          "milestone": "자동차 전시회 개최",
+          "milestone": "자동차 모터쇼 개최",
           "source": "vnexpress",
           "title_ko": "베트남 모빌리티 쇼 2026, Geely에서 개최됨"
-        },
-        {
-          "date": "2026-12-03",
-          "stage": "UNKNOWN",
-          "milestone": "시베리안 웰니스 호치민시 사무소 개설",
-          "source": "cafebiz",
-          "title_ko": "시베리안 웰니스(Siberian Wellness)는 호치민시에 새로운 사무소를 개설하여 장기적인 약속을 확인했습니다."
         }
       ],
-      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "next_watch": "상업운전 성과 지표 (처리량·발전량) 첫 보고",
       "latest_insight": "",
-      "latest_article_date": "2026-12-09",
+      "latest_article_date": "2026-12-10",
       "article_count": 8,
-      "haiku_count": 2,
+      "haiku_count": 1,
       "kpi_targets": []
     },
     "VN-ENV-IND-1894": {
@@ -240,17 +233,24 @@
       "title_ko": "VN-PWR-PDP8",
       "sector": "Power",
       "area": "에너지·전력 (Energy & Power)",
-      "current_stage": "COMPLETION",
-      "stage_label_ko": "준공·개통 완료",
-      "stage_color": "10B981",
-      "stage_order": 4,
+      "current_stage": "PLANNING",
+      "stage_label_ko": "계획·승인 단계",
+      "stage_color": "3B82F6",
+      "stage_order": 1,
       "stage_history": [
         {
           "date": "2026-12-08",
-          "stage": "COMPLETION",
-          "milestone": "준공·운영 개시",
+          "stage": "PLANNING",
+          "milestone": "정책·법령 발표",
           "source": "sputniknews",
           "title_ko": "ExxonMobil rời mỏ Cá Voi Xanh, siêu dự án hôn 10 tỷ USD của viet Nam sắp hồi sinh"
+        },
+        {
+          "date": "2026-12-08",
+          "stage": "OPERATION",
+          "milestone": "운영 성과 업데이트",
+          "source": "dantri_vn",
+          "title_ko": "싱가포르에서 Seah Kian Peng과 Bắc Ninh을 비교하는 방법"
         },
         {
           "date": "2026-12-04",
@@ -258,34 +258,13 @@
           "milestone": "착공·건설 진행 중",
           "source": "vtv_vn",
           "title_ko": "Dien Sang은 Dien Bien의 어려운 지역을 개발하는 길을 열었습니다."
-        },
-        {
-          "date": "2026-12-04",
-          "stage": "PLANNING",
-          "milestone": "정책·법령 발표",
-          "source": "h24_vn",
-          "title_ko": "포드 머스탱 마하-E 전기 자동차가 수십억 동의 가치를 잃었습니다. 무슨 일이 일어나고 있나요?"
-        },
-        {
-          "date": "2026-12-03",
-          "stage": "UNKNOWN",
-          "milestone": "인프라 사업과 무관",
-          "source": "tienphong_vn",
-          "title_ko": "교실과 실습 연결: Hoa Sen University 학생들은 J&T Express를 통해 취업 기회에 대해 배웁니다."
-        },
-        {
-          "date": "2026-12-03",
-          "stage": "TENDERING",
-          "milestone": "입찰·계약 진행",
-          "source": "VnExpress Business",
-          "title_ko": "SkyX Solar South와 Chung Jye Vietnam, 옥상 태양광 개발을 위한 전략적 파트너십 체결"
         }
       ],
-      "next_watch": "상업운전 성과 지표 (처리량·발전량) 첫 보고",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
       "latest_article_date": "2026-12-08",
-      "article_count": 8,
-      "haiku_count": 1,
+      "article_count": 6,
+      "haiku_count": 0,
       "kpi_targets": []
     },
     "VN-PWR-PDP8-LNG": {
@@ -324,17 +303,17 @@
       "stage_order": 1,
       "stage_history": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "stage": "PLANNING",
           "milestone": "정책·법령 발표",
           "source": "vietnamplus",
-          "title_ko": "베트남-러시아 입법 관계 증진을 위한 NA 대통령 방문"
+          "title_ko": "베트남-러시아 의회 협력은 고위급 협정 이행의 핵심: 대사"
         }
       ],
       "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
-      "latest_article_date": "2026-12-09",
-      "article_count": 3,
+      "latest_article_date": "2026-12-10",
+      "article_count": 4,
       "haiku_count": 0,
       "kpi_targets": []
     },
@@ -358,14 +337,14 @@
         {
           "date": "2026-12-04",
           "stage": "UNKNOWN",
-          "milestone": "수소 시장 전망 분석",
+          "milestone": "수소 시장 동향 분석",
           "source": "vietnamnet",
           "title_ko": "Bức tranh 수소 toàn cầu 2026: Khi 'cón sốt' nhùờng chỗ cho sự tỉnh ngộ"
         },
         {
           "date": "2026-12-04",
           "stage": "PLANNING",
-          "milestone": "투자등록증 획득, 2027년 4분기 최종투자결정(FID) 예정",
+          "milestone": "2027년 4분기~2028년 1분기 최종투자결정(FID)",
           "source": "sputniknews",
           "title_ko": "Petronas thay ExxonMobil tại mỏ Cá Voi Xanh, dầu khí Viet Nam sắp đón hàng tỷ USD"
         }
@@ -375,31 +354,6 @@
       "latest_article_date": "2026-12-04",
       "article_count": 4,
       "haiku_count": 2,
-      "kpi_targets": []
-    },
-    "VN-OG-2030": {
-      "plan_id": "VN-OG-2030",
-      "title_ko": "VN-OG-2030",
-      "sector": "Oil & Gas",
-      "area": "에너지·전력 (Energy & Power)",
-      "current_stage": "UNKNOWN",
-      "stage_label_ko": "단계 미확정",
-      "stage_color": "9CA3AF",
-      "stage_order": 0,
-      "stage_history": [
-        {
-          "date": "2026-12-03",
-          "stage": "UNKNOWN",
-          "milestone": "베트남 인프라와 무관",
-          "source": "menafn",
-          "title_ko": "Azeri Light는 이탈리아 Augusta 항에서 배럴당 105달러 이상 상승"
-        }
-      ],
-      "next_watch": "VN-OG-2030 관련 기사 모니터링",
-      "latest_insight": "아제르바이잔 유가 동향은 베트남 석유·가스 사업에 간접적 영향을 미칠 수 있으나, 직접적인 사업 진행 정보 없음",
-      "latest_article_date": "2026-12-03",
-      "article_count": 1,
-      "haiku_count": 1,
       "kpi_targets": []
     },
     "VN-HAN-URBAN-2045": {
@@ -468,14 +422,14 @@
         {
           "date": "2026-12-04",
           "stage": "UNKNOWN",
-          "milestone": "베트남 인프라와 무관",
+          "milestone": "해당 사항 없음",
           "source": "menafn",
           "title_ko": "2026년 중국의 5대 평판 리튬 배터리 저장 용기 제조업체: 에너지 저장 솔루션 발전"
         },
         {
           "date": "2026-12-04",
           "stage": "OPERATION",
-          "milestone": "VSIP 2.0 녹색 개발 모델 공개 및 도입",
+          "milestone": "VSIP 2.0 녹색 개발 모델 도입",
           "source": "VnExpress Business",
           "title_ko": "베트남-싱가포르 산업단지, 녹색 개발 모델 공개"
         }
@@ -514,7 +468,7 @@
         {
           "date": "2026-12-04",
           "stage": "UNKNOWN",
-          "milestone": "해당 사항 없음",
+          "milestone": "해당 없음",
           "source": "vietnamplus",
           "title_ko": "럭셔리 크루즈 선박이 Gia Lai에 새로운 관광 기회를 열어줍니다."
         },
