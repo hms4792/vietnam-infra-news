@@ -8,9 +8,9 @@
 | Sector | Count |
 |--------|-------|
 | Waste Water | 8 |
-| Water Supply/Drainage | 4 |
-| Solid Waste | 9 |
-| Power | 5 |
+| Water Supply/Drainage | 6 |
+| Solid Waste | 10 |
+| Power | 6 |
 | Oil & Gas | 1 |
 | Industrial Parks | 11 |
 | Smart City | 0 |
