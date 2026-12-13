@@ -26,7 +26,8 @@ def update_knowledge_index():
         print("[인증 에러] GEMINI_API_KEY 환경변수가 설정되지 않았습니다.")
         sys.exit(1)
         
-    client = genai.Client(api_key=api_key, http_options={'timeout': 600000})
+    # JSON 모드(response_mime_type="application/json")는 v1beta에서만 지원되므로 API 버전을 명시한다.
+    client = genai.Client(api_key=api_key, http_options={'timeout': 600000, 'api_version': 'v1beta'})
 
     print("[SA-10] 구글 서버에서 접근 가능한 모델 목록을 조회 중입니다...")
     target_model = None
