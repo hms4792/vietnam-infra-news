@@ -5,6 +5,37 @@ from datetime import datetime
 from google import genai
 from google.genai import types
 
+# --- 모델 자동 선택 (TTS/이미지/임베딩 등 비텍스트 모델 제외) ---
+EXCLUDE_KEYWORDS = (
+    'tts', 'image', 'embedding', 'live', 'transcribe', 'audio', 'lyria',
+    'nano-banana', 'computer-use', 'robotics', 'deep-research', 'aqa',
+    'genie', 'antigravity', 'omni',
+)
+PREFERRED_TEXT_MODELS = (
+    os.environ.get('GEMINI_MODEL', '').strip(),
+    'gemini-2.5-flash',
+    'gemini-flash-latest',
+    'gemini-2.5-pro',
+    'gemini-pro-latest',
+)
+
+def pick_text_model(available_models):
+    def is_text_model(name):
+        low = name.lower()
+        return not any(k in low for k in EXCLUDE_KEYWORDS)
+
+    text_models = [m for m in available_models if is_text_model(m)]
+    bare = {m.replace('models/', ''): m for m in text_models}
+    for want in PREFERRED_TEXT_MODELS:
+        if want and want in bare:
+            return bare[want]
+    return (
+        next((m for m in text_models if 'flash' in m.lower()), None)
+        or next((m for m in text_models if 'pro' in m.lower()), None)
+        or (text_models[0] if text_models else None)
+    )
+# --- /모델 자동 선택 ---
+
 def update_knowledge_index():
     print("[SA-10] Knowledge Updater Agent 시작...")
     
@@ -35,15 +66,11 @@ def update_knowledge_index():
         available_models = [m.name for m in client.models.list()]
         print(f"-> 접근 가능한 전체 모델: {available_models}")
         
-        target_model = next((m for m in available_models if 'flash' in m), None)
-        if not target_model:
-            target_model = next((m for m in available_models if 'pro' in m), None)
-        if not target_model and available_models:
-            target_model = available_models[0]
-            
+        target_model = pick_text_model(available_models)
+
         if not target_model:
             raise ValueError("사용 가능한 텍스트 모델이 없습니다.")
-            
+
         target_model = target_model.replace('models/', '')
         print(f"[SA-10] 🚀 자동 선택 및 확정된 모델: {target_model}")
         
