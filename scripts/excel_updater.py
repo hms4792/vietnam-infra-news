@@ -35,6 +35,10 @@ import openpyxl
 from openpyxl.styles import PatternFill, Font, Alignment
 from openpyxl.utils import get_column_letter
 
+# ★ v4.1 (2026-12-13): 노이즈 기사 차단 + Province 자동 태깅
+from article_quality import noise_reason
+from province_keywords import resolve_province
+
 
 def _safe_set_merged_cell(ws, row, col, value):
     cell = ws.cell(row, col)
@@ -317,11 +321,21 @@ class ExcelUpdater:
 
     def _filter_and_enrich(self, articles: list) -> list:
         result = []
+        noise_dropped = 0
         for a in articles:
             a = dict(a)
             title    = a.get("title") or a.get("title_en", "")
             title_ko = a.get("title_ko", "")
             plan_id  = a.get("plan_id", "") or a.get("ctx_plans", "")
+
+            # ★ v4.1 (2026-12-13): HTTP 오류 페이지·신문 지면 인덱스 기사 차단
+            #   - 403 Forbidden 본문/요약, Cloudflare 차단, "Tiền Phong số ..." 지면 목차 등
+            #   - 수집 단계에서 놓쳤더라도 DB 삽입 직전에 반드시 걸러낸다
+            reason = noise_reason(a)
+            if reason:
+                noise_dropped += 1
+                print(f"  [노이즈 제거:{reason}] {str(title)[:70]}")
+                continue
 
             # [수정1] 억울하게 탈락하는 기사 구출 (요약문까지 검사 범위 확대)
             if not _is_infra_article(title, title_ko, plan_id, a.get("summary_en", ""), a.get("summary_ko", "")):
@@ -339,6 +353,17 @@ class ExcelUpdater:
             if not a.get("area"):
                 a["area"] = AREA_MAP.get(a["sector"], "Urban Develop.")
 
+            # ★ v4.1 (2026-12-13): Province 자동 태깅
+            #   우선순위) 제목(EN/VI/KO) → 기존값 정규화 → 요약(2회 이상 단일 지역)
+            #   배경: RSS 기사는 Province 가 비어 있어 2026-12 채움률이 25%까지 하락
+            a["province"] = resolve_province(
+                a.get("province", ""),
+                title_texts=(a.get("title"), a.get("title_en"),
+                             a.get("title_vi"), a.get("title_ko"), a.get("tit_ko")),
+                summary_texts=(a.get("summary"), a.get("summary_en"), a.get("summary_ko"),
+                               a.get("sum_en"), a.get("sum_ko"), a.get("summary_vi")),
+            )
+
             qc = str(a.get("qc","") or "").upper()
             cg = str(a.get("grade","") or a.get("ctx_grade","")).upper()
             if cg in ('HIGH','MEDIUM','POLICY','LOW'):
@@ -349,6 +374,8 @@ class ExcelUpdater:
             else:                     a['grade'] = ''
 
             result.append(a)
+        if noise_dropped:
+            print(f"  [노이즈 제거 합계] {noise_dropped}건 (HTTP 오류·지면 인덱스)")
         return result
 
     def _deduplicate(self, wb, articles):

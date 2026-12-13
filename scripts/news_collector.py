@@ -39,6 +39,10 @@ from datetime import datetime, timedelta
 
 import requests
 
+# ★ v8.8 (2026-12-13): HTTP 오류 페이지·신문 지면 인덱스 기사 차단
+from article_quality import noise_reason
+from province_keywords import resolve_province
+
 # ── 로깅 ──────────────────────────────────────────────────────────────────
 logging.basicConfig(
     level=logging.INFO,
@@ -252,11 +256,17 @@ def _infer_sector_from_title(title: str, summary: str = '') -> str:
 # ══════════════════════════════════════════════════════════════════════════
 #  should_collect() (v8.5 그대로)
 # ══════════════════════════════════════════════════════════════════════════
-def should_collect(title: str, summary: str = '', source: str = '') -> tuple:
+def should_collect(title: str, summary: str = '', source: str = '', url: str = '') -> tuple:
     text = (title + ' ' + summary).lower()
 
     if len(title.strip()) < 10:
         return False, 'TITLE_TOO_SHORT'
+
+    # ★ v8.8 (2026-12-13): 403/404 오류 페이지, 지면 목차 인덱스 기사 차단
+    #   예) 제목 "Tiền Phong số 346-347/2026", 본문 "403 Forbidden / You have been blocked"
+    noise = noise_reason({'title': title, 'summary': summary, 'url': url})
+    if noise:
+        return False, f'NOISE_ARTICLE:{noise}'
 
     # v8.5: EXCLUDE_EXACT 즉시 제외
     title_lower = title.lower()
@@ -305,6 +315,39 @@ def should_collect(title: str, summary: str = '', source: str = '') -> tuple:
 
 
 # ══════════════════════════════════════════════════════════════════════════
+#  v5.5 호환 API (backfill_newsdata.py 등에서 사용)
+#  ★ v8.8 복원: v8.x 개편 시 classify_sector/extract_province/SECTOR_AREA 가
+#    사라져 backfill_newsdata.py 의 import 가 실패했고,
+#    수동 소급 수집에서도 Province 감지가 동작하지 않았다.
+# ══════════════════════════════════════════════════════════════════════════
+SECTOR_AREA = {
+    'Waste Water':           'Environment',
+    'Water Supply/Drainage': 'Environment',
+    'Solid Waste':           'Environment',
+    'Power':                 'Energy Develop.',
+    'Oil & Gas':             'Energy Develop.',
+    'Industrial Parks':      'Urban Develop.',
+    'Smart City':            'Urban Develop.',
+    'Transport':             'Urban Develop.',
+    'Bilateral':             'Urban Develop.',
+    'General':               'Urban Develop.',
+}
+
+
+def classify_sector(title: str, summary: str = '') -> tuple:
+    """(sector, area, confidence) — 분류 불가면 ('', '', 0.0)."""
+    sector = _infer_sector_from_title(title, summary)
+    if not sector or sector == 'General':
+        return '', '', 0.0
+    return sector, SECTOR_AREA.get(sector, 'Urban Develop.'), 0.6
+
+
+def extract_province(title: str, summary: str = '') -> str:
+    """제목 → 요약 순으로 성/시 이름 추출 (없으면 '')."""
+    return resolve_province('', title_texts=(title,), summary_texts=(summary,))
+
+
+# ══════════════════════════════════════════════════════════════════════════
 #  RSS 수집 (v8.5 그대로)
 # ══════════════════════════════════════════════════════════════════════════
 def fetch_rss_articles(hours_back: int = 24) -> list:
@@ -344,7 +387,7 @@ def fetch_rss_articles(hours_back: int = 24) -> list:
                 if pub_date < cutoff:
                     continue
 
-                ok, reason = should_collect(title, summary, source_name)
+                ok, reason = should_collect(title, summary, source_name, url)
                 if not ok:
                     continue
 
@@ -652,7 +695,7 @@ def fetch_newsdata(api_key: str, hours_back: int = 24) -> list:
         if not title:
             return None
 
-        ok, reason = should_collect(title, desc, source)
+        ok, reason = should_collect(title, desc, source, url)
         if not ok:
             return None
 
