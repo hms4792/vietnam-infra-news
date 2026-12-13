@@ -40,6 +40,10 @@ from pathlib import Path
 
 import openpyxl
 
+# ★ v3.7 (2026-12-13): 오류 페이지·지면 인덱스 차단 + Province 자동 태깅
+from article_quality import is_error_page_text, is_failed_summary, is_index_page
+from province_keywords import GENERIC_PROVINCE_VALUES, canonical_province, resolve_province
+
 logging.basicConfig(
     level=logging.INFO,
     format='%(asctime)s [%(levelname)s] %(message)s',
@@ -79,34 +83,12 @@ MIN_SCORE   = 35
 GRADE_HIGH  = 65
 GRADE_MED   = 45
 
-# ── Province 정규화 (v3.5 그대로) ─────────────────────────────────────────
-PROVINCE_MAP = {
-    'ho chi minh':   'Ho Chi Minh City',
-    'hcmc':          'Ho Chi Minh City',
-    'saigon':        'Ho Chi Minh City',
-    'hà nội':        'Hanoi',
-    'ha noi':        'Hanoi',
-    'đà nẵng':       'Da Nang',
-    'da nang':       'Da Nang',
-    'hải phòng':     'Hai Phong',
-    'hai phong':     'Hai Phong',
-    'cần thơ':       'Can Tho',
-    'ninh thuận':    'Ninh Thuan',
-    'ninh thuan':    'Ninh Thuan',
-    'bình dương':    'Binh Duong',
-    'bình định':     'Binh Dinh',
-    'long an':       'Long An',
-    'đồng nai':      'Dong Nai',
-    'dong nai':      'Dong Nai',
-    'quảng ninh':    'Quang Ninh',
-    'quang ninh':    'Quang Ninh',
-}
-
+# ── Province 정규화 (v3.7: province_keywords 표준 사전 사용) ────────────
+# [배경] 기존 PROVINCE_MAP 은 17개 별칭만 처리했고, 빈 값은 그대로 두어
+#       Dec 2026 Province 채움률이 25%까지 떨어졌다.
+#       이제 34개 성/시 + 한국어 별칭이 담긴 표준 사전으로 위임한다.
 def normalize_province(text: str) -> str:
-    if not text:
-        return 'Vietnam'
-    low = text.lower().strip()
-    return PROVINCE_MAP.get(low, text.strip())
+    return canonical_province(text) or 'Vietnam'
 
 
 # ══════════════════════════════════════════════════════════════════════════
@@ -371,6 +353,7 @@ def run_matching(plans: dict, keyword_dict: list) -> dict:
     }
 
     matched_rows = []
+    province_updates = []   # (row_num, province) — 빈 값/비표준 값 보정 대상
 
     for row_num, row in enumerate(ws.iter_rows(min_row=2, values_only=True), 2):
         if not row or not any(row):
@@ -413,8 +396,18 @@ def run_matching(plans: dict, keyword_dict: list) -> dict:
             elif grade == 'MEDIUM': stats['medium'] += 1
             matched_rows.append((row_num, pid, grade, best_score))
 
-        normed = normalize_province(province)
-        if normed != province:
+        # ★ v3.7: Province 보정 — 비어 있거나 비표준인 값만 제목/요약 키워드로 재태깅
+        #   (이미 올바른 값은 건드리지 않음 — 멱등)
+        resolved = resolve_province(
+            province,
+            title_texts=(title_en, title_ko),
+            summary_texts=(summary_en, summary_ko),
+        )
+        if resolved and resolved != province and (
+                not province
+                or canonical_province(province) != province
+                or province.lower() in GENERIC_PROVINCE_VALUES):
+            province_updates.append((row_num, resolved))
             stats['province_fixed'] += 1
 
     log.info(f"분류 완료: {stats['total']}건 (최근 {RECENT_DAYS}일 대상)")
@@ -444,6 +437,18 @@ def run_matching(plans: dict, keyword_dict: list) -> dict:
 
     plan_col  = ensure_col('Plan_ID')
     grade_col = ensure_col('Grade')
+    prov_col  = ensure_col('Province', after_col=10)
+
+    # ★ v3.7: Province 보정값 저장 (기존 행 포함 — 2026-11~12 빈 값 회복)
+    prov_written = 0
+    for row_num, new_prov in province_updates:
+        cur = str(ws2.cell(row=row_num, column=prov_col).value or '').strip()
+        if cur == new_prov:
+            continue
+        ws2.cell(row=row_num, column=prov_col, value=new_prov)
+        prov_written += 1
+    if prov_written:
+        log.info(f"  Province 보정 기록: {prov_written}건")
 
     updated_count = 0
     for row_num, pid, grade, score in matched_rows:
@@ -540,12 +545,32 @@ def _call_haiku(system_prompt: str, user_prompt: str, api_key: str) -> str:
 
 
 def fetch_jina_text(url: str) -> str:
+    """Jina Reader 로 기사 본문을 가져온다.
+
+    ★ v3.7 (2026-12-13) 핵심 수정:
+      Jina 는 대상 사이트가 봇 차단(403)이면 HTTP 200 + 오류 페이지 본문을 돌려준다.
+          Title: 403 Forbidden
+          Warning: Target URL returned error 403: Forbidden
+          Sorry, you have been blocked
+      기존 코드는 status_code==200 만 보고 이 텍스트를 정상 본문으로 반환하여
+      Haiku 요약이 "기사에 접근할 수 없습니다(403 Forbidden)" 로 채워졌다.
+      이제 오류 페이지/지면 인덱스는 빈 문자열로 돌려보내 요약을 생성하지 않는다.
+    """
     import requests as req
+
+    if is_index_page('', url):
+        log.info(f"  [Jina] 지면/목차 인덱스 페이지 — 본문 수집 생략: {str(url)[:70]}")
+        return ''
+
     jina_url = JINA_BASE + url.strip()
     try:
         r = req.get(jina_url, headers={'User-Agent': 'Mozilla/5.0'}, timeout=15)
         if r.status_code == 200:
-            return r.text[:3000]
+            text = r.text[:3000]
+            if is_error_page_text(text):
+                log.info(f"  [Jina] 오류 페이지 응답(차단/404) — 본문 폐기: {str(url)[:70]}")
+                return ''
+            return text
     except Exception as e:
         log.debug(f"  Jina 오류: {e}")
     return ''
@@ -626,6 +651,10 @@ def enrich_with_jina(article: dict, plans: dict, api_key: str):
         if m:
             result = json.loads(m.group())
             if result.get('summary_ko'):
+                # ★ v3.7: 본문 없이 만들어진 "접근 불가/403" 요약은 저장하지 않는다
+                if is_failed_summary(result['summary_ko']):
+                    log.info(f"  [Jina] 실패 서술 요약 폐기: {result['summary_ko'][:60]}")
+                    return None
                 pid = result.get('plan_id', '')
                 if pid not in plans:
                     result['plan_id'] = ''
@@ -919,6 +948,11 @@ def run_jina_enrichment_for_matched(plans: dict, api_key: str = '') -> dict:
                 except Exception as te:
                     log.debug(f"    번역 실패({te}) — 기존 sum_ko 유지")
                     new_sumko = ''
+
+        # ★ v3.7: 오류/접근불가를 서술한 요약은 절대 저장하지 않는다
+        if new_sumko and is_failed_summary(new_sumko):
+            log.info(f"    ✗ 실패 서술 요약 폐기: {new_sumko[:60]}")
+            new_sumko = ''
 
         if new_sumko:
             updates.append((art['row'], new_sumko))

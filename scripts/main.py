@@ -56,6 +56,7 @@ from gemini_collector import collect_gemini_articles  # [추가] Gemini 수집�
 from ai_summarizer    import AISummarizer
 from excel_updater    import ExcelUpdater
 from build_dashboard  import build_dashboard
+from article_quality  import noise_reason  # ★ v7.4: 오류 페이지·지면 인덱스 차단
 
 
 def main(hours_back: int = 24):
@@ -103,7 +104,14 @@ def main(hours_back: int = 24):
         cleaned_articles = []
         for art in articles:
             sum_ko_text = art.get('sum_ko', '')
-            
+
+            # ★ v7.4 (2026-12-13): 403/404 오류 페이지·신문 지면 인덱스 기사 차단
+            #   (본문 스크레이프 실패분이 "기사에 접근할 수 없습니다" 요약으로 DB에 들어오는 것 방지)
+            noise = noise_reason(art)
+            if noise:
+                logger.info(f"  [자가 정화] 노이즈 기사 제거({noise}): {art.get('title', '')[:40]}...")
+                continue
+
             # 요약문에 부정적 시그널이 포함되어 있는지 확인
             if any(signal in sum_ko_text for signal in rejection_signals):
                 logger.info(f"  [자가 정화] 무관 기사 필터링됨: {art.get('title', '')[:30]}...")
