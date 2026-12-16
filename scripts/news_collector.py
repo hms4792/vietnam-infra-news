@@ -40,7 +40,9 @@ from datetime import datetime, timedelta
 import requests
 
 # ★ v8.8 (2026-12-13): HTTP 오류 페이지·신문 지면 인덱스 기사 차단
-from article_quality import noise_reason
+from article_quality import (          # noqa: E402
+    noise_reason, noninfra_reason, foreign_without_vietnam, has_vietnam_signal,
+)
 from province_keywords import resolve_province
 
 # ── 로깅 ──────────────────────────────────────────────────────────────────
@@ -212,6 +214,15 @@ EXCLUDE_EXACT = [
     'ghg emissions intensity', 'esg report 2025',
 ]
 
+# ★ v8.9 (2026-12-16): 스포츠·스폰십·과일/채소 무역 기사 제목 단위 차단
+#   예) "Gatorade® Returns to FC Barcelona ...", "Fruit, vegetable imports from US ..."
+EXCLUDE_EXACT += [
+    'fc barcelona', 'hydration partner', 'gatorade',
+    'fruit, vegetable', 'fruit and vegetable', 'fruit & vegetable',
+    'vegetable imports', 'vegetable exports', 'fruit imports', 'fruit exports',
+    'hội nghị g20',
+]
+
 VIETNAM_KEYWORDS = [
     'vietnam', 'viet nam', 'việt nam', 'hanoi', 'ha noi', 'hà nội',
     'ho chi minh', 'hcmc', 'hà nội', 'saigon', 'sài gòn',
@@ -279,18 +290,36 @@ def should_collect(title: str, summary: str = '', source: str = '', url: str = '
         if re.search(pat, text, re.IGNORECASE):
             return False, f'NOISE:{pat}'
 
+    # ★ v8.9 (2026-12-16): 비인프라 주제(스포츠·스폰십·농산물 무역) 차단
+    #   예) Gatorade/FC Barcelona, "Fruit, vegetable imports from US top $1B"
+    noninfra = noninfra_reason({'title': title, 'summary': summary})
+    if noninfra:
+        return False, noninfra
+
     # ODA 소스 베트남 필터 완화
     ODA_SOURCES = ['adb', 'world bank', 'aiib', 'giz', 'jica', 'koica',
                    'vietnam briefing', 'mekong eye', 'waterworld', 'water world']
     is_oda_source = any(s in source.lower() for s in ODA_SOURCES)
 
-    INTL_SOURCES = ['nikkei', 'pv-tech', 'energy monitor', 'bloomberg', 'reuters']
+    INTL_SOURCES = ['nikkei', 'pv-tech', 'energy monitor', 'bloomberg', 'reuters',
+                    'prnasisa', 'prnewswire', 'newsbase', 'vneconomy']
     is_intl = any(s in source.lower() for s in INTL_SOURCES)
 
     if is_intl and not is_oda_source:
-        has_vietnam = any(kw in text for kw in VIETNAM_KEYWORDS)
-        if not has_vietnam:
+        # ★ v8.9: 국가명뿐 아니라 주요 성/시명도 베트남 신호로 본다
+        #   ('Bac Ninh solar farm ...' 처럼 국가명 없이 지명만 쓰는 기사 구제)
+        if not has_vietnam_signal(text):
             return False, 'NOT_VIETNAM_RELATED'
+
+    # ★ v8.9 (2026-12-16): 베트남 신호 없는 해외 국가·국제회의 기사 차단
+    #   [배경] Moi truong & Cuoc song 등 베트남 매체 RSS 에 실린 외신
+    #          (중국 단독 프로젝트, G20 폐막)이 베트남 기사로 DB 에 들어왔다.
+    #   [오탐 방지] 베트남 지명·국가명이 하나라도 있으면 통과 (has_vietnam_signal)
+    #              ODA 소스(ADB/WB/JICA 등)는 국제기구 기사이므로 검사하지 않는다.
+    if not is_oda_source:
+        foreign = foreign_without_vietnam({'title': title, 'summary': summary})
+        if foreign:
+            return False, foreign
 
     has_sector = False
     for sector, keywords in SECTOR_KEYWORDS.items():
