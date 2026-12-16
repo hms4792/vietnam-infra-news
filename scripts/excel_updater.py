@@ -36,7 +36,8 @@ from openpyxl.styles import PatternFill, Font, Alignment
 from openpyxl.utils import get_column_letter
 
 # ★ v4.1 (2026-12-13): 노이즈 기사 차단 + Province 자동 태깅
-from article_quality import noise_reason
+# ★ v4.2 (2026-12-16): 무관 외신·비인프라 기사 교차 방어
+from article_quality import noise_reason, noninfra_reason, foreign_without_vietnam
 from province_keywords import resolve_province
 
 
@@ -130,9 +131,44 @@ SECT_PRI = {s:i for i,s in enumerate(SECTOR_ORDER)}
 
 
 # [수정] 요약문(summary)까지 검사 범위를 넓히고 필수 인프라 키워드를 대폭 추가하여 알짜 기사 탈락 방지
+def _kw_hit(text: str, kw: str) -> bool:
+    """인프라 키워드 매칭 — 짧은 영단어는 단어 경계로 검사한다.
+
+    ★ v4.2 (2026-12-16): 기존 부분 문자열 매칭은 'port' 가 'partner/imports/support',
+    'gas' 가 'Gatorade' 같은 단어 속에 걸려 비인프라 기사가 통과했다.
+    6자 이하 영단어는 앞뒤 경계를 요구하고, 긴 단어·베트남어·한국어는 기존처럼 포함 검사한다
+    (기존 통과 기사를 최대한 유지하기 위한 보수적 범위).
+    """
+    kw = str(kw or '').lower()
+    if not kw:
+        return False
+    if len(kw) <= 6 and kw.isascii():
+        return re.search(r'(?<![a-z0-9])' + re.escape(kw) + r'(?![a-z0-9])', text) is not None
+    return kw in text
+
+
 def _is_infra_article(title_en: str, title_ko: str, plan_id: str, summary_en: str = "", summary_ko: str = "") -> bool:
+    # ★ v4.2: 스포츠·농산물 무역 등 명백한 비인프라 기사는 plan_id 가 있어도 제외
+    #   (plan_id 는 수집 쿼리가 붙인 값이라 무관 외신에도 붙어 있었다)
+    noninfra = noninfra_reason(' '.join(str(x or '') for x in
+                                        (title_en, title_ko, summary_en, summary_ko)))
+    if noninfra:
+        return False
+
+    # 마스터플랜이 확정된 기사(plan_id 있음)는 인프라 기사로 간주 (기존 동작 유지)
     if str(plan_id or '').strip():
         return True
+
+    # 제목뿐만 아니라 요약문 내용까지 모두 합쳐서 검사
+    text = (str(title_en or '') + ' ' + str(title_ko or '') + ' ' + str(summary_en or '') + ' ' + str(summary_ko or '')).lower()
+
+    # 얇울하게 탈락하는 것을 막기 위해 'project', 'investment', 'funding', 'loan', 'oda', 'facility', 'fdi', 'development', 'plant' 등 필수 키워드 추가
+    extra_keywords = ['project', 'investment', 'funding', 'loan', 'oda', 'facility', 'fdi', 'development', 'plant', 'construction', 'expansion', 'approval', 'master plan', 'expressway', 'metro', 'Enviornment', 'Waste water Treatment', 'Solid Waste Treatment', 'Water supply', 'Urban Development', 'Industrial Park']
+
+    if any(_kw_hit(text, kw) for kw in INFRA_KEYWORDS['en'] + extra_keywords): return True
+    if any(_kw_hit(text, kw) for kw in INFRA_KEYWORDS['vi']): return True
+    if any(_kw_hit(text, kw) for kw in INFRA_KEYWORDS['ko']): return True
+    return False
     
     # 제목뿐만 아니라 요약문 내용까지 모두 합쳐서 검사
     text = (str(title_en or '') + ' ' + str(title_ko or '') + ' ' + str(summary_en or '') + ' ' + str(summary_ko or '')).lower()
@@ -322,6 +358,7 @@ class ExcelUpdater:
     def _filter_and_enrich(self, articles: list) -> list:
         result = []
         noise_dropped = 0
+        other_dropped = 0
         for a in articles:
             a = dict(a)
             title    = a.get("title") or a.get("title_en", "")
@@ -335,6 +372,20 @@ class ExcelUpdater:
             if reason:
                 noise_dropped += 1
                 print(f"  [노이즈 제거:{reason}] {str(title)[:70]}")
+                continue
+
+            # ★ v4.2 (2026-12-16): 무관 외신·비인프라 기사 교차 방어
+            #   1) 스포츠·스폰십·농산물 무역 (예: Gatorade/FC Barcelona, 과일 수출입)
+            #   2) 베트남 신호가 전혀 없는 해외 국가/국제회의 기사 (예: 중국 350MW, G20)
+            noninfra = noninfra_reason(a)
+            if noninfra:
+                other_dropped += 1
+                print(f"  [비인프라 제거:{noninfra}] {str(title)[:70]}")
+                continue
+            foreign = foreign_without_vietnam(a)
+            if foreign:
+                other_dropped += 1
+                print(f"  [해외 기사 제거:{foreign}] {str(title)[:70]}")
                 continue
 
             # [수정1] 억울하게 탈락하는 기사 구출 (요약문까지 검사 범위 확대)
@@ -376,6 +427,8 @@ class ExcelUpdater:
             result.append(a)
         if noise_dropped:
             print(f"  [노이즈 제거 합계] {noise_dropped}건 (HTTP 오류·지면 인덱스)")
+        if other_dropped:
+            print(f"  [비인프라·해외 기사 제거 합계] {other_dropped}건")
         return result
 
     def _deduplicate(self, wb, articles):

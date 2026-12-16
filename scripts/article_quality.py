@@ -32,6 +32,10 @@ article_quality.py — 수집 기사 노이즈(HTTP 오류 페이지·신문 지
   main.py (Step 2 자가 정화)            — 번역/요약 직후 차단
   excel_updater._filter_and_enrich()   — DB 삽입 직전 최종 차단
   quality_context_agent.fetch_jina_text() — 실패한 스크레이프 본문 폐기
+
+  noninfra_reason()              — 스포츠·농산물 무역 등 비인프라 기사
+  foreign_without_vietnam()      — 베트남 신호 없는 해외 국가/국제회의 기사
+    (위 두 함수는 v1.1, 2026-12-16 추가 — news_collector / excel_updater 공용)
 """
 
 import re
@@ -187,6 +191,144 @@ def noise_reason(article: dict) -> str:
     return ''
 
 
+# ══════════════════════════════════════════════════════════════════════════
+# 3. 무관 외신 / 비인프라 기사 시그널 (v1.1, 2026-12-16)
+#
+# [배경 — 12/16 DB 유입 4건]
+#   · Gatorade® Returns to FC Barcelona ...           (스포츠·스폰서십)
+#   · Fruit, vegetable imports from US top $1B ...     (농산물 무역)
+#   · Hội nghị G20 bế mạc ...                          (해외 국제회의)
+#   · Trung Quốc vận hành dự án lưu trữ ... 350 MW     (해외 단독 프로젝트)
+#
+# [원인]
+#   · 수집 단계: NewsData 일반 외신(en_prnasisa 등)에 베트남 필터가 없었음
+#   · DB 단계  : INFRA_KEYWORDS 가 부분 문자열 매칭이라 'port' 가 'partner/imports'
+#               에 걸려 스포츠·과일 기사가 통과했음
+#
+# [사용처]
+#   news_collector.should_collect()      — 수집 단계 차단
+#   excel_updater._filter_and_enrich()   — DB 삽입 직전 교차 방어
+# ══════════════════════════════════════════════════════════════════════════
+
+# 베트남 신호 (지명 이외의 범국가 표현) — 지명은 province_keywords.detect_province 가 담당
+VIETNAM_TEXT_KEYWORDS = (
+    'vietnam', 'viet nam', 'việt nam', 'vietnamese', 'việt',
+    'nationwide', 'toàn quốc', '전국',
+)
+
+# 해외 국가·국제회의 중심 기사 시그널
+#   ※ 베트남 지명/국가명이 하나라도 있으면 적용하지 않는다(오탐 방지)
+FOREIGN_FOCUS_PATTERNS = [
+    r'\btrung\s*quốc\b', r'\btrung\s*quoc\b', r'\bchina\b', r'\bchinese\b',
+    r'\bấn\s*độ\b', r'\bindia\b',
+    r'\bhoa\s*kỳ\b', r'\bunited\s+states\b', r'\bu\.s\.\b',
+    r'\bnhật\s*bản\b', r'\bjapan\b',
+    r'\bhàn\s*quốc\b', r'\bsouth\s+korea\b',
+    r'\bthái\s*lan\b', r'\bthailand\b',
+    r'\bindonesia\b', r'\bcampuchia\b', r'\bcambodia\b',
+    r'\blào\b', r'\bmalaysia\b', r'\bsingapore\b',
+    r'\bg20\b', r'\bg7\b', r'\bopec\b',
+    r'\bthế\s*giới\b', r'\btoàn\s*cầu\b',
+    # 12/14 DB 유입 외신 보강 (사우디 원유, COP31 터키, Hapag-Lloyd 등)
+    r'\bsaudi', r'\bqatar\b', r'\bemirates\b', r'\buae\b',
+    r'\bturkey\b', r'\bturkish\b', r'\brussia', r'\bukraine\b',
+    r'\bisrael', r'\biran\b', r'\bpakistan\b', r'\bbangladesh\b',
+    r'\begypt\b', r'\bbrazil\b', r'\bmexico\b', r'\bcanada\b',
+    r'\baustralia\b', r'\bunited\s+kingdom\b', r'\bbritain\b',
+]
+
+# 비인프라 주제 (스포츠·스폰서십·농산물 무역)
+#   (패턴, 라벨) — 라벨은 로그/통계에 그대로 표시된다
+NON_INFRA_PATTERNS = [
+    # 스포츠·스폰서십
+    (r'\bfc\s+barcelona\b', 'sports'),
+    (r'\bhydration\s+partner\b', 'sports'),
+    (r'\bgatorade\b', 'sports'),
+    (r'\b(?:sponsorship|official\s+sponsor)\b', 'sports'),
+    (r'\b(?:world\s+cup|premier\s+league|champions\s+league)\b', 'sports'),
+    # 농산물·과일·커피·쌀 수출입 (무역 통계 기사)
+    (r'\bfruits?\b[^.]{0,60}\b(?:export|import|trade|price|surpass|top)s?\b', 'agri-trade'),
+    (r'\b(?:export|import)s?\b[^.]{0,60}\bfruits?\b', 'agri-trade'),
+    (r'\bvegetables?\b[^.]{0,60}\b(?:export|import|trade|price|surpass|top)s?\b', 'agri-trade'),
+    (r'\b(?:export|import)s?\b[^.]{0,60}\bvegetables?\b', 'agri-trade'),
+    (r'\b(?:coffee|rice|pepper|cashew|durian)\b[^.]{0,40}\b(?:export|import)s?\b', 'agri-trade'),
+    (r'\b(?:export|import)s?\b[^.]{0,40}\b(?:coffee|rice|pepper|cashew|durian)\b', 'agri-trade'),
+    (r'(?:trái\s*cây|nông\s*sản|thủy\s*sản)[^.]{0,40}(?:xuất\s*khẩu|nhập\s*khẩu)', 'agri-trade'),
+    (r'(?:xuất\s*khẩu|nhập\s*khẩu)[^.]{0,40}(?:trái\s*cây|nông\s*sản|thủy\s*sản|gạo)', 'agri-trade'),
+    (r'\b(?:fruit|vegetable)\s+(?:export|import)', 'agri-trade'),
+]
+
+_FOREIGN_RE   = re.compile('|'.join(f'(?:{p})' for p in FOREIGN_FOCUS_PATTERNS), re.IGNORECASE)
+_NON_INFRA_RE = [(re.compile(p, re.IGNORECASE), label) for p, label in NON_INFRA_PATTERNS]
+
+
+def _article_text(article: dict) -> str:
+    """제목·요약 계열 키를 하나의 문자열로 합친다 (없는 키는 건너뜀)."""
+    if not isinstance(article, dict):
+        return ''
+    keys = ('title', 'title_en', 'title_vi', 'title_ko', 'tit_ko',
+            'summary', 'summary_en', 'summary_ko', 'summary_vi',
+            'sum_en', 'sum_ko', 'sum_vi')
+    seen, parts = set(), []
+    for k in keys:
+        v = _as_text(article.get(k)).strip()
+        if v and v not in seen:
+            seen.add(v)
+            parts.append(v)
+    return '  '.join(parts)
+
+
+def has_vietnam_signal(text: str) -> bool:
+    """텍스트에 베트남 신호(국가명·주요 도시·성/시명)가 있는지.
+
+    베트남어 기사는 'Việt Nam' 을 쓰지 않고 지명만 쓰는 경우가 많다
+    ('Hà Tĩnh: Nhà máy xử lý rác ...'). 그래서 성/시 사전(province_keywords)을
+    함께 본다 — 베트남어·영어·한국어 표기를 모두 인식한다.
+    """
+    t = _as_text(text).lower()
+    if not t:
+        return False
+    if any(kw in t for kw in VIETNAM_TEXT_KEYWORDS):
+        return True
+    try:
+        from province_keywords import detect_province
+        return bool(detect_province(t))
+    except Exception:
+        return False
+
+
+def noninfra_reason(article) -> str:
+    """비인프라 주제(스포츠·농산물 무역) 사유 반환. 정상/판단불가면 ''.
+
+    article 은 dict 또는 문자열(제목+요약)을 받는다.
+    """
+    text = article if isinstance(article, str) else _article_text(article)
+    if not text:
+        return ''
+    for rx, label in _NON_INFRA_RE:
+        m = rx.search(text)
+        if m:
+            return f'NON_INFRA:{label}:{m.group(0).strip()[:30]}'
+    return ''
+
+
+def foreign_without_vietnam(article) -> str:
+    """베트남 신호 없이 해외 국가·국제회의가 중심인 기사 사유. 아니면 ''.
+
+    예) 'Hội nghị G20 bế mạc ...', 'Trung Quốc vận hành dự án ... 350 MW'
+    베트남 지명·국가명이 하나라도 있으면 통과시킨다(정상 기사 오탐 방지).
+    """
+    text = article if isinstance(article, str) else _article_text(article)
+    if not text:
+        return ''
+    if has_vietnam_signal(text):
+        return ''
+    m = _FOREIGN_RE.search(text)
+    if not m:
+        return ''
+    return f'FOREIGN_NO_VIETNAM:{m.group(0).strip()[:30]}'
+
+
 if __name__ == '__main__':
     # 간단 자가 점검 (실제 Jina 응답 예시)
     sample_403 = (
@@ -202,4 +344,12 @@ if __name__ == '__main__':
     assert not is_error_page_text('Vietnam opens its largest international defence expo')
     assert not is_index_page('Hanoi plans to widen To Huu street',
                              'https://tienphong.vn/via-he-duong-to-huu-post1900002.tpo')
+
+    # v1.1: 무관 외신/비인프라 시그널 자가 점검
+    assert noninfra_reason('Gatorade® Returns to FC Barcelona as Official Hydration Partner')
+    assert noninfra_reason('Fruit, vegetable imports from US top $1B for first time')
+    assert not noninfra_reason('Hà Tĩnh: Nhà máy xử lý rác dừng hoạt động')
+    assert foreign_without_vietnam('Hội nghị G20 bế mạc, thông qua tuyên bố chung Doral')
+    assert foreign_without_vietnam('Trung Quốc vận hành dự án lưu trữ năng lượng khí nén 350 MW')
+    assert not foreign_without_vietnam('Trung Quốc đầu tư nhà máy điện tại Bắc Ninh')
     print('article_quality self-check OK')
