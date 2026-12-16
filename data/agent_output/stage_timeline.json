@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 05:04",
+  "generated_at": "2026-12-16 20:17",
   "plans": {
     "VN-SWM-NATIONAL-2030": {
       "plan_id": "VN-SWM-NATIONAL-2030",
@@ -28,7 +28,7 @@
         {
           "date": "2026-12-12",
           "stage": "UNKNOWN",
-          "milestone": "기사 본문 없음",
+          "milestone": "기사 본문 정보 부재",
           "source": "tienphong_vn",
           "title_ko": "Tiền Phong số 346-347/2026"
         },
@@ -49,7 +49,7 @@
         {
           "date": "2026-12-10",
           "stage": "UNKNOWN",
-          "milestone": "SASCO 지속가능경영 평가",
+          "milestone": "SASCO 지속가능경영 인증",
           "source": "sggp_org_vn",
           "title_ko": "SASCO 11위 베트남 상위 10위권"
         },
@@ -73,17 +73,24 @@
       "title_ko": "VN-WAT-RESOURCES",
       "sector": "Water Supply/Drainage",
       "area": "환경 인프라 (Environment)",
-      "current_stage": "CONSTRUCTION",
-      "stage_label_ko": "건설·시공 단계",
-      "stage_color": "EF4444",
-      "stage_order": 3,
+      "current_stage": "OPERATION",
+      "stage_label_ko": "운영·확장 단계",
+      "stage_color": "6366F1",
+      "stage_order": 5,
       "stage_history": [
+        {
+          "date": "2026-12-16",
+          "stage": "OPERATION",
+          "milestone": "121개 농촌 정수시설 관리 강화",
+          "source": "Moi truong & Cuoc song",
+          "title_ko": "닌빈, 121개 농촌 청정수 공급 프로젝트 관리 강화"
+        },
         {
           "date": "2026-12-16",
           "stage": "CONSTRUCTION",
           "milestone": "착공·건설 진행 중",
           "source": "Moi truong & Cuoc song",
-          "title_ko": "Ninh Bình tăng cường quản lý 121 công trình cấp nước sạch nông thôn"
+          "title_ko": "깨끗한 물 공급 인프라를 활용하는 네 가지 방법"
         },
         {
           "date": "2026-12-12",
@@ -95,16 +102,16 @@
         {
           "date": "2026-12-12",
           "stage": "OPERATION",
-          "milestone": "2026년까지 농촌 가구 74.5%의 깨끗한 물 접근성 달성",
+          "milestone": "2026년 농촌 깨끗한 물 접근율 74.5% 달성",
           "source": "Moi truong & Cuoc song",
           "title_ko": "2026년까지: 농촌 가구의 74.5%가 기준을 충족하는 깨끗한 물을 사용할 수 있을 것으로 추정됩니다."
         }
       ],
-      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
-      "latest_insight": "",
+      "next_watch": "시설별 수질 기준 충족 현황 모니터링",
+      "latest_insight": "기존 시설의 운영·관리 단계 진입. 농촌 청정수 보급 확대를 위한 추가 투자 필요성 증대",
       "latest_article_date": "2026-12-16",
       "article_count": 6,
-      "haiku_count": 1,
+      "haiku_count": 2,
       "kpi_targets": []
     },
     "VN-WAT-URBAN": {
@@ -134,7 +141,7 @@
         {
           "date": "2026-12-12",
           "stage": "OPERATION",
-          "milestone": "2026년 농촌 깨끗한 물 보급률 74.5% 달성",
+          "milestone": "2026년 농촌 74.5% 깨끗한 물 접근성 달성",
           "source": "Moi truong & Cuoc song",
           "title_ko": "2026년까지: 농촌 가구의 74.5%가 기준을 충족하는 깨끗한 물을 사용할 수 있을 것으로 추정됩니다."
         }
@@ -161,7 +168,7 @@
           "stage": "CONSTRUCTION",
           "milestone": "착공·건설 진행 중",
           "source": "cafef",
-          "title_ko": "Bộ trưởng Bộ Xây dựng kiểm tra tiến độ cao tốc Quy Nhơn - Pleiku"
+          "title_ko": "건설부 장관, Quy Nhon - Pleiku 고속도로 진행 상황 점검"
         },
         {
           "date": "2026-12-15",
@@ -239,49 +246,49 @@
           "stage": "COMPLETION",
           "milestone": "준공·운영 개시",
           "source": "Moi truong & Cuoc song",
-          "title_ko": "Trung Quốc vận hành dự án lưu trữ năng lượng khí nén 350 MW đầu tiên thế giới"
+          "title_ko": "중국, 세계 최초의 350MW 압축 공기 에너지 저장 프로젝트 운영"
         },
         {
           "date": "2026-12-16",
-          "stage": "OPERATION",
-          "milestone": "Thanh Hóa 주 가정용 태양광 보조금 정책 시행",
+          "stage": "CONSTRUCTION",
+          "milestone": "착공·건설 진행 중",
           "source": "Moi truong & Cuoc song",
-          "title_ko": "Thanh Hóa hỗ trợ đến 10 triệu đồng cho hộ dân lắp điện mặt trời mái nhà"
+          "title_ko": "Thanh Hoa는 가정용 옥상 태양광 발전 설치를 위해 최대 1,000만 VND를 지원합니다."
         },
         {
           "date": "2026-12-15",
           "stage": "UNKNOWN",
-          "milestone": "해당사항 없음",
+          "milestone": "인프라 사업과 무관",
           "source": "nhandan_vn",
-          "title_ko": "Làm việc thiện bằng chính nghề của mình"
+          "title_ko": "자신의 직업으로 선한 일을 하라"
         },
         {
           "date": "2026-12-15",
           "stage": "TENDERING",
           "milestone": "입찰·계약 진행",
           "source": "cafef",
-          "title_ko": "TP.HCM gỡ 3 điểm nghẽn logistics, mở cơ hội đầu tư tỷ USD"
-        },
-        {
-          "date": "2026-12-15",
-          "stage": "UNKNOWN",
-          "milestone": "국방 분야 국제전시회 개최",
-          "source": "nhandan_vn",
-          "title_ko": "Củng cố vị thế quốc phòng, thúc đẩy hợp tác an ninh"
+          "title_ko": "호치민시, 3가지 물류 병목 현상 제거해 수십억 달러 투자 기회 열어"
         },
         {
           "date": "2026-12-15",
           "stage": "PLANNING",
           "milestone": "정책·법령 발표",
-          "source": "soha",
-          "title_ko": "Ấn Độ có cung điện dát vàng, vì sao tỷ phú vẫn đưa 1.400 khách sang Nha Trang làm đám cưới 130 tỷ?"
+          "source": "nhandan_vn",
+          "title_ko": "국방 입지 강화 및 안보협력 증진"
+        },
+        {
+          "date": "2026-12-12",
+          "stage": "UNKNOWN",
+          "milestone": "해당 없음",
+          "source": "sggp_org_vn",
+          "title_ko": "청중 지루함의 위험"
         }
       ],
       "next_watch": "상업운전 성과 지표 (처리량·발전량) 첫 보고",
       "latest_insight": "",
       "latest_article_date": "2026-12-16",
       "article_count": 8,
-      "haiku_count": 4,
+      "haiku_count": 2,
       "kpi_targets": []
     },
     "VN-PWR-PDP8-NUCLEAR": {
@@ -349,14 +356,14 @@
           "stage": "TENDERING",
           "milestone": "입찰·계약 진행",
           "source": "cafef",
-          "title_ko": "Ông Trần Bá Dương, đại diện Sun Group, TH Group, HEINEKEN cùng góp mặt tại sự kiện xúc tiến đầu tư hơn 400.900 tỷ đồng của Đà Nẵng"
+          "title_ko": "Sun 그룹, TH 그룹, HEINEKEN 대표 Tran Ba ​​Duong 씨가 다낭에서 열린 400조 9천억 VND 이상의 투자 프로모션 행사에 참석했습니다."
         },
         {
           "date": "2026-12-15",
           "stage": "CONSTRUCTION",
           "milestone": "착공·건설 진행 중",
           "source": "vietnamplus",
-          "title_ko": "Manufacturing FDI inflows fuel new idustrial real estate race"
+          "title_ko": "제조업 FDI 유입으로 새로운 산업 부동산 경쟁 촉진"
         },
         {
           "date": "2026-12-14",
@@ -368,7 +375,7 @@
         {
           "date": "2026-12-11",
           "stage": "OPERATION",
-          "milestone": "VSIP I 산업단지 B2S 2026 비즈니스 네트워킹 프로그램 개최",
+          "milestone": "VSIP I 비즈니스 네트워킹 프로그램(B2S 2026) 개최",
           "source": "sggp_org_vn",
           "title_ko": "B2S 2026 비즈니스 네트워킹 프로그램 호치민시에서 개최"
         },
@@ -377,7 +384,7 @@
           "stage": "OPERATION",
           "milestone": "운영 성과 업데이트",
           "source": "Vietnam Industrial Production Growth 2026",
-          "title_ko": "Vietnam Industrial Production Growth: New Momentum for FDI and Industrial Real Estate"
+          "title_ko": "베트남 산업 생산 성장: FDI 및 산업 부동산의 새로운 모멘텀"
         }
       ],
       "next_watch": "낙찰자 선정 및 계약 서명 일정 확인",
@@ -438,11 +445,18 @@
       "title_ko": "VN-URB-METRO-2030",
       "sector": "Smart City",
       "area": "도시·교통·산업 (Urban & Transport)",
-      "current_stage": "OPERATION",
-      "stage_label_ko": "운영·확장 단계",
-      "stage_color": "6366F1",
-      "stage_order": 5,
+      "current_stage": "COMPLETION",
+      "stage_label_ko": "준공·개통 완료",
+      "stage_color": "10B981",
+      "stage_order": 4,
       "stage_history": [
+        {
+          "date": "2026-12-16",
+          "stage": "COMPLETION",
+          "milestone": "준공·운영 개시",
+          "source": "vietnamplus",
+          "title_ko": "다낭은 14E번 국도에서 남북 철도 육교를 개통했습니다."
+        },
         {
           "date": "2026-12-14",
           "stage": "OPERATION",
@@ -458,10 +472,10 @@
           "title_ko": "다낭 센터와 추라이 공항을 연결하는 15조 VND 노선은 새로운 개발이 이루어졌습니다. 다낭시는 거의 249헥타르 규모의 7개 정착 지역을 건설하는 데 7조 1000억 VND 이상을 지출했습니다."
         }
       ],
-      "next_watch": "분기 성과 및 확장 투자 계획 발표 여부",
+      "next_watch": "상업운전 성과 지표 (처리량·발전량) 첫 보고",
       "latest_insight": "",
-      "latest_article_date": "2026-12-14",
-      "article_count": 2,
+      "latest_article_date": "2026-12-16",
+      "article_count": 3,
       "haiku_count": 0,
       "kpi_targets": []
     }
