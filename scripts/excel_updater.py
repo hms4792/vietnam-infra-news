@@ -143,7 +143,8 @@ def _kw_hit(text: str, kw: str) -> bool:
     if not kw:
         return False
     if len(kw) <= 6 and kw.isascii():
-        return re.search(r'(?<![a-z0-9])' + re.escape(kw) + r'(?![a-z0-9])', text) is not None
+        # 복수형(ports, plants, bridges, grids)은 허용하되 partner/imports 같은 다른 단어는 제외
+        return re.search(r'(?<![a-z0-9])' + re.escape(kw) + r'(?:e?s)?(?![a-z0-9])', text) is not None
     return kw in text
 
 
