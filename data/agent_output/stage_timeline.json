@@ -1,16 +1,23 @@
 {
-  "generated_at": "2026-12-16 20:17",
+  "generated_at": "2026-12-17 17:12",
   "plans": {
     "VN-SWM-NATIONAL-2030": {
       "plan_id": "VN-SWM-NATIONAL-2030",
       "title_ko": "VN-SWM-NATIONAL-2030",
       "sector": "Solid Waste",
       "area": "환경 인프라 (Environment)",
-      "current_stage": "CONSTRUCTION",
-      "stage_label_ko": "건설·시공 단계",
-      "stage_color": "EF4444",
-      "stage_order": 3,
+      "current_stage": "PLANNING",
+      "stage_label_ko": "계획·승인 단계",
+      "stage_color": "3B82F6",
+      "stage_order": 1,
       "stage_history": [
+        {
+          "date": "2026-12-15",
+          "stage": "PLANNING",
+          "milestone": "정책·법령 발표",
+          "source": "vietnamplus",
+          "title_ko": "학교 운동장이 쓰레기 순환의 출발점이 되다"
+        },
         {
           "date": "2026-12-14",
           "stage": "CONSTRUCTION",
@@ -27,45 +34,24 @@
         },
         {
           "date": "2026-12-12",
-          "stage": "UNKNOWN",
-          "milestone": "기사 본문 정보 부재",
-          "source": "tienphong_vn",
-          "title_ko": "Tiền Phong số 346-347/2026"
-        },
-        {
-          "date": "2026-12-12",
           "stage": "COMPLETION",
           "milestone": "준공·운영 개시",
           "source": "Moi truong & Cuoc song",
           "title_ko": "베트남 전자상거래: 녹색 방향으로 온라인 상거래 개발, 포장 폐기물 감소"
         },
         {
-          "date": "2026-12-11",
-          "stage": "PLANNING",
-          "milestone": "정책·법령 발표",
-          "source": "vtv_vn",
-          "title_ko": "박닌은 2030년까지 1천만 명 이상의 관광객을 유치하는 것을 목표로 하고 있습니다."
-        },
-        {
           "date": "2026-12-10",
           "stage": "UNKNOWN",
-          "milestone": "SASCO 지속가능경영 인증",
+          "milestone": "SASCO 지속가능경영 평가 11년 연속 10위권 선정",
           "source": "sggp_org_vn",
           "title_ko": "SASCO 11위 베트남 상위 10위권"
-        },
-        {
-          "date": "2026-12-09",
-          "stage": "TENDERING",
-          "milestone": "입찰·계약 진행",
-          "source": "vietnamnews_vn",
-          "title_ko": "폐기물 에너지화 프로젝트에 대한 투자를 늘리기 위해 필요한 메커니즘"
         }
       ],
-      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
-      "latest_article_date": "2026-12-14",
+      "latest_article_date": "2026-12-15",
       "article_count": 8,
-      "haiku_count": 2,
+      "haiku_count": 1,
       "kpi_targets": []
     },
     "VN-WAT-RESOURCES": {
@@ -81,7 +67,7 @@
         {
           "date": "2026-12-16",
           "stage": "OPERATION",
-          "milestone": "121개 농촌 정수시설 관리 강화",
+          "milestone": "121개 정수시설 관리체계 강화",
           "source": "Moi truong & Cuoc song",
           "title_ko": "닌빈, 121개 농촌 청정수 공급 프로젝트 관리 강화"
         },
@@ -107,10 +93,10 @@
           "title_ko": "2026년까지: 농촌 가구의 74.5%가 기준을 충족하는 깨끗한 물을 사용할 수 있을 것으로 추정됩니다."
         }
       ],
-      "next_watch": "시설별 수질 기준 충족 현황 모니터링",
-      "latest_insight": "기존 시설의 운영·관리 단계 진입. 농촌 청정수 보급 확대를 위한 추가 투자 필요성 증대",
+      "next_watch": "시설 유지보수 성과 및 수질 기준 충족률 모니터링",
+      "latest_insight": "기존 농촌 정수시설의 운영 관리 고도화 단계로, 지속적인 운영효율성 개선과 주민 만족도 증진이 핵심",
       "latest_article_date": "2026-12-16",
-      "article_count": 6,
+      "article_count": 4,
       "haiku_count": 2,
       "kpi_targets": []
     },
@@ -141,7 +127,7 @@
         {
           "date": "2026-12-12",
           "stage": "OPERATION",
-          "milestone": "2026년 농촌 74.5% 깨끗한 물 접근성 달성",
+          "milestone": "2026년 농촌 깨끗한 물 접근율 74.5% 달성",
           "source": "Moi truong & Cuoc song",
           "title_ko": "2026년까지: 농촌 가구의 74.5%가 기준을 충족하는 깨끗한 물을 사용할 수 있을 것으로 추정됩니다."
         }
@@ -149,7 +135,7 @@
       "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
       "latest_insight": "",
       "latest_article_date": "2026-12-14",
-      "article_count": 7,
+      "article_count": 4,
       "haiku_count": 1,
       "kpi_targets": []
     },
@@ -158,11 +144,18 @@
       "title_ko": "VN-WW-2030",
       "sector": "Waste Water",
       "area": "환경 인프라 (Environment)",
-      "current_stage": "CONSTRUCTION",
-      "stage_label_ko": "건설·시공 단계",
-      "stage_color": "EF4444",
-      "stage_order": 3,
+      "current_stage": "PLANNING",
+      "stage_label_ko": "계획·승인 단계",
+      "stage_color": "3B82F6",
+      "stage_order": 1,
       "stage_history": [
+        {
+          "date": "2026-12-17",
+          "stage": "PLANNING",
+          "milestone": "정책·법령 발표",
+          "source": "thanhnien_vn",
+          "title_ko": "바닥에 있는 기업 가계 세금은 5개 지역에 누적되며, 주 감사에서는 재분배를 권장합니다."
+        },
         {
           "date": "2026-12-15",
           "stage": "CONSTRUCTION",
@@ -183,18 +176,11 @@
           "milestone": "운영 성과 업데이트",
           "source": "nhandan_vn",
           "title_ko": "VNDE 2026에서 이탈리아와 프랑스의 국방 기술 혁신"
-        },
-        {
-          "date": "2026-12-09",
-          "stage": "PLANNING",
-          "milestone": "정책·법령 발표",
-          "source": "vtv_vn",
-          "title_ko": "녹색 교통 혁신을 통해 인프라, 차량, 에너지를 동시에 연결"
         }
       ],
-      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
-      "latest_article_date": "2026-12-15",
+      "latest_article_date": "2026-12-17",
       "article_count": 8,
       "haiku_count": 0,
       "kpi_targets": []
@@ -204,30 +190,23 @@
       "title_ko": "VN-ENV-IND-1894",
       "sector": "Environment",
       "area": "환경 인프라 (Environment)",
-      "current_stage": "CONSTRUCTION",
-      "stage_label_ko": "건설·시공 단계",
-      "stage_color": "EF4444",
-      "stage_order": 3,
+      "current_stage": "PLANNING",
+      "stage_label_ko": "계획·승인 단계",
+      "stage_color": "3B82F6",
+      "stage_order": 1,
       "stage_history": [
         {
-          "date": "2026-12-09",
-          "stage": "CONSTRUCTION",
-          "milestone": "착공·건설 진행 중",
-          "source": "vietnamplus",
-          "title_ko": "Vietbuild Home 2026, 건설 부문을 위한 친환경 솔루션 선보여"
-        },
-        {
-          "date": "2026-12-09",
+          "date": "2026-12-17",
           "stage": "PLANNING",
           "milestone": "정책·법령 발표",
-          "source": "Moi truong & Cuoc song",
-          "title_ko": "응에안은 유해 폐기물 및 산업 폐기물 운송 기간을 규제합니다."
+          "source": "znews_vn",
+          "title_ko": "기업이 '친환경'을 원하는 것은 쉽지 않습니다."
         }
       ],
-      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
-      "latest_article_date": "2026-12-09",
-      "article_count": 2,
+      "latest_article_date": "2026-12-17",
+      "article_count": 1,
       "haiku_count": 0,
       "kpi_targets": []
     },
@@ -236,17 +215,24 @@
       "title_ko": "VN-PWR-PDP8",
       "sector": "Power",
       "area": "에너지·전력 (Energy & Power)",
-      "current_stage": "COMPLETION",
-      "stage_label_ko": "준공·개통 완료",
-      "stage_color": "10B981",
-      "stage_order": 4,
+      "current_stage": "TENDERING",
+      "stage_label_ko": "입찰·계약 단계",
+      "stage_color": "F59E0B",
+      "stage_order": 2,
       "stage_history": [
+        {
+          "date": "2026-12-17",
+          "stage": "TENDERING",
+          "milestone": "입찰·계약 진행",
+          "source": "vtv_vn",
+          "title_ko": "30년, 320억 달러 이상의 FDI 자본: VSIP와 ASEAN 경제 협력 모델"
+        },
         {
           "date": "2026-12-16",
           "stage": "COMPLETION",
           "milestone": "준공·운영 개시",
           "source": "Moi truong & Cuoc song",
-          "title_ko": "중국, 세계 최초의 350MW 압축 공기 에너지 저장 프로젝트 운영"
+          "title_ko": "하노이 산업대학교, 캠퍼스 내 재생에너지 사용 장려"
         },
         {
           "date": "2026-12-16",
@@ -258,37 +244,55 @@
         {
           "date": "2026-12-15",
           "stage": "UNKNOWN",
-          "milestone": "인프라 사업과 무관",
+          "milestone": "인프라 사업과 무관한 사회공헌 기사",
           "source": "nhandan_vn",
           "title_ko": "자신의 직업으로 선한 일을 하라"
         },
         {
           "date": "2026-12-15",
-          "stage": "TENDERING",
-          "milestone": "입찰·계약 진행",
-          "source": "cafef",
-          "title_ko": "호치민시, 3가지 물류 병목 현상 제거해 수십억 달러 투자 기회 열어"
-        },
-        {
-          "date": "2026-12-15",
-          "stage": "PLANNING",
-          "milestone": "정책·법령 발표",
+          "stage": "OPERATION",
+          "milestone": "운영 성과 업데이트",
           "source": "nhandan_vn",
           "title_ko": "국방 입지 강화 및 안보협력 증진"
         },
         {
           "date": "2026-12-12",
           "stage": "UNKNOWN",
-          "milestone": "해당 없음",
+          "milestone": "인프라 사업과 무관",
           "source": "sggp_org_vn",
           "title_ko": "청중 지루함의 위험"
         }
       ],
-      "next_watch": "상업운전 성과 지표 (처리량·발전량) 첫 보고",
+      "next_watch": "낙찰자 선정 및 계약 서명 일정 확인",
       "latest_insight": "",
-      "latest_article_date": "2026-12-16",
+      "latest_article_date": "2026-12-17",
       "article_count": 8,
       "haiku_count": 2,
+      "kpi_targets": []
+    },
+    "VN-PWR-PDP8-LNG": {
+      "plan_id": "VN-PWR-PDP8-LNG",
+      "title_ko": "VN-PWR-PDP8-LNG",
+      "sector": "Power",
+      "area": "에너지·전력 (Energy & Power)",
+      "current_stage": "PLANNING",
+      "stage_label_ko": "계획·승인 단계",
+      "stage_color": "3B82F6",
+      "stage_order": 1,
+      "stage_history": [
+        {
+          "date": "2026-12-16",
+          "stage": "PLANNING",
+          "milestone": "정책·법령 발표",
+          "source": "menafn",
+          "title_ko": "아제르바이잔은 2027년까지 재생 에너지 목표 30%를 달성할 수 있습니다"
+        }
+      ],
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "latest_insight": "",
+      "latest_article_date": "2026-12-16",
+      "article_count": 1,
+      "haiku_count": 0,
       "kpi_targets": []
     },
     "VN-PWR-PDP8-NUCLEAR": {
@@ -302,17 +306,42 @@
       "stage_order": 1,
       "stage_history": [
         {
-          "date": "2026-12-11",
+          "date": "2026-12-16",
           "stage": "PLANNING",
           "milestone": "정책·법령 발표",
-          "source": "vietnamplus",
-          "title_ko": "베트남과 러시아, 첨단기술 및 전략적 인프라 분야 협력 확대"
+          "source": "menafn",
+          "title_ko": "아제르바이잔은 2027년까지 재생 에너지 목표 30%를 달성할 수 있습니다"
         }
       ],
       "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
-      "latest_article_date": "2026-12-11",
+      "latest_article_date": "2026-12-16",
       "article_count": 3,
+      "haiku_count": 0,
+      "kpi_targets": []
+    },
+    "VN-PWR-PDP8-RENEWABLE": {
+      "plan_id": "VN-PWR-PDP8-RENEWABLE",
+      "title_ko": "VN-PWR-PDP8-RENEWABLE",
+      "sector": "Power",
+      "area": "에너지·전력 (Energy & Power)",
+      "current_stage": "PLANNING",
+      "stage_label_ko": "계획·승인 단계",
+      "stage_color": "3B82F6",
+      "stage_order": 1,
+      "stage_history": [
+        {
+          "date": "2026-12-16",
+          "stage": "PLANNING",
+          "milestone": "정책·법령 발표",
+          "source": "menafn",
+          "title_ko": "아제르바이잔은 2027년까지 재생 에너지 목표 30%를 달성할 수 있습니다"
+        }
+      ],
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "latest_insight": "",
+      "latest_article_date": "2026-12-16",
+      "article_count": 1,
       "haiku_count": 0,
       "kpi_targets": []
     },
@@ -346,11 +375,25 @@
       "title_ko": "VN-IP-NORTH-2030",
       "sector": "Industrial Parks",
       "area": "도시·교통·산업 (Urban & Transport)",
-      "current_stage": "TENDERING",
-      "stage_label_ko": "입찰·계약 단계",
-      "stage_color": "F59E0B",
-      "stage_order": 2,
+      "current_stage": "PLANNING",
+      "stage_label_ko": "계획·승인 단계",
+      "stage_color": "3B82F6",
+      "stage_order": 1,
       "stage_history": [
+        {
+          "date": "2026-12-16",
+          "stage": "PLANNING",
+          "milestone": "정책·법령 발표",
+          "source": "vietnamplus",
+          "title_ko": "다낭의 새로운 마스터플랜, 대기업의 공약을 이끌어내다"
+        },
+        {
+          "date": "2026-12-15",
+          "stage": "OPERATION",
+          "milestone": "제조업 FDI 증가에 따른 산업단지 인프라 고도화",
+          "source": "Vietnam News Agency",
+          "title_ko": "제조업 FDI 유입으로 새로운 산업 부동산 경쟁 촉진"
+        },
         {
           "date": "2026-12-15",
           "stage": "TENDERING",
@@ -366,32 +409,18 @@
           "title_ko": "제조업 FDI 유입으로 새로운 산업 부동산 경쟁 촉진"
         },
         {
-          "date": "2026-12-14",
-          "stage": "PLANNING",
-          "milestone": "정책·법령 발표",
-          "source": "vietnamplus",
-          "title_ko": "호치민시, 전략적 부문을 목표로 FDI 유치 가속화"
-        },
-        {
           "date": "2026-12-11",
           "stage": "OPERATION",
-          "milestone": "VSIP I 비즈니스 네트워킹 프로그램(B2S 2026) 개최",
+          "milestone": "VSIP I 산업단지 B2S 2026 비즈니스 네트워킹 프로그램 개최",
           "source": "sggp_org_vn",
           "title_ko": "B2S 2026 비즈니스 네트워킹 프로그램 호치민시에서 개최"
-        },
-        {
-          "date": "2026-12-09",
-          "stage": "OPERATION",
-          "milestone": "운영 성과 업데이트",
-          "source": "Vietnam Industrial Production Growth 2026",
-          "title_ko": "베트남 산업 생산 성장: FDI 및 산업 부동산의 새로운 모멘텀"
         }
       ],
-      "next_watch": "낙찰자 선정 및 계약 서명 일정 확인",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
-      "latest_article_date": "2026-12-15",
+      "latest_article_date": "2026-12-16",
       "article_count": 8,
-      "haiku_count": 1,
+      "haiku_count": 2,
       "kpi_targets": []
     },
     "VN-TRAN-2055": {
@@ -399,11 +428,25 @@
       "title_ko": "VN-TRAN-2055",
       "sector": "Transport",
       "area": "도시·교통·산업 (Urban & Transport)",
-      "current_stage": "TENDERING",
-      "stage_label_ko": "입찰·계약 단계",
-      "stage_color": "F59E0B",
-      "stage_order": 2,
+      "current_stage": "CONSTRUCTION",
+      "stage_label_ko": "건설·시공 단계",
+      "stage_color": "EF4444",
+      "stage_order": 3,
       "stage_history": [
+        {
+          "date": "2026-12-11",
+          "stage": "CONSTRUCTION",
+          "milestone": "착공·건설 진행 중",
+          "source": "menafn",
+          "title_ko": "YSHUN, 베트남이 첨단 산업 단지를 발전시키면서 모듈형 건축 솔루션 확장"
+        },
+        {
+          "date": "2026-12-11",
+          "stage": "PLANNING",
+          "milestone": "정책·법령 발표",
+          "source": "news_tuoitre_vn",
+          "title_ko": "외국인 여행자는 곧 호치민시 공항에서 출입국 시 자동 게이트를 사용할 수 있습니다."
+        },
         {
           "date": "2026-12-10",
           "stage": "TENDERING",
@@ -417,25 +460,11 @@
           "milestone": "준공·운영 개시",
           "source": "vnexpress",
           "title_ko": "Gia Binh 공항 프로젝트와 관련된 많은 항목이 일정보다 늦어지고 있습니다."
-        },
-        {
-          "date": "2026-12-09",
-          "stage": "PLANNING",
-          "milestone": "정책·법령 발표",
-          "source": "vietnamplus",
-          "title_ko": "이란, 에너지 절약 조치 강화"
-        },
-        {
-          "date": "2026-12-09",
-          "stage": "CONSTRUCTION",
-          "milestone": "착공·건설 진행 중",
-          "source": "vietnamplus",
-          "title_ko": "ADB, 베트남의 2026년 성장 전망을 9%로 대폭 상향"
         }
       ],
-      "next_watch": "낙찰자 선정 및 계약 서명 일정 확인",
+      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
       "latest_insight": "",
-      "latest_article_date": "2026-12-10",
+      "latest_article_date": "2026-12-11",
       "article_count": 8,
       "haiku_count": 0,
       "kpi_targets": []
@@ -445,11 +474,18 @@
       "title_ko": "VN-URB-METRO-2030",
       "sector": "Smart City",
       "area": "도시·교통·산업 (Urban & Transport)",
-      "current_stage": "COMPLETION",
-      "stage_label_ko": "준공·개통 완료",
-      "stage_color": "10B981",
-      "stage_order": 4,
+      "current_stage": "CONSTRUCTION",
+      "stage_label_ko": "건설·시공 단계",
+      "stage_color": "EF4444",
+      "stage_order": 3,
       "stage_history": [
+        {
+          "date": "2026-12-17",
+          "stage": "CONSTRUCTION",
+          "milestone": "착공·건설 진행 중",
+          "source": "vietnamplus",
+          "title_ko": "중국과 베트남 간 스마트시티 구축 협력 가능성"
+        },
         {
           "date": "2026-12-16",
           "stage": "COMPLETION",
@@ -463,19 +499,12 @@
           "milestone": "운영 성과 업데이트",
           "source": "menafn",
           "title_ko": "AI 데이터센터를 위한 분리된 메모리 아키텍처 시장은 AI 워크로드 증가와 효율적인 메모리 활용에 대한 수요로 인해 2031년까지 64억 7천만 달러에 달할 것입니다."
-        },
-        {
-          "date": "2026-12-12",
-          "stage": "CONSTRUCTION",
-          "milestone": "착공·건설 진행 중",
-          "source": "cafef",
-          "title_ko": "다낭 센터와 추라이 공항을 연결하는 15조 VND 노선은 새로운 개발이 이루어졌습니다. 다낭시는 거의 249헥타르 규모의 7개 정착 지역을 건설하는 데 7조 1000억 VND 이상을 지출했습니다."
         }
       ],
-      "next_watch": "상업운전 성과 지표 (처리량·발전량) 첫 보고",
+      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
       "latest_insight": "",
-      "latest_article_date": "2026-12-16",
-      "article_count": 3,
+      "latest_article_date": "2026-12-17",
+      "article_count": 4,
       "haiku_count": 0,
       "kpi_targets": []
     }
