@@ -51,8 +51,30 @@ def check(name: str, cond: bool, detail: str = ''):
 #  테스트 데이터 — 2026-12-16 DB 실제 행 그대로
 # ══════════════════════════════════════════════════════════════════════════
 
-# 12/16 DB 에 유입된 무관 기사 4건
+# 12/16 DB 에 유입된 무관 기사 4건 + 12/17 유입 2건
 PROBLEM_ARTICLES = [
+    {
+        'label': '두바이 에어택시 (VnExpress International, 12/17 유입)',
+        'title': "Dubai airport's electric air taxi makes 32-km trip to Marina in 10 minutes",
+        'summary': ('An all-electric air taxi completed its first operational test flight between '
+                    'Dubai International Airport and Dubai Marina on Monday.'),
+        'source': 'VnExpress International',
+        'url': ('https://e.vnexpress.net/news/news/traffic/'
+                'dubai-airport-s-electric-air-taxi-makes-32-km-trip-to-marina-in-10-minutes-5156743.html'),
+        'plan_id': '',
+        'province': '',
+    },
+    {
+        'label': 'EU 폐기물 관리 (Moi truong & Cuoc song, 12/17 유입)',
+        'title': 'The EU tightens waste management, promoting recycling and resource recovery',
+        'summary': ('The European Commission has just passed the proposal for the Circular Economy '
+                    'Act with a series of mechanisms to promote recycling and reduce landfill waste.'),
+        'source': 'Moi truong & Cuoc song',
+        'url': ('https://moitruong.net.vn/'
+                'eu-siet-quan-ly-chat-thai-thuc-day-tai-che-va-thu-hoi-tai-nguyen-105399.html'),
+        'plan_id': 'VN-SWM-NATIONAL-2030',
+        'province': '',
+    },
     {
         'label': 'Gatorade (스포츠·스폰서십)',
         'title': 'Gatorade® Returns to FC Barcelona as Official Hydration Partner',
@@ -228,7 +250,34 @@ MIXED_ARTICLES = [
                     'nguồn vốn đầu tư chất lượng cao trong lĩnh vực năng lượng sạch.'),
         'source': 'Moi truong & Cuoc song', 'plan_id': '',
     },
+    # v1.2 (2026-12-17): EU 가 언급된 정상 베트남 기사 — 새 EU 패턴의 오탐이 없어야 한다
+    {
+        'title': 'Vietnam welcomes French parliament’s support for EVIPA ratification',
+        'summary': ('Vietnam hopes the French parliament will soon ratify the EU-Vietnam Investment '
+                    'Protection Agreement, opening more cooperation opportunities.'),
+        'source': 'vietnamplus', 'plan_id': '',
+    },
+    {
+        'title': 'Hà Nội mở rộng hợp tác với doanh nghiệp EU về chuyển đổi xanh',
+        'summary': ('Hà Nội đang đẩy mạnh hợp tác với các doanh nghiệp EU trong lĩnh vực năng lượng '
+                    'tái tạo và giao thông xanh.'),
+        'source': 'Moi truong & Cuoc song', 'plan_id': 'VN-PWR-PDP8',
+    },
+    {
+        'title': 'In Pictures: Promoting heritage values for sustainable development at Viet Nam-EU Day 2026',
+        'summary': ('The Ministry of Foreign Affairs, in coordination with the Delegation of the '
+                    'European Union (EU) to Viet Nam, held the “Viet Nam-EU Day 2026” programme in Ha Noi.'),
+        'source': 'nhandan_vn', 'plan_id': '',
+    },
 ]
+
+# 12/17 유입 무관 외신 2건 — DB 스윕 테스트에서 "허용된 차단 대상" 으로 쓰인다
+KNOWN_FOREIGN_NOISE_URLS = {
+    ('https://e.vnexpress.net/news/news/traffic/'
+     'dubai-airport-s-electric-air-taxi-makes-32-km-trip-to-marina-in-10-minutes-5156743.html'),
+    ('https://moitruong.net.vn/'
+     'eu-siet-quan-ly-chat-thai-thuc-day-tai-che-va-thu-hoi-tai-nguyen-105399.html'),
+}
 
 
 # ══════════════════════════════════════════════════════════════════════════
@@ -447,6 +496,85 @@ def test_filters():
           bool(noninfra_reason('Fruit, vegetable exports rise 17.8% in H1'))
           and bool(foreign_without_vietnam('Saudi Arabia cuts oil production sharply in November'))
           and not foreign_without_vietnam('ADB, Viet Nam Sign $500 Million Loan'))
+
+    # B-9. 12/17 유입 두바이·EU 외신 헬퍼 직접 확인
+    check('B-9 두바이 에어택시 — FOREIGN_NO_VIETNAM',
+          foreign_without_vietnam(PROBLEM_ARTICLES[0]['title']).startswith('FOREIGN_NO_VIETNAM'))
+    check('B-9b EU 폐기물 관리 — FOREIGN_NO_VIETNAM',
+          foreign_without_vietnam(PROBLEM_ARTICLES[1]['title']).startswith('FOREIGN_NO_VIETNAM'))
+    check('B-9c EUA(미국 약어)·Euro 는 EU 로 오인하지 않음',
+          not foreign_without_vietnam('EUA tăng cường hợp tác với Việt Nam')
+          and not foreign_without_vietnam('Euro zone inflation slows in November'))
+
+    test_december_no_false_positive()
+
+
+def test_december_no_false_positive():
+    """2026-12 전체 행을 새 외신 시그널(dubai·EU)로 다시 훑어 오탐이 0건인지 확인.
+
+    판정 기준:
+      · 차단 사유가 새 시그널(Dubai / EU / European / Europe / châu âu)에서 나왔는데
+        베트남 신호가 없고 12/17 유입 무관 외신 2건(KNOWN_FOREIGN_NOISE_URLS)도 아니면 → 오탐
+      · 기존 시그널(China·Turkey·G20 등)로 이미 차단되던 기사는 이번 변경과 무관하므로 제외
+      · 새 시그널에 걸렸지만 베트남 신호가 있어 통과한 기사는 "보호된 정상 기사"로 집계
+    """
+    import re as _re
+    print('\n[B-10] 2026-12 전체 오탐 0건 스윕 (두바이·EU 새 시그널)')
+
+    excel = BASE_DIR / 'data' / 'database' / 'Vietnam_Infra_News_Database_Final.xlsx'
+    if not excel.exists():
+        print('  [SKIP] Excel DB 없음')
+        return
+
+    import openpyxl
+    new_rx = _re.compile(
+        r'(?<![a-z])dubai(?![a-z])|\babu\s*dhabi\b|(?<![a-z])eu(?![a-z])'
+        r'|\beuropean\b|\beurope\b|\bchâu\s*âu\b', _re.IGNORECASE)
+    NEW_LABELS = {'dubai', 'abu dhabi', 'eu', 'european', 'europe', 'châu âu'}
+
+    wb = openpyxl.load_workbook(str(excel), read_only=True, data_only=True)
+    ws = wb['News Database']
+    rows = list(ws.iter_rows(values_only=True))
+    hdr, data = rows[0], rows[1:]
+    idx = {h: i for i, h in enumerate(hdr)}
+
+    checked = matched = protected = 0
+    fps, blocked_new = [], []
+    for r in data:
+        if not str(r[idx['Date']] or '').startswith('2026-12'):
+            continue
+        checked += 1
+        art = {
+            'title':    str(r[idx['Title_EN']] or ''),
+            'title_vi': str(r[idx['Title_VI']] or ''),
+            'tit_ko':   str(r[idx['Tit_ko']] or ''),
+            'sum_en':   str(r[idx['sum_en']] or ''),
+            'sum_ko':   str(r[idx['sum_ko']] or ''),
+            'sum_vi':   str(r[idx['sum_vi']] or ''),
+            'url':      str(r[idx['URL']] or ''),
+        }
+        text = '  '.join(art[k] for k in ('title', 'title_vi', 'tit_ko', 'sum_en', 'sum_ko', 'sum_vi'))
+
+        reason = foreign_without_vietnam(art) or noninfra_reason(art)
+        label = reason.split(':', 1)[1].strip().lower() if ':' in reason else ''
+
+        if new_rx.search(text):
+            matched += 1
+            if has_vietnam_signal(text):
+                protected += 1
+
+        if label in NEW_LABELS:
+            if art['url'].strip() in KNOWN_FOREIGN_NOISE_URLS:
+                blocked_new.append(art['title'][:60])
+                continue
+            fps.append((art['url'], art['title'][:60]))
+    wb.close()
+
+    print(f'  12월 {checked}건 검사 · 새 시그널 매치 {matched}건(베트남 신호로 통과 {protected}건)')
+    print(f'  새 시그널로 차단된 기사 {len(blocked_new)}건: ' + ', '.join(t[:40] for t in blocked_new))
+    for url, title in fps[:10]:
+        print(f'    [오탐?] {title} — {url[:70]}')
+    check(f'B-10 12월 정상 기사 오탐 0건 (검사 {checked}건)', not fps, f'오탐 {len(fps)}건')
 
 
 # ══════════════════════════════════════════════════════════════════════════

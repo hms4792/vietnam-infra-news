@@ -192,7 +192,7 @@ def noise_reason(article: dict) -> str:
 
 
 # ══════════════════════════════════════════════════════════════════════════
-# 3. 무관 외신 / 비인프라 기사 시그널 (v1.1, 2026-12-16)
+# 3. 무관 외신 / 비인프라 기사 시그널 (v1.1, 2026-12-16 / v1.2, 2026-12-17)
 #
 # [배경 — 12/16 DB 유입 4건]
 #   · Gatorade® Returns to FC Barcelona ...           (스포츠·스폰서십)
@@ -235,6 +235,14 @@ FOREIGN_FOCUS_PATTERNS = [
     r'\bisrael', r'\biran\b', r'\bpakistan\b', r'\bbangladesh\b',
     r'\begypt\b', r'\bbrazil\b', r'\bmexico\b', r'\bcanada\b',
     r'\baustralia\b', r'\bunited\s+kingdom\b', r'\bbritain\b',
+    # 12/17 DB 유입 외신 보강 (VnExpress International 두바이 에어택시,
+    # Moi truong & Cuoc song 의 EU 폐기물 관리)
+    #   · 'Dubai' 는 UAE 도시라 기존 \buae\b 로는 걸리지 않았다
+    #   · 'EU' 는 'EUA(미국 약어)' · 'Europe/Euro' 와 구분해야 하므로 앞뒤 영문자 금지
+    #     (한국어 조사가 붙은 'EU는' 도 잡히도록 \b 대신 lookaround 사용)
+    r'(?<![a-z])dubai(?![a-z])', r'\babu\s*dhabi\b',
+    r'(?<![a-z])eu(?![a-z])', r'\beuropean\b', r'\beurope\b',
+    r'\bchâu\s*âu\b',
 ]
 
 # 비인프라 주제 (스포츠·스폰서십·농산물 무역)
@@ -352,4 +360,17 @@ if __name__ == '__main__':
     assert foreign_without_vietnam('Hội nghị G20 bế mạc, thông qua tuyên bố chung Doral')
     assert foreign_without_vietnam('Trung Quốc vận hành dự án lưu trữ năng lượng khí nén 350 MW')
     assert not foreign_without_vietnam('Trung Quốc đầu tư nhà máy điện tại Bắc Ninh')
+
+    # v1.2 (2026-12-17): 두바이·EU 외신 차단 + 정상 기사 통과
+    assert foreign_without_vietnam(
+        "Dubai airport's electric air taxi makes 32-km trip to Marina in 10 minutes")
+    assert foreign_without_vietnam(
+        'The EU tightens waste management, promoting recycling and resource recovery')
+    assert foreign_without_vietnam('EU là 폐기물 관리를 강화합니다')              # 한국어 조사 붙은 EU
+    assert not foreign_without_vietnam('EUA tăng cường hợp tác với Việt Nam')    # EUA(미국) 오인 금지
+    assert not foreign_without_vietnam('Euro zone inflation slows')              # Euro 는 EU 아님
+    assert not foreign_without_vietnam(
+        'Vietnam welcomes French parliament’s support for EVIPA ratification')
+    assert not foreign_without_vietnam(
+        'Hà Nội mở rộng hợp tác với doanh nghiệp EU về chuyển đổi xanh')
     print('article_quality self-check OK')
