@@ -179,12 +179,15 @@ def test_noise_detection(articles: list):
                                 'https://tienphong.vn/via-he-duong-to-huu-post1900002.tpo'))
 
     # A-2. 실제 DB 행
+    #   ★ 2026-12-17: purge_noise_rows.py 로 12월 오류·지면 노이즈 15건을 정리했다.
+    #     정리 후에는 "차단해야 할 노이즈 행"이 0건인 것이 정상 상태다.
     noisy = [a for a in articles if is_ground_truth_noise(a)]
     caught = [a for a in noisy if noise_reason(a)]
     check(f'{TARGET_MONTH} 노이즈 행 전부 차단 ({len(caught)}/{len(noisy)})',
-          len(noisy) > 0 and len(caught) == len(noisy),
+          len(caught) == len(noisy),
           '403 Forbidden 요약 14건 + Tiền Phong 지면 1건 = 15건' if len(noisy) == 15
-          else f'노이즈 {len(noisy)}건 탐지')
+          else ('노이즈 0건 — DB 정리 완료(purge_noise_rows.py)' if not noisy
+                else f'노이즈 {len(noisy)}건 탐지'))
 
     missed = [a for a in noisy if not noise_reason(a)]
     for a in missed:
