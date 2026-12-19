@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-18 16:43",
+  "generated_at": "2026-12-19 06:05",
   "plans": {
     "VN-SWM-NATIONAL-2030": {
       "plan_id": "VN-SWM-NATIONAL-2030",
       "title_ko": "VN-SWM-NATIONAL-2030",
       "sector": "Solid Waste",
       "area": "환경 인프라 (Environment)",
-      "current_stage": "COMPLETION",
-      "stage_label_ko": "준공·개통 완료",
-      "stage_color": "10B981",
-      "stage_order": 4,
+      "current_stage": "PLANNING",
+      "stage_label_ko": "계획·승인 단계",
+      "stage_color": "3B82F6",
+      "stage_order": 1,
       "stage_history": [
+        {
+          "date": "2026-12-17",
+          "stage": "PLANNING",
+          "milestone": "정책·법령 발표",
+          "source": "Moi truong & Cuoc song",
+          "title_ko": "폐기물 처리 기술 전환, Vinh Long은 녹색 성장을 목표로 함"
+        },
         {
           "date": "2026-12-16",
           "stage": "COMPLETION",
           "milestone": "준공·운영 개시",
           "source": "Moi truong & Cuoc song",
           "title_ko": "하띤(Ha Tinh): 폐기물 처리 공장이 운영을 중단하고 8개 마을에 수백 톤의 폐기물이 남아 있습니다."
-        },
-        {
-          "date": "2026-12-15",
-          "stage": "PLANNING",
-          "milestone": "정책·법령 발표",
-          "source": "vietnamplus",
-          "title_ko": "학교 운동장이 쓰레기 순환의 출발점이 되다"
         },
         {
           "date": "2026-12-14",
@@ -40,9 +40,9 @@
           "title_ko": "폐기물 분류모델을 원천적으로 활용하여 친환경 라이프스타일 형성"
         }
       ],
-      "next_watch": "상업운전 성과 지표 (처리량·발전량) 첫 보고",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
-      "latest_article_date": "2026-12-16",
+      "latest_article_date": "2026-12-17",
       "article_count": 8,
       "haiku_count": 0,
       "kpi_targets": []
@@ -74,7 +74,7 @@
         {
           "date": "2026-12-16",
           "stage": "OPERATION",
-          "milestone": "121개 농촌 정수시설 관리체계 강화",
+          "milestone": "121개 정수시설 관리체계 강화",
           "source": "Moi truong & Cuoc song",
           "title_ko": "닌빈, 121개 농촌 청정수 공급 프로젝트 관리 강화"
         },
@@ -105,11 +105,18 @@
       "title_ko": "VN-WAT-URBAN",
       "sector": "Water Supply/Drainage",
       "area": "환경 인프라 (Environment)",
-      "current_stage": "TENDERING",
-      "stage_label_ko": "입찰·계약 단계",
-      "stage_color": "F59E0B",
-      "stage_order": 2,
+      "current_stage": "PLANNING",
+      "stage_label_ko": "계획·승인 단계",
+      "stage_color": "3B82F6",
+      "stage_order": 1,
       "stage_history": [
+        {
+          "date": "2026-12-18",
+          "stage": "PLANNING",
+          "milestone": "정책·법령 발표",
+          "source": "sggp_org_vn",
+          "title_ko": "호치민시, 세계 50대 스마트시티 목표로 데이터 가속화"
+        },
         {
           "date": "2026-12-18",
           "stage": "TENDERING",
@@ -126,20 +133,13 @@
         },
         {
           "date": "2026-12-12",
-          "stage": "PLANNING",
-          "milestone": "정책·법령 발표",
-          "source": "Moi truong & Cuoc song",
-          "title_ko": "응에안(Nghe An): 두 가지 깨끗한 물 공급 프로젝트의 문제를 검토하고 처리합니다."
-        },
-        {
-          "date": "2026-12-12",
           "stage": "OPERATION",
-          "milestone": "2026년 농촌 깨끗한 물 접근률 74.5% 달성",
+          "milestone": "2026년 농촌 74.5% 깨끗한 물 접근성 달성",
           "source": "Moi truong & Cuoc song",
           "title_ko": "2026년까지: 농촌 가구의 74.5%가 기준을 충족하는 깨끗한 물을 사용할 수 있을 것으로 추정됩니다."
         }
       ],
-      "next_watch": "낙찰자 선정 및 계약 서명 일정 확인",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
       "latest_article_date": "2026-12-18",
       "article_count": 5,
@@ -157,16 +157,16 @@
       "stage_order": 1,
       "stage_history": [
         {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "stage": "PLANNING",
           "milestone": "정책·법령 발표",
-          "source": "thanhnien_vn",
-          "title_ko": "바닥에 있는 기업 가계 세금은 5개 지역에 누적되며, 주 감사에서는 재분배를 권장합니다."
+          "source": "h24_vn",
+          "title_ko": "오늘(12월 19일) 12간지 동물의 운세: 개는 행운을 빌고, 무이는 순조롭게 항해합니다"
         },
         {
           "date": "2026-12-17",
-          "stage": "UNKNOWN",
-          "milestone": "해당 없음",
+          "stage": "OPERATION",
+          "milestone": "To Lich 강 수질 개선 및 Hung Yen 폐수 처리 모델 운영",
           "source": "Moi truong & Cuoc song",
           "title_ko": "폐수 처리 및 재사용 솔루션으로 강을 되살리세요"
         },
@@ -183,18 +183,11 @@
           "milestone": "준공·운영 개시",
           "source": "Moi truong & Cuoc song",
           "title_ko": "박닌(Bac Ninh): 14개 산업 클러스터가 육지에 둘러싸여 있어 폐수 처리 시스템이 부족함"
-        },
-        {
-          "date": "2026-12-11",
-          "stage": "OPERATION",
-          "milestone": "운영 성과 업데이트",
-          "source": "nhandan_vn",
-          "title_ko": "VNDE 2026에서 이탈리아와 프랑스의 국방 기술 혁신"
         }
       ],
       "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
-      "latest_article_date": "2026-12-17",
+      "latest_article_date": "2026-12-18",
       "article_count": 8,
       "haiku_count": 1,
       "kpi_targets": []
@@ -237,7 +230,7 @@
         {
           "date": "2026-12-17",
           "stage": "OPERATION",
-          "milestone": "30년 누적 FDI 320억 달러 이상 유입 달성",
+          "milestone": "VSIP 34개 전역 확대 합의 (2026.12)",
           "source": "vtv_vn",
           "title_ko": "30년, 320억 달러 이상의 FDI 자본: VSIP와 ASEAN 경제 협력 모델"
         },
@@ -279,13 +272,13 @@
         {
           "date": "2026-12-12",
           "stage": "UNKNOWN",
-          "milestone": "해당 없음",
+          "milestone": "인프라 사업과 무관",
           "source": "sggp_org_vn",
           "title_ko": "청중 지루함의 위험"
         }
       ],
-      "next_watch": "ASEAN 경제협력 모델 확대 및 추가 FDI 유치 계획",
-      "latest_insight": "VSIP의 장기 성공적 운영으로 베트남 산업단지 모델의 국제적 신뢰도 증대. ASEAN 협력 강화로 역내 투자 활성화 기대",
+      "next_watch": "19개 시도 34개 전역 확대 프로젝트 착수 및 FDI 유치",
+      "latest_insight": "30년간 320억 달러 FDI 유치한 성숙 운영 단지가 ASEAN 경제협력 모델로 확대. 베트남-싱가포르 협력 심화로 신규 투자 기회 증대.",
       "latest_article_date": "2026-12-17",
       "article_count": 8,
       "haiku_count": 3,
@@ -337,7 +330,7 @@
       "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
       "latest_article_date": "2026-12-16",
-      "article_count": 2,
+      "article_count": 1,
       "haiku_count": 0,
       "kpi_targets": []
     },
@@ -396,11 +389,18 @@
       "title_ko": "VN-IP-NORTH-2030",
       "sector": "Industrial Parks",
       "area": "도시·교통·산업 (Urban & Transport)",
-      "current_stage": "PLANNING",
-      "stage_label_ko": "계획·승인 단계",
-      "stage_color": "3B82F6",
-      "stage_order": 1,
+      "current_stage": "OPERATION",
+      "stage_label_ko": "운영·확장 단계",
+      "stage_color": "6366F1",
+      "stage_order": 5,
       "stage_history": [
+        {
+          "date": "2026-12-17",
+          "stage": "OPERATION",
+          "milestone": "운영 성과 업데이트",
+          "source": "vietnamnews_vn",
+          "title_ko": "탄호아(Thanh Hoa)에서 라오까이(Lao Cai)까지: 22개 지역사회 스포츠 야드로 3개년 청소년 프로젝트 진행"
+        },
         {
           "date": "2026-12-16",
           "stage": "PLANNING",
@@ -428,20 +428,13 @@
           "milestone": "입찰·계약 진행",
           "source": "cafef",
           "title_ko": "Sun 그룹, TH 그룹, HEINEKEN 대표 Tran Ba ​​Duong 씨가 다낭에서 열린 400조 9천억 VND 이상의 투자 프로모션 행사에 참석했습니다."
-        },
-        {
-          "date": "2026-12-11",
-          "stage": "UNKNOWN",
-          "milestone": "VSIP I 비즈니스 네트워킹",
-          "source": "sggp_org_vn",
-          "title_ko": "B2S 2026 비즈니스 네트워킹 프로그램 호치민시에서 개최"
         }
       ],
-      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "next_watch": "분기 성과 및 확장 투자 계획 발표 여부",
       "latest_insight": "",
-      "latest_article_date": "2026-12-16",
+      "latest_article_date": "2026-12-17",
       "article_count": 8,
-      "haiku_count": 2,
+      "haiku_count": 1,
       "kpi_targets": []
     },
     "VN-TRAN-2055": {
@@ -449,59 +442,45 @@
       "title_ko": "VN-TRAN-2055",
       "sector": "Transport",
       "area": "도시·교통·산업 (Urban & Transport)",
-      "current_stage": "CONSTRUCTION",
-      "stage_label_ko": "건설·시공 단계",
-      "stage_color": "EF4444",
-      "stage_order": 3,
+      "current_stage": "PLANNING",
+      "stage_label_ko": "계획·승인 단계",
+      "stage_color": "3B82F6",
+      "stage_order": 1,
       "stage_history": [
         {
-          "date": "2026-12-11",
-          "stage": "CONSTRUCTION",
-          "milestone": "착공·건설 진행 중",
-          "source": "menafn",
-          "title_ko": "YSHUN, 베트남이 첨단 산업 단지를 발전시키면서 모듈형 건축 솔루션 확장"
-        },
-        {
-          "date": "2026-12-11",
+          "date": "2026-12-14",
           "stage": "PLANNING",
           "milestone": "정책·법령 발표",
-          "source": "news_tuoitre_vn",
-          "title_ko": "외국인 여행자는 곧 호치민시 공항에서 출입국 시 자동 게이트를 사용할 수 있습니다."
+          "source": "VnExpress International",
+          "title_ko": "호치민 공항에서 태국에서 '기념품' 수갑을 가지고 온 호주 여행자에게 벌금 480달러 부과"
         },
         {
-          "date": "2026-12-11",
-          "stage": "UNKNOWN",
-          "milestone": "온라인 사기 조직 적발 및 처벌",
-          "source": "news_tuoitre_vn",
-          "title_ko": "베트남에서 46만 달러의 온라인 사기 혐의로 중국인 31명에게 형을 선고"
+          "date": "2026-12-14",
+          "stage": "CONSTRUCTION",
+          "milestone": "착공·건설 진행 중",
+          "source": "h24_vn",
+          "title_ko": "공항에서 컨벤션 센터까지, 푸꾸옥(Phu Quoc)은 APEC 2027을 맞이하기 위해 속도를 내고 있습니다."
         },
         {
-          "date": "2026-12-11",
-          "stage": "UNKNOWN",
-          "milestone": "인프라 사업과 무관한 외교 뉴스",
-          "source": "vietnamplus",
-          "title_ko": "G20 참석은 베트남의 양자 및 지역 관계에 새로운 기회를 제공할 것입니다: 브루킹스 연구소 전문가"
-        },
-        {
-          "date": "2026-12-11",
-          "stage": "PLANNING",
-          "milestone": "VNDefenceExpo 2026 개최 준비",
-          "source": "vietnamplus",
-          "title_ko": "VNDefenceExpo 2026: 과학, 기술 개발 협력 기회 확대"
-        },
-        {
-          "date": "2026-12-11",
+          "date": "2026-12-14",
           "stage": "TENDERING",
           "milestone": "입찰·계약 진행",
-          "source": "VnExpress International",
-          "title_ko": "도쿄 하네다공항, 13년 연속 별 5개 등급 유지"
+          "source": "vietnamplus",
+          "title_ko": "호치민시, 호주 다윈 법원 비즈니스 거래"
+        },
+        {
+          "date": "2026-12-12",
+          "stage": "UNKNOWN",
+          "milestone": "해당 없음",
+          "source": "vietnamnet",
+          "title_ko": "베트남 고객은 쇼핑보다 공항 경험에 더 많은 비용을 지출합니다."
         }
       ],
-      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
-      "latest_article_date": "2026-12-11",
+      "latest_article_date": "2026-12-14",
       "article_count": 8,
-      "haiku_count": 3,
+      "haiku_count": 1,
       "kpi_targets": []
     },
     "VN-URB-METRO-2030": {

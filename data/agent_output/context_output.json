@@ -1,41 +1,17 @@
 {
-  "generated_at": "2026-12-18 16:43",
+  "generated_at": "2026-12-19 06:05",
   "model": "claude-haiku-4-5-20251001",
-  "total_articles": 62,
-  "haiku_used": 12,
+  "total_articles": 61,
+  "haiku_used": 9,
   "stage_summary": {
-    "PLANNING": 20,
+    "PLANNING": 23,
     "TENDERING": 5,
-    "CONSTRUCTION": 15,
+    "CONSTRUCTION": 13,
     "COMPLETION": 6,
-    "OPERATION": 10,
-    "UNKNOWN": 6
+    "OPERATION": 11,
+    "UNKNOWN": 3
   },
   "articles": [
-    {
-      "date": "2026-12-11",
-      "province": "Bac Ninh",
-      "sector": "Solid Waste",
-      "title_ko": "박닌은 2030년까지 1천만 명 이상의 관광객을 유치하는 것을 목표로 하고 있습니다.",
-      "title_en": "Bac Ninh aims to welcome over 10 million tourists by 2030",
-      "summary_ko": "①박닌시 관광발전계획(2026-2030) ②2030년까지 연간 1천만 명 이상 관광객 유치(국제관광객 100만 명 이상) ③계획 단계(2026년 11월 승인) ④박닌시인민위원회 발주 ⑤2030년까지 4개 관광벨트 구축, 3개 광역관광루트 개통 추진, 연평균 10-12% 성장률 목표",
-      "summary_en": "Bac Ninh aims to collect over 10,000 billion VND from tourism by 2030, develop heritage routes, experience craft villages and connect the region through Gia Binh airport.",
-      "source": "vtv_vn",
-      "url": "https://vtv.vn/bac-ninh-dat-muc-tieu-don-tren-10-trieu-luot-khach-du-lich-vao-nam-2030-100261211163142052.htm",
-      "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-SWM-NATIONAL-2030",
-      "plan_id": "VN-SWM-NATIONAL-2030",
-      "rule_stage": "PLANNING",
-      "rule_conf": 0.913,
-      "stage": "PLANNING",
-      "confidence": 0.913,
-      "milestone": "정책·법령 발표",
-      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
-      "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 0.91)",
-      "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
-    },
     {
       "date": "2026-12-12",
       "province": "",
@@ -58,7 +34,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.69)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-13",
@@ -82,7 +58,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-14",
@@ -106,7 +82,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-14",
@@ -130,7 +106,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.81)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-15",
@@ -154,7 +130,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.84)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-15",
@@ -178,7 +154,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.85)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-16",
@@ -202,7 +178,31 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.75)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
+    },
+    {
+      "date": "2026-12-17",
+      "province": "Vinh Long",
+      "sector": "General",
+      "title_ko": "폐기물 처리 기술 전환, Vinh Long은 녹색 성장을 목표로 함",
+      "title_en": "Converting waste treatment technology, Vinh Long aims for green growth",
+      "summary_ko": "빈롱성이 폐기물 처리 기술을 전환하여 녹색 성장을 추진 중입니다. 환경 친화적인 폐기물 관리 기술 도입을 통해 지속 가능한 개발을 목표로 하고 있습니다.",
+      "summary_en": "The practice of burying household waste is still common, posing a potential risk of environmental pollution. Faced with this reality, Vinh Long province is focusing on overcoming waste hot spots, promoting investment in modern treatment plants, and evaluating the potential to participate in the carbon market.",
+      "source": "Moi truong & Cuoc song",
+      "url": "https://moitruong.net.vn/chuyen-doi-cong-nghe-xu-ly-rac-vinh-long-huong-toi-muc-tieu-tang-truong-xanh-105445.html",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "VN-SWM-NATIONAL-2030",
+      "plan_id": "VN-SWM-NATIONAL-2030",
+      "rule_stage": "PLANNING",
+      "rule_conf": 1.0,
+      "stage": "PLANNING",
+      "confidence": 1.0,
+      "milestone": "정책·법령 발표",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-12",
@@ -226,7 +226,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.78)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-12",
@@ -246,11 +246,11 @@
       "stage": "OPERATION",
       "confidence": 0.75,
       "milestone": "2026년 농촌 74.5% 깨끗한 물 접근성 달성",
-      "next_watch": "2027년 이후 농촌 용수 보급률 확대 계획 및 중앙집중식 공급 비중 증가 추이",
-      "insight": "베트남 농촌 용수 공급이 최종 단계에 진입. 55.4% 중앙집중식 공급 확대로 대규모 인프라 투자 기회 존재. 2026년 목표 달성 후 추가 투자 수요 예상.",
-      "stage_reason": "2026년 목표 달성 임박 단계로 운영·확장 단계로 판단",
+      "next_watch": "중앙집중식 공급 프로젝트 55.4% 달성 추이 모니터링",
+      "insight": "농촌 수도사업이 운영 단계에서 목표 달성 중. 2026년 기준연도 도래로 성과 측정 단계. 공급 인프라 확대 지속 필요",
+      "stage_reason": "2026년 목표 달성 추정치 제시, 운영 성과 관리 단계",
       "haiku_used": true,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-16",
@@ -269,12 +269,12 @@
       "rule_conf": 0.581,
       "stage": "OPERATION",
       "confidence": 0.85,
-      "milestone": "121개 농촌 정수시설 관리체계 강화",
-      "next_watch": "시설별 수질 기준 준수율 모니터링 및 운영 효율성 평가",
-      "insight": "기존 정수시설의 운영·관리 단계로 진입. 농촌 수도 보편화 사업의 성숙 단계로 O&M 효율성과 수질 안정성이 주요 과제",
-      "stage_reason": "121개 시설 관리 강화는 이미 구축된 시설의 운영 관리 단계",
+      "milestone": "121개 정수시설 관리체계 강화",
+      "next_watch": "시설 운영효율성 및 수질 개선 성과 평가",
+      "insight": "농촌 청정수 공급 인프라가 운영 단계로 진입. 기존 시설의 관리 고도화를 통한 서비스 품질 개선이 핵심. 장기 운영 안정성 확보 필요.",
+      "stage_reason": "운영 중인 시설에 대한 관리 강화 정책",
       "haiku_used": true,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-16",
@@ -298,7 +298,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.94)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-18",
@@ -322,7 +322,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.70)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-18",
@@ -346,31 +346,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
-    },
-    {
-      "date": "2026-12-11",
-      "province": "",
-      "sector": "Water Supply/Drainage",
-      "title_ko": "[동영상] 베트남은 2030년까지 도시 인구의 100%가 깨끗한 물에 접근할 수 있다는 목표를 세웠습니다.",
-      "title_en": "[VIDEO] Vietnam sets a goal of 100% of the urban population having access to clean water by 2030",
-      "summary_ko": "베트남은 2030년까지 도시 인구 100%가 깨끗한 물을 사용할 수 있도록 하는 목표를 설정했습니다. 이는 도시 지역의 식수 보급 확대를 위한 국가적 인프라 계획입니다.",
-      "summary_en": "According to the Project, by 2030, Vietnam sets the goal of 100% of the urban population having access to clean water that meets standards; Over 95% of rural households have access to hygienic water, of which 80% have access to clean water that meets standards.",
-      "source": "Moi truong & Cuoc song",
-      "url": "https://moitruong.net.vn/video-viet-nam-dat-muc-tieu-100-dan-so-do-thi-duoc-su-dung-nuoc-sach-vao-nam-2030-105235.html",
-      "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-WAT-URBAN",
-      "plan_id": "VN-WAT-URBAN",
-      "rule_stage": "PLANNING",
-      "rule_conf": 1.0,
-      "stage": "PLANNING",
-      "confidence": 1.0,
-      "milestone": "정책·법령 발표",
-      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
-      "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 1.00)",
-      "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-12",
@@ -394,7 +370,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.78)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-12",
@@ -412,13 +388,13 @@
       "rule_stage": "UNKNOWN",
       "rule_conf": 0.0,
       "stage": "OPERATION",
-      "confidence": 0.65,
-      "milestone": "2026년 농촌 깨끗한 물 접근률 74.5% 달성",
-      "next_watch": "중앙집중식 공급 프로젝트 확대 추진 현황 모니터링",
-      "insight": "농촌 상수도 보급 사업이 운영 단계로 진입. 2026년 목표 달성을 위한 기존 프로젝트 운영 및 확장 중. 중앙집중식 시설 투자 확대 필요.",
-      "stage_reason": "목표연도 도달 시점에 성과 측정 단계로 판단",
+      "confidence": 0.75,
+      "milestone": "2026년 농촌 74.5% 깨끗한 물 접근성 달성",
+      "next_watch": "중앙집중식 공급 프로젝트 55.4% 달성 추적",
+      "insight": "농촌 상수도 보급률 목표 달성 단계로 운영 성과 관리 중. 중앙집중식 인프라 확대로 기초 생활 인프라 완성도 높아지는 중",
+      "stage_reason": "2026년 목표 대비 현황 평가 및 운영성과 모니터링 단계",
       "haiku_used": true,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-14",
@@ -442,7 +418,31 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
+    },
+    {
+      "date": "2026-12-18",
+      "province": "Ho Chi Minh City",
+      "sector": "Water Supply/Drainage",
+      "title_ko": "호치민시, 세계 50대 스마트시티 목표로 데이터 가속화",
+      "title_en": "Ho Chi Minh City accelerates data, aiming for the Top 50 smart cities in the world",
+      "summary_ko": "호찌민시가 데이터 가속화를 통해 세계 상위 50대 스마트도시 진입을 목표로 하고 있습니다. 스마트도시 구축을 위한 디지털 인프라 고도화 및 데이터 활용 전략을 추진 중입니다.",
+      "summary_en": "On the afternoon of December 18, in Ho Chi Minh City, IDG Vietnam (Vietnam member of the International Data Group) coordinated with the Vietnam Digital Communications Association (VDCA), the National Digital Conversion Department, the Ho Chi Minh City Department of Science and Technology, the Ho Chi Minh City Digital Transformation Center and the Ho Chi Minh City Information Technology Association (HCA) to organize the National Conference on Digital Government 2026 (for the 2nd time).",
+      "source": "sggp_org_vn",
+      "url": "https://www.sggp.org.vn/tphcm-tang-toc-du-lieu-huong-toi-top-50-do-thi-thong-minh-the-gioi-post887466.html",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "VN-WAT-URBAN",
+      "plan_id": "VN-WAT-URBAN",
+      "rule_stage": "PLANNING",
+      "rule_conf": 0.998,
+      "stage": "PLANNING",
+      "confidence": 0.998,
+      "milestone": "정책·법령 발표",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-18",
@@ -466,55 +466,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
-    },
-    {
-      "date": "2026-12-11",
-      "province": "",
-      "sector": "Waste Water",
-      "title_ko": "VNDE 2026에서 이탈리아와 프랑스의 국방 기술 혁신",
-      "title_en": "Defense technology breakthrough of Italy and France at VNDE 2026",
-      "summary_ko": "베트남 국방 박람회(VNDE 2026)에서 이탈리아와 프랑스의 국방기술 전시. 사업명: VNDE 2026 국방 기술 전시, 규모: 국제 군사박람회 개최, 진행단계: 운영 중(2026년 12월 개최), 주요기관: 베트남 국방부, 이탈리아·프랑스 국방부, 일정: 2026년 12월 11일 개최. 아시아 태평양 지역 국방 협력 강화.",
-      "summary_en": "At VNDE 2026, while Italy's booth offers an impressive digital technology ecosystem including mobile tactical 5G network, SAR synthetic aperture radar system and multi-domain electronic warfare, France's booth continues to affirm its leading position in the field of aerospace and other technologies.",
-      "source": "nhandan_vn",
-      "url": "https://nhandan.vn/dot-pha-cong-nghe-quoc-phong-cua-italia-va-phap-tai-vnde-2026-post1009608.html",
-      "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-WW-2030",
-      "plan_id": "VN-WW-2030",
-      "rule_stage": "OPERATION",
-      "rule_conf": 1.0,
-      "stage": "OPERATION",
-      "confidence": 1.0,
-      "milestone": "운영 성과 업데이트",
-      "next_watch": "분기 성과 및 확장 투자 계획 발표 여부",
-      "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 1.00)",
-      "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
-    },
-    {
-      "date": "2026-12-11",
-      "province": "",
-      "sector": "Waste Water",
-      "title_ko": "디지털 데이터는 도시 상하수도 시스템의 현대적인 관리를 위한 길을 열어줍니다.",
-      "title_en": "Digital data opens the way for modern management of urban water supply and drainage systems",
-      "summary_ko": "상하수도 분야의 디지털 전환은 도시 기반 시설의 관리 및 운영에 새로운 접근 방식을 열어주고 있습니다. 데이터 구축, 표준화 및 연결은 프로젝트 활용 효율성을 향상시키는 데 도움이 될 뿐만 아니라 예측, 홍수 통제, 수자원 보안 보장 및 기후 변화 적응을 위한 기반을 마련합니다.",
-      "summary_en": "Digital transformation in the field of water supply and drainage is opening up new approaches in the management and operation of urban infrastructure. Building, standardizing and connecting data not only helps improve the efficiency of project exploitation but also creates a foundation for forecasting, controlling flooding, ensuring water security and adapting to climate change.",
-      "source": "Moi truong & Cuoc song",
-      "url": "https://moitruong.net.vn/du-lieu-so-mo-huong-quan-tri-hien-dai-he-thong-cap-thoat-nuoc-do-thi-105228.html",
-      "ctx_grade": "MEDIUM",
-      "ctx_plans": "",
-      "plan_id": "VN-WW-2030",
-      "rule_stage": "CONSTRUCTION",
-      "rule_conf": 1.0,
-      "stage": "CONSTRUCTION",
-      "confidence": 1.0,
-      "milestone": "착공·건설 진행 중",
-      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
-      "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 1.00)",
-      "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-15",
@@ -538,7 +490,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-15",
@@ -562,7 +514,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.69)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-16",
@@ -586,7 +538,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.70)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-17",
@@ -610,7 +562,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-17",
@@ -634,7 +586,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-17",
@@ -651,14 +603,62 @@
       "plan_id": "VN-WW-2030",
       "rule_stage": "UNKNOWN",
       "rule_conf": 0.0,
-      "stage": "UNKNOWN",
-      "confidence": 0.95,
-      "milestone": "해당 없음",
-      "next_watch": "해당 없음",
-      "insight": "기사는 To Lich 강 수질 개선 사례 소개 및 폐수 처리의 환경적 가치에 대한 일반 정보 제공으로, 구체적 인프라 사업과 무관함",
-      "stage_reason": "인프라 사업과 무관한 환경 정책 기사",
+      "stage": "OPERATION",
+      "confidence": 0.65,
+      "milestone": "To Lich 강 수질 개선 및 Hung Yen 폐수 처리 모델 운영",
+      "next_watch": "폐기물 발생원 관리 체계 구축 및 수용능력 기반 관리 방안",
+      "insight": "폐수 재사용을 통한 자원화로 환경 압력 감소 및 생산 자원화 단계. 지속적 운영 개선과 발생원 관리 고도화 필요",
+      "stage_reason": "To Lich 강 수질 개선 실적과 폐수 처리 모델 운영 중이므로 OPERATION 단계",
       "haiku_used": true,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
+    },
+    {
+      "date": "2026-12-18",
+      "province": "",
+      "sector": "Waste Water",
+      "title_ko": "오늘(12월 19일) 12간지 동물의 운세: 개는 행운을 빌고, 무이는 순조롭게 항해합니다",
+      "title_en": "Horoscope for 12 zodiac animals today, December 19: Dog has good luck, Mui has smooth sailing",
+      "summary_ko": "이 기사는 인프라 사업과 무관한 점성술 콘텐츠입니다. 2026년 12월 19일 12지지의 운세 예측을 다루고 있으며, 사업명, 예산규모, 진행단계, 발주기관, 일정 등 인프라 프로젝트 관련 정보가 없습니다. VN-WW-2030 마스터플랜과도 연결되지 않습니다.",
+      "summary_en": "Refer to today's 12 zodiac horoscope 1912 about career, love, fortune, health, to plan effectively, welcome a favorable new day, full of joy and energy.",
+      "source": "h24_vn",
+      "url": "https://www.24h.com.vn/ban-tre-cuoc-song/tu-vi-12-con-giap-hom-nay-19-12-tuat-hanh-thong-mui-thuan-buom-xuoi-gio-c64a1820356.html",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "VN-WW-2030",
+      "plan_id": "VN-WW-2030",
+      "rule_stage": "PLANNING",
+      "rule_conf": 1.0,
+      "stage": "PLANNING",
+      "confidence": 1.0,
+      "milestone": "정책·법령 발표",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-19 06:04"
+    },
+    {
+      "date": "2026-12-18",
+      "province": "",
+      "sector": "Waste Water",
+      "title_ko": "BIM Energy와 Huali Group은 글로벌 공급망의 친환경화를 목표로 DPPA와 협력합니다.",
+      "title_en": "BIM Energy and Huali Group cooperate with DPPA, aiming to green the global supply chain",
+      "summary_ko": "①글로벌 공급망 녹색화 협력 사업 ②구체적 규모 미상 ③계획/협력 단계 ④BIM Energy, Huali Group, DPPA ⑤추가 세부내용 필요. 마스터플랜 VN-WW-2030과 연계한 베트남 환경친화적 공급망 구축 초기 협력 발표로, 본격적 사업 추진을 위한 MOU 단계로 추정됨.",
+      "summary_en": "After the field of digital infrastructure, BIM Energy continues to expand direct power purchase cooperation (DPPA) to the field of industrial production, anticipating the need to use renewable energy of businesses in the international supply chain in Vietnam.",
+      "source": "tienphong_vn",
+      "url": "https://tienphong.vn/bim-energy-va-huali-group-hop-tac-dppa-huong-toi-xanh-hoa-chuoi-cung-ung-toan-cau-post1904148.tpo",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "VN-WW-2030",
+      "plan_id": "VN-WW-2030",
+      "rule_stage": "PLANNING",
+      "rule_conf": 0.946,
+      "stage": "PLANNING",
+      "confidence": 0.946,
+      "milestone": "정책·법령 발표",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 0.95)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-17",
@@ -666,7 +666,7 @@
       "sector": "Bilateral",
       "title_ko": "기업이 '친환경'을 원하는 것은 쉽지 않습니다.",
       "title_en": "It is not easy for businesses to want to go 'green'",
-      "summary_ko": "①산업부문 녹색전환 지원사업(VN-ENV-IND-1894) ②158개 환경솔루션 중 58개만 실행, 연간 전력절감 2.8백만kWh ③계획·추진 단계 ④베트남개발자문원(CODE), DEEP C산업단지, 정부정책기관 ⑤2026년 순배출제로포럼 개최, 행정절차 개선 필요(폐수재활용 승인에 2년 소요)",
+      "summary_ko": "①산업체 녹색전환 정책지원 프로젝트(VN-ENV-IND-1894) ②158개 환경솔루션 중 58개만 실행, 전력절감 2.8백만kWh/년 달성 ③계획·실행 단계 ④CODE연구소, DEEP C산업단지, 베트남정부 ⑤행정절차 간소화 및 추가 고객 대응 규정 정비 필요",
       "summary_en": "It took 2 years to complete procedures to reuse wastewater, roads made from recycled plastic cannot be replicated, businesses are facing many barriers when converting green.",
       "source": "znews_vn",
       "url": "https://znews.vn/doanh-nghiep-muon-chuyen-doi-xanh-cung-khong-de-post1703939.html",
@@ -674,15 +674,15 @@
       "ctx_plans": "VN-ENV-IND-1894",
       "plan_id": "VN-ENV-IND-1894",
       "rule_stage": "PLANNING",
-      "rule_conf": 0.845,
+      "rule_conf": 0.967,
       "stage": "PLANNING",
-      "confidence": 0.845,
+      "confidence": 0.967,
       "milestone": "정책·법령 발표",
       "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 0.85)",
+      "stage_reason": "규칙기반 (신뢰도 0.97)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-12",
@@ -701,12 +701,12 @@
       "rule_conf": 0.0,
       "stage": "UNKNOWN",
       "confidence": 1.0,
-      "milestone": "해당 없음",
-      "next_watch": "해당 없음",
-      "insight": "본 기사는 베트남 영화산업 배우 활동 추세에 관한 내용으로 인프라 사업과 무관합니다.",
-      "stage_reason": "인프라 사업 관련 내용 부재",
+      "milestone": "인프라 사업과 무관",
+      "next_watch": "베트남 영화산업 뉴스로 모니터링 불필요",
+      "insight": "본 기사는 베트남 영화계 배우 출연 추세에 관한 문화 뉴스이며, VN-PWR-PDP8 인프라 사업과 완전히 무관합니다.",
+      "stage_reason": "영화산업 콘텐츠로 인프라 사업과 연계성 없음",
       "haiku_used": true,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-15",
@@ -727,10 +727,10 @@
       "confidence": 0.95,
       "milestone": "인프라 사업과 무관한 사회공헌 기사",
       "next_watch": "VN-PWR-PDP8 관련 공식 발표 모니터링",
-      "insight": "본 기사는 Human Act Prize 2026 시상식 관련 사회공헌 사례로, VN-PWR-PDP8 에너지/전력 인프라 사업과 직접적 연관성이 없습니다.",
-      "stage_reason": "인프라 프로젝트 명시 없음",
+      "insight": "본 기사는 사회공헌 사업 시상식으로 베트남 전력/에너지 인프라 프로젝트와 무관함",
+      "stage_reason": "구체적 인프라 프로젝트명 부재",
       "haiku_used": true,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-15",
@@ -754,7 +754,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.91)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-15",
@@ -778,7 +778,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-15",
@@ -802,7 +802,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.90)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-16",
@@ -826,7 +826,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.82)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-16",
@@ -850,7 +850,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.96)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:04"
     },
     {
       "date": "2026-12-17",
@@ -858,23 +858,23 @@
       "sector": "Power",
       "title_ko": "30년, 320억 달러 이상의 FDI 자본: VSIP와 ASEAN 경제 협력 모델",
       "title_en": "Three decades, more than 32 billion USD in FDI capital: VSIP and the model of economic cooperation in ASEAN",
-      "summary_ko": "사업명: VSIP(베트남 싱가포르 산업단지) FDI 유입 프로젝트\n사업규모: 32억 달러 이상 FDI 자본\n진행단계: 운영 중(30년 이상 운영)\n주요기관: VSIP, 베트남 정부, ASEAN 협력기관\n핵심일정: 3십년 누적 성과 검토, ASEAN 경제협력 모델 구축",
+      "summary_ko": "①VSIP(베트남-싱가포르 공업단지) ②32억 달러 FDI 유치, 31개 프로젝트 ③운영 중 ④베트남 Becamex, 싱가포르 Sembcorp, 베트남·싱가포르 정부 ⑤19개 시·도에서 34개 전역으로 확대 목표(2026년 12월 합의)",
       "summary_en": "VTV.vn - After 30 years, VSIP projects have attracted more than 32 billion USD in foreign direct investment, creating more than a million direct and indirect job opportunities.",
       "source": "vtv_vn",
       "url": "https://vtv.vn/ba-thap-ky-hon-32-ty-usd-von-fdi-vsip-va-hinh-mau-hop-tac-kinh-te-trong-asean-100261217100520505.htm",
       "ctx_grade": "MEDIUM",
       "ctx_plans": "VN-PWR-PDP8",
       "plan_id": "VN-PWR-PDP8",
-      "rule_stage": "OPERATION",
-      "rule_conf": 0.564,
+      "rule_stage": "TENDERING",
+      "rule_conf": 0.495,
       "stage": "OPERATION",
       "confidence": 0.95,
-      "milestone": "30년 누적 FDI 320억 달러 이상 유입 달성",
-      "next_watch": "ASEAN 경제협력 모델 확대 및 추가 FDI 유치 계획",
-      "insight": "VSIP의 장기 성공적 운영으로 베트남 산업단지 모델의 국제적 신뢰도 증대. ASEAN 협력 강화로 역내 투자 활성화 기대",
-      "stage_reason": "30년 이상 운영중인 성숙 단계",
+      "milestone": "VSIP 34개 전역 확대 합의 (2026.12)",
+      "next_watch": "19개 시도 34개 전역 확대 프로젝트 착수 및 FDI 유치",
+      "insight": "30년간 320억 달러 FDI 유치한 성숙 운영 단지가 ASEAN 경제협력 모델로 확대. 베트남-싱가포르 협력 심화로 신규 투자 기회 증대.",
+      "stage_reason": "운영 중 단지의 광역 확대 단계로 성숙 OPERATION 판단",
       "haiku_used": true,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:05"
     },
     {
       "date": "2026-12-16",
@@ -898,31 +898,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
-    },
-    {
-      "date": "2026-12-11",
-      "province": "",
-      "sector": "Power",
-      "title_ko": "베트남과 러시아, 첨단기술 및 전략적 인프라 분야 협력 확대",
-      "title_en": "Vietnam and Russia expand cooperation in the fields of high technology and strategic infrastructure",
-      "summary_ko": "①핵에너지·양자기술 협력 ②구체적 규모 미명시, 하노이 메트로 첫 노선 설계 ③계획 단계 ④베트남과학기술아카데미, 러시아 Rosatom·Lebedev물리연구소 ⑤2026-2030년 도시교통 협력, 메트로 설계 착수, 양자기술 협력로드맵 수립",
-      "summary_en": "Vietnam and Russia promote the expansion of cooperation into quantum technology, nuclear power, urban railways, logistics and strategic infrastructure, creating new momentum for bilateral economic relations. Vietnam-Russia parliamentary cooperation is meaningful in implementing the Vietnam-Russia high-level agreement to exploit trade potential.",
-      "source": "vietnamplus",
-      "url": "https://www.vietnamplus.vn/viet-nam-nga-mo-rong-hop-tac-ve-linh-vuc-cong-nghe-cao-va-ha-tang-chien-luoc-post1153915.vnp",
-      "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-PWR-PDP8-NUCLEAR",
-      "plan_id": "VN-PWR-PDP8-NUCLEAR",
-      "rule_stage": "PLANNING",
-      "rule_conf": 1.0,
-      "stage": "PLANNING",
-      "confidence": 1.0,
-      "milestone": "정책·법령 발표",
-      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
-      "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 1.00)",
-      "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:05"
     },
     {
       "date": "2026-12-16",
@@ -946,7 +922,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:05"
     },
     {
       "date": "2026-12-16",
@@ -970,7 +946,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:05"
     },
     {
       "date": "2026-12-14",
@@ -994,31 +970,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
-    },
-    {
-      "date": "2026-12-11",
-      "province": "Ho Chi Minh City",
-      "sector": "Industrial Parks",
-      "title_ko": "B2S 2026 비즈니스 네트워킹 프로그램 호치민시에서 개최",
-      "title_en": "B2S 2026 Business Networking Program held in Ho Chi Minh City",
-      "summary_ko": "VSIP I의 B2S 2026은 주요 제조업체와 베트남 공급업체를 모아 현지 기업이 글로벌 공급망에 참여하고 생산 능력을 강화할 수 있는 기회를 창출합니다.",
-      "summary_en": "B2S 2026 at VSIP I brings together major manufacturers and Vietnamese suppliers, creating opportunities for local businesses to join global supply chains and strengthen their production capabilities.",
-      "source": "sggp_org_vn",
-      "url": "https://en.sggp.org.vn/b2s-2026-business-networking-program-held-in-ho-chi-minh-city-post131589.html",
-      "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-IP-NORTH-2030",
-      "plan_id": "VN-IP-NORTH-2030",
-      "rule_stage": "UNKNOWN",
-      "rule_conf": 0.0,
-      "stage": "UNKNOWN",
-      "confidence": 0.95,
-      "milestone": "VSIP I 비즈니스 네트워킹",
-      "next_watch": "VSIP I 산업단지 추가 개발 계획 모니터링",
-      "insight": "VSIP I는 이미 운영 중인 산업단지로, B2S 프로그램은 기존 입주기업의 공급망 강화 사업. 인프라 사업 진행과 무관한 경제 활동.",
-      "stage_reason": "산업단지 운영 중 비즈니스 행사로 인프라 사업 진행과 무관",
-      "haiku_used": true,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:05"
     },
     {
       "date": "2026-12-14",
@@ -1042,7 +994,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:05"
     },
     {
       "date": "2026-12-15",
@@ -1062,11 +1014,11 @@
       "stage": "OPERATION",
       "confidence": 0.75,
       "milestone": "제조업 FDI 증가에 따른 산업단지 인프라 고도화",
-      "next_watch": "산업단지 개발업체의 기술 인프라 업그레이드 사업 추진 현황",
-      "insight": "베트남 제조업 FDI 급증으로 기존 산업단지의 경쟁력 강화 필요. 물류·공급망 고도화 투자 확대 예상되며, 인프라 개선 사업 수주 기회 증대.",
-      "stage_reason": "기존 산업단지 운영 중 경쟁력 강화를 위한 업그레이드 단계",
+      "next_watch": "기존 산업단지 업그레이드 사업 추진 현황 및 신규 부지 개발 계획",
+      "insight": "베트남의 제조업 FDI 증가는 기존 산업단지의 경쟁력 강화와 신규 인프라 투자를 촉발하고 있으며, 고도화된 기술 인프라와 효율적 공급망 구축이 차별화 요소로 작용",
+      "stage_reason": "기존 산업단지 운영 중 인프라 개선 및 확장 추진 단계",
       "haiku_used": true,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:05"
     },
     {
       "date": "2026-12-15",
@@ -1090,7 +1042,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:05"
     },
     {
       "date": "2026-12-15",
@@ -1114,7 +1066,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.96)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:05"
     },
     {
       "date": "2026-12-16",
@@ -1138,7 +1090,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:05"
     },
     {
       "date": "2026-12-16",
@@ -1162,7 +1114,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:05"
     },
     {
       "date": "2026-12-16",
@@ -1186,44 +1138,116 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:05"
     },
     {
-      "date": "2026-12-11",
-      "province": "Dong Nai",
+      "date": "2026-12-17",
+      "province": "Thanh Hoa",
+      "sector": "Industrial Parks",
+      "title_ko": "탄호아(Thanh Hoa)에서 라오까이(Lao Cai)까지: 22개 지역사회 스포츠 야드로 3개년 청소년 프로젝트 진행",
+      "title_en": "From Thanh Hoa to Lao Cai: 22 community sports yards cap three-year youth initiative",
+      "summary_ko": "\"커뮤니티 스포츠 야드 – 베트남 청소년에게 활력을 불어넣는\" 프로젝트는 3년 기간(2024~26)을 마무리하며 17개 성 및 전국 도시에 걸쳐 22개의 업그레이드 및 신축 시설을 제공했습니다.",
+      "summary_en": "The “Community Sports Yards – Energising Vietnamese Youth” project has concluded its three-year run (2024–26), delivering 22 upgraded and newly built facilities across 17 provinces and national cities.",
+      "source": "vietnamnews_vn",
+      "url": "https://vietnamnews.vn/sports/1806892/from-thanh-hoa-to-lao-cai-22-community-sports-yards-cap-three-year-youth-initiative.html",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "",
+      "plan_id": "VN-IP-NORTH-2030",
+      "rule_stage": "OPERATION",
+      "rule_conf": 1.0,
+      "stage": "OPERATION",
+      "confidence": 1.0,
+      "milestone": "운영 성과 업데이트",
+      "next_watch": "분기 성과 및 확장 투자 계획 발표 여부",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-19 06:05"
+    },
+    {
+      "date": "2026-12-12",
+      "province": "Da Nang",
       "sector": "Transport",
-      "title_ko": "YSHUN, 베트남이 첨단 산업 단지를 발전시키면서 모듈형 건축 솔루션 확장",
-      "title_en": "YSHUN Expands Modular Building Solutions As Vietnam Advances High-Tech Industrial Parks",
-      "summary_ko": "①KNIC남롱탄 산업단지 ②약 38.5억 달러 투자규모, 1,000헥타르 부지 ③착공 단계(2026년 5월 착공, 1단계 기반시설 완공) ④KN홀딩스, YSHUN(모듈러건축솔루션 공급) ⑤1단계 근로자숙박시설·서비스시설·지능운영센터 조성 중",
-      "summary_en": "(MENAFN - EIN Presswire) YSHUN Detachable Container Houses for Modular Workforce Accommodation and Industrial Projects. YSHUN provides flat pack, detachable container houses and light steel ...",
-      "source": "menafn",
-      "url": "https://menafn.com/1112103410/YSHUN-Expands-Modular-Building-Solutions-As-Vietnam-Advances-High-Tech-Industrial-Parks",
+      "title_ko": "베트남 고객은 쇼핑보다 공항 경험에 더 많은 비용을 지출합니다.",
+      "title_en": "Vietnamese customers spend more on airport experiences than shopping",
+      "summary_ko": "Airport Dimensions의 조사에 따르면 경험에 대한 지출은 베트남 승객의 공항 총 지출의 34%를 차지하며 쇼핑 활동을 능가합니다.",
+      "summary_en": "According to research by Airport Dimensions, spending on experiences accounts for 34% of total spending by Vietnamese passengers at the airport, surpassing shopping activities.",
+      "source": "vietnamnet",
+      "url": "https://vietnamnet.vn/khach-viet-chi-cho-trai-nghiem-o-san-bay-nhieu-hon-mua-sam-2584420.html",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "",
+      "plan_id": "VN-TRAN-2055",
+      "rule_stage": "UNKNOWN",
+      "rule_conf": 0.0,
+      "stage": "UNKNOWN",
+      "confidence": 0.0,
+      "milestone": "해당 없음",
+      "next_watch": "인프라 프로젝트 관련 기사 확인 필요",
+      "insight": "공항 운영 경험 가치에 대한 소비자 선호도 조사로, 기존 공항의 상업 전략에만 관련됨",
+      "stage_reason": "인프라 건설·개발과 무관한 기사",
+      "haiku_used": true,
+      "analyzed_at": "2026-12-19 06:05"
+    },
+    {
+      "date": "2026-12-12",
+      "province": "",
+      "sector": "Transport",
+      "title_ko": "오후 10시에 12월 11일 어젯밤 탄손누트(Tan Son Nhat) 공항에서는 5층 건물에 맞먹는 약 63m 길이의 특수 비행기가 4,300km의 비행 거리에 착륙하는 것을 기록했습니다.",
+      "title_en": "At 10 p.m. last night, December 11, Tan Son Nhat airport recorded a special plane nearly 63 m long, equivalent to a 5-story building, landing on a journey of 4,300 km.",
+      "summary_ko": "①탄손냣공항 특수항공기 운영 ②전장 63m, 5층 건물 높이, 4,300km 항정 ③운영 중 ④탄손냣공항 ⑤2026년 12월 11일 야간 운항. VN-TRAN-2055 마스터플랜 관련 항공운송 인프라 활성화 사업으로 베트남 국제 항공 수송 능력 증대 추진.",
+      "summary_en": "ONLY AVAILABLE IN PAID PLANS",
+      "source": "kenh14",
+      "url": "https://kenh14.vn/22-gio-dem-qua-11-12-san-bay-tan-son-nhat-ghi-nhan-mot-may-bay-dac-biet-dai-gan-63-m-cao-tuong-duong-toa-nha-5-tang-vuot-hanh-trinh-4300-km-ha-canh-215261212070608871.chn",
       "ctx_grade": "MEDIUM",
       "ctx_plans": "VN-TRAN-2055",
       "plan_id": "VN-TRAN-2055",
       "rule_stage": "CONSTRUCTION",
-      "rule_conf": 1.0,
+      "rule_conf": 0.724,
       "stage": "CONSTRUCTION",
-      "confidence": 1.0,
+      "confidence": 0.724,
       "milestone": "착공·건설 진행 중",
       "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
       "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "stage_reason": "규칙기반 (신뢰도 0.72)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:05"
     },
     {
-      "date": "2026-12-11",
-      "province": "Dong Nai",
+      "date": "2026-12-14",
+      "province": "Ho Chi Minh City",
       "sector": "Transport",
-      "title_ko": "외국인 여행자는 곧 호치민시 공항에서 출입국 시 자동 게이트를 사용할 수 있습니다.",
-      "title_en": "Foreign travelers may soon use autogates at Ho Chi Minh City airport for entry, exit",
-      "summary_ko": "호치민시 탄손누트 국제공항은 자동입국 게이트(오토게이트)를 추가로 설치하고, 2027년에는 베트남에 출입국하는 외국인의 생체정보를 직접 수집하는 방향으로 나아갈 계획이다.",
-      "summary_en": "Tan Son Nhat International Airport in Ho Chi Minh City is installing additional automated immigration gates (autogates) and plans to move toward directly collecting biometric data from foreigners entering and leaving Vietnam in 2027.",
-      "source": "news_tuoitre_vn",
-      "url": "https://news.tuoitre.vn/foreign-travellers-may-soon-use-autogates-at-ho-chi-minh-city-airport-for-entry-exit-103261210230020815.htm",
+      "title_ko": "호치민 공항에서 태국에서 '기념품' 수갑을 가지고 온 호주 여행자에게 벌금 480달러 부과",
+      "title_en": "Australian traveler fined $480 for carrying 'souvenir' handcuffs from Thailand at HCMC airport",
+      "summary_ko": "<a href=\"https://e.vnexpress.net/news/news/crime/australian-traveler-fined-480-for-carrying-souvenir-handcuffs-from-thailand-at-hcmc-airport-5155919.html\"><img src=\"https://vcdn1-english.vnecdn.net/2026/12/14/joss-broward-ev3xqhrpi-unsplas- 9284-2823-1797223344.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=SfVwnakiEffhMIORyH3TwA\" /></a><br />Tan에서 공항 보안요원이 기내 수하물에서 수갑 한 쌍을 발견한 후 호주 남성에게 1,250만 VND (480달러)의 벌금이 부과되었습니다.",
+      "summary_en": "<a href=\"https://e.vnexpress.net/news/news/crime/australian-traveler-fined-480-for-carrying-souvenir-handcuffs-from-thailand-at-hcmc-airport-5155919.html\"><img src=\"https://vcdn1-english.vnecdn.net/2026/12/14/joss-broward-ev3xqhrpi-unsplas-9284-2823-1797223344.jpg?w=900&amp;h=0&amp;q=100&amp;dpr=1&amp;fit=crop&amp;s=SfVwnakiEffhMIORyH3TwA\" /></a><br />An Australian man was fined VND12.5 million (US$480) after airport security officers discovered a pair of handcuffs in his carry-on luggage at Tan",
+      "source": "VnExpress International",
+      "url": "https://e.vnexpress.net/news/news/crime/australian-traveler-fined-480-for-carrying-souvenir-handcuffs-from-thailand-at-hcmc-airport-5155919.html",
       "ctx_grade": "MEDIUM",
       "ctx_plans": "",
+      "plan_id": "VN-TRAN-2055",
+      "rule_stage": "PLANNING",
+      "rule_conf": 1.0,
+      "stage": "PLANNING",
+      "confidence": 1.0,
+      "milestone": "정책·법령 발표",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-19 06:05"
+    },
+    {
+      "date": "2026-12-14",
+      "province": "Binh Duong",
+      "sector": "General",
+      "title_ko": "지원 극대화 및 항만 인프라의 친환경 전환 장려",
+      "title_en": "Maximising support and encouraging the green transition of port infrastructure",
+      "summary_ko": "①호치민시 항만인프라 녹색전환 지원정책 ②총 1조 1,300억VND 예산(567척 전기선박 지원 포함) ③계획 단계 ④호치민시 인민평의회, HFIC(호치민금융투자공사) ⑤2027-2030년 기간 중점 추진, 기존 87개 선석·37개 내륙항만 녹색항만기준 전환 지원",
+      "summary_en": "Viet Nam currently has no national policies or regulations providing support for the green transition of seaports or the conversion of inland waterway passenger vessels to electric power. Against this backdrop, Ho Chi Minh City’s introduction of policies to promote the green transition in waterway t",
+      "source": "nhandan_vn",
+      "url": "https://en.nhandan.vn/maximising-support-and-encouraging-the-green-transition-of-port-infrastructure-post170374.html",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "VN-TRAN-2055",
       "plan_id": "VN-TRAN-2055",
       "rule_stage": "PLANNING",
       "rule_conf": 0.836,
@@ -1234,140 +1258,44 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.84)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:05"
     },
     {
-      "date": "2026-12-11",
-      "province": "Bac Ninh",
+      "date": "2026-12-14",
+      "province": "Kien Giang",
       "sector": "Transport",
-      "title_ko": "박닌(Bac Ninh)에서 전선 도난으로 수백 가구에 전력 공급 중단",
-      "title_en": "Hundreds of households lost power due to wire theft in Bac Ninh",
-      "summary_ko": "【북닌시 전력망 절도 사건】북닌시 다마이 지역에서 전선 도둑으로 인한 대규모 정전 사고 발생. 약 수백 가구가 영향을 받았으며 주민 가전제품 손상됨. 2026년 12월 11일 발생, 현지 당국이 복구 중. 계획ID: VN-TRAN-2055 관련 전력인프라 취약점 노출. 사건 조사 및 손해액 평가 진행 중.",
-      "summary_en": "The cause of the power outage was determined to be due to someone stealing electric wires causing a short circuit, leading to a power outage in the entire area, causing many electrical equipment in many homes to be damaged.",
-      "source": "znews_vn",
-      "url": "https://znews.vn/hang-tram-ho-dan-mat-dien-do-su-co-trom-cap-day-dien-tai-bac-ninh-post1701909.html",
+      "title_ko": "공항에서 컨벤션 센터까지, 푸꾸옥(Phu Quoc)은 APEC 2027을 맞이하기 위해 속도를 내고 있습니다.",
+      "title_en": "From the airport to the convention center, Phu Quoc speeds up to welcome APEC 2027",
+      "summary_ko": "①사업명: APEC 2027 푸꾸옥 개최 대비 인프라 사업②규모: 푸꾸옥국제공항 확장(1,050ha, 연 2,024만명 수용 목표)③진행단계: 착공④주요기관: 베트남 정부, 푸꾸옥시⑤일정: 2027년 APEC 정상회의 개최, 2027년 이전 준공 목표",
+      "summary_en": "A series of key projects serving APEC 2027 are being accelerated, gradually completing infrastructure and shaping the new look of Phu Quoc.",
+      "source": "h24_vn",
+      "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/tu-san-bay-den-trung-tam-hoi-nghi-phu-quoc-tang-toc-don-apec-2027-c46a1819187.html",
       "ctx_grade": "MEDIUM",
       "ctx_plans": "VN-TRAN-2055",
       "plan_id": "VN-TRAN-2055",
       "rule_stage": "CONSTRUCTION",
-      "rule_conf": 0.982,
+      "rule_conf": 0.686,
       "stage": "CONSTRUCTION",
-      "confidence": 0.982,
+      "confidence": 0.686,
       "milestone": "착공·건설 진행 중",
       "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
       "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 0.98)",
+      "stage_reason": "규칙기반 (신뢰도 0.69)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:05"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "province": "Ho Chi Minh City",
       "sector": "Transport",
-      "title_ko": "베트남에서 46만 달러의 온라인 사기 혐의로 중국인 31명에게 형을 선고",
-      "title_en": "31 Chinese nationals sentenced in Vietnam over $460,000 online scam",
-      "summary_ko": "베트남 온라인 사기 조직 적발 및 처벌 사건입니다. ① 중국인 31명 온라인 사기 조직 ② 약 46만 달러 규모 ③ 운영 중(2025년 1월~4월 적발) ④ 호치민시 인민법원, 호치민시 경찰 ⑤ 2026년 12월 11일 판결 선고(주동자 선지위안 14년, 나머지 30명 8~11년 징역). 일본 데이팅앱으로 일본인 남성을 대상 사기 사건.",
-      "summary_en": "Thirty-one Chinese nationals have been sentenced to prison terms of 8-14 years in Ho Chi Minh City for defrauding Japanese victims of VND12 billion (US$460,000) through fake e-commerce and cryptocurrency investment platforms.",
-      "source": "news_tuoitre_vn",
-      "url": "https://news.tuoitre.vn/31-chinese-nationals-sentenced-in-vietnam-over-460000-online-scam-103261211183411705.htm",
-      "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-TRAN-2055",
-      "plan_id": "VN-TRAN-2055",
-      "rule_stage": "COMPLETION",
-      "rule_conf": 0.555,
-      "stage": "UNKNOWN",
-      "confidence": 0.95,
-      "milestone": "온라인 사기 조직 적발 및 처벌",
-      "next_watch": "해당 없음 - 인프라 사업 무관",
-      "insight": "본 기사는 베트남 온라인 사기 사건으로 VN-TRAN-2055 마스터플랜(인프라 사업)과 무관합니다.",
-      "stage_reason": "인프라 사업과 완전히 무관한 사법 판결 기사",
-      "haiku_used": true,
-      "analyzed_at": "2026-12-18 16:43"
-    },
-    {
-      "date": "2026-12-11",
-      "province": "",
-      "sector": "Transport",
-      "title_ko": "G20 참석은 베트남의 양자 및 지역 관계에 새로운 기회를 제공할 것입니다: 브루킹스 연구소 전문가",
-      "title_en": "G20 attendance to offer new chances for Vietnam's bilateral, regional ties: Brookings Institution expert",
-      "summary_ko": "기사는 베트남의 국제 외교 활동과 G20 정상회담 참석에 관한 내용으로, 인프라 사업과 직접적 관련성이 없습니다. 요약 대상 기사에 사업명, 예산규모, 진행단계, 발주처, 일정 등 필수 5가지 항목의 구체적 정보가 부재하여 요약 불가능합니다.",
-      "summary_en": "General Secretary of the Communist Party of Vietnam Central Committee and President To Lam's participation in the G20 Summit 2026 is expected to offer fresh opportunities to expand Vietnam’s bilateral ties with the US and regional cooperation, as well as strengthen its international economic role, a",
+      "title_ko": "호치민시, 호주 다윈 법원 비즈니스 거래",
+      "title_en": "Ho Chi Minh City, Australia's Darwin court business deals",
+      "summary_ko": "호찌민시-다윈 도시 간 협력 강화 사업. 주요 협력 분야: 무역-투자, 인프라, 항만-물류, 제조, 농업, 교육-관광. 현재 진행단계: 계획/MOU 체결. 주요 기관: 호찌민시 인민위원회, 다윈시청, 호주 영사관, San Ha APAC 요리 아카데미, ICAE. 2026년 12월 14일 비즈니스 네트워킹 행사에서 직업교육 MOU 체결 완료. 향후 구체적 프로젝트 발굴 및 추진 예정.",
+      "summary_en": "Ho Chi Minh City wants Darwin companies to push cooperation in trade-investment, infrastructure, ports-logistics, manufacturing, agriculture, education-training, and tourism. Meet Australia 2026 to take place in Ho Chi Minh City next week Gathering underscores Ho Chi Minh City-Australia friendship V",
       "source": "vietnamplus",
-      "url": "https://en.vietnamplus.vn/g20-attendance-to-offer-new-chances-for-vietnams-bilateral-regional-ties-brookings-institution-expert-post357065.vnp",
+      "url": "https://en.vietnamplus.vn/ho-chi-minh-city-australias-darwin-court-business-deals-post357191.vnp",
       "ctx_grade": "MEDIUM",
       "ctx_plans": "VN-TRAN-2055",
-      "plan_id": "VN-TRAN-2055",
-      "rule_stage": "UNKNOWN",
-      "rule_conf": 0.0,
-      "stage": "UNKNOWN",
-      "confidence": 0.95,
-      "milestone": "인프라 사업과 무관한 외교 뉴스",
-      "next_watch": "VN-TRAN-2055 관련 공식 발표 모니터링",
-      "insight": "본 기사는 베트남의 G20 외교활동에 관한 내용으로 교통인프라 사업과 직접 연관성 없음",
-      "stage_reason": "인프라 사업 무관 외교 뉴스",
-      "haiku_used": true,
-      "analyzed_at": "2026-12-18 16:43"
-    },
-    {
-      "date": "2026-12-11",
-      "province": "",
-      "sector": "Transport",
-      "title_ko": "AgriS는 AWS를 기반으로 구축된 데이터, AI 및 클라우드를 통해 베트남 농업을 재구성합니다.",
-      "title_en": "AgriS reimagines Vietnamese agriculture with data, AI and cloud, built with AWS",
-      "summary_ko": "디지털 전환, 인공 지능 및 상업 혁신은 베트남이 원자재 수출을 넘어 고부가가치 제품으로 나아가고 글로벌 농업 공급망에 더 깊이 통합되도록 돕고 있습니다.",
-      "summary_en": "Digital transformation, artificial intelligence and commercial innovation are helping Việt Nam move beyond raw commodity exports towards higher-value products and deeper integration into global agricultural supply chains.",
-      "source": "vietnamnews_vn",
-      "url": "https://vietnamnews.vn/economy/1806403/agris-reimagines-vietnamese-agriculture-with-data-ai-and-cloud-built-with-aws.html",
-      "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-TRAN-2055",
-      "plan_id": "VN-TRAN-2055",
-      "rule_stage": "CONSTRUCTION",
-      "rule_conf": 1.0,
-      "stage": "CONSTRUCTION",
-      "confidence": 1.0,
-      "milestone": "착공·건설 진행 중",
-      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
-      "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 1.00)",
-      "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
-    },
-    {
-      "date": "2026-12-11",
-      "province": "",
-      "sector": "Transport",
-      "title_ko": "VNDefenceExpo 2026: 과학, 기술 개발 협력 기회 확대",
-      "title_en": "VNDefenceExpo 2026: Expanding opportunities for cooperation in science, technology development",
-      "summary_ko": "사업명: VNDefenceExpo 2026\n사업규모: 미상세\n진행단계: 계획\n주요기관: 베트남 국방부\n핵심일정: 2026년 개최\n\n베트남 국방부는 과학기술 개발, 혁신, 디지털 전환을 전략적 돌파구로 선정하여 국방안보 강화 및 산업화에 기여하는 VNDefenceExpo 2026을 추진 중입니다.",
-      "summary_en": "The Ministry of National Defence has identified the development of science and technology, innovation and digital transformation as one of its strategic breakthroughs, serving national defence and security tasks while contributing to the country's industrialisation and modernisation Prime Minister v",
-      "source": "vietnamplus",
-      "url": "https://en.vietnamplus.vn/vndefenceexpo-2026-expanding-opportunities-for-cooperation-in-science-technology-development-post357059.vnp",
-      "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-TRAN-2055",
-      "plan_id": "VN-TRAN-2055",
-      "rule_stage": "PLANNING",
-      "rule_conf": 0.585,
-      "stage": "PLANNING",
-      "confidence": 0.95,
-      "milestone": "VNDefenceExpo 2026 개최 준비",
-      "next_watch": "국방부의 구체적 행사 일정 및 참여기관 공시",
-      "insight": "국방산업 디지털 전환 및 기술혁신 협력 플랫폼 구축으로 베트남 국방기술 생태계 확대 중",
-      "stage_reason": "계획 단계, 2026년 개최 예정 중",
-      "haiku_used": true,
-      "analyzed_at": "2026-12-18 16:43"
-    },
-    {
-      "date": "2026-12-11",
-      "province": "",
-      "sector": "Transport",
-      "title_ko": "도쿄 하네다공항, 13년 연속 별 5개 등급 유지",
-      "title_en": "Tokyo's Haneda Airport keeps 5-star rating for 13th year straight",
-      "summary_ko": "<a href=\"https://e.vnexpress.net/news/traffic/world-s-cleanest-airport-keeps-its-five-star-rated-for-the-13th-year-in-a-row-5154199.html\"><img src=\"https://vcdn1-english.vnecdn.net/2026/12/09/hanedafivestarthumb1500x900-17- 1441-6649-1796802772.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=OWFTjDpD9hfIvsxp_p-uCA\" /></a><br />도쿄 하네다 공항은 13년 연속 스카이트랙스의 최고 별 5개 등급을 받았으며, 감사관들은 공항 공항의 새로운 목조 위성을 칭찬했습니다.",
-      "summary_en": "<a href=\"https://e.vnexpress.net/news/traffic/world-s-cleanest-airport-keeps-its-five-star-rating-for-the-13th-year-in-a-row-5154199.html\"><img src=\"https://vcdn1-english.vnecdn.net/2026/12/09/hanedafivestarthumb1500x900-17-1441-6649-1796802772.jpg?w=900&amp;h=0&amp;q=100&amp;dpr=1&amp;fit=crop&amp;s=OWFTjDpD9hfIvsxp_p-uCA\" /></a><br />Tokyo's Haneda Airport has been awarded Skytrax's highest 5-star rating for the 13th consecutive year, with auditors praising a new wood-built satellite at its Te",
-      "source": "VnExpress International",
-      "url": "https://e.vnexpress.net/news/traffic/world-s-cleanest-airport-keeps-its-five-star-rating-for-the-13th-year-in-a-row-5154199.html",
-      "ctx_grade": "MEDIUM",
-      "ctx_plans": "",
       "plan_id": "VN-TRAN-2055",
       "rule_stage": "TENDERING",
       "rule_conf": 1.0,
@@ -1378,7 +1306,55 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:05"
+    },
+    {
+      "date": "2026-12-14",
+      "province": "Ho Chi Minh City",
+      "sector": "Transport",
+      "title_ko": "약 1,500명의 해외 베트남인이 호치민시에서 열리는 Tet 모임에 참석합니다.",
+      "title_en": "Around 1,500 overseas Vietnamese to attend Tet gathering in Ho Chi Minh City",
+      "summary_ko": "기사는 호찌민시 설 명절 모임에 해외 베트남인 1,500명 참석 예정을 다루고 있으나, 제시된 마스터플랜 ID인 VN-TRAN-2055(2055년 교통 마스터플랜)와 직접적 연관성이 없습니다. 기사 본문은 라오스 베트남 의용군 유해 송환과 광찌성 전쟁 순국자 추도식 관련 내용으로, 사업규모·진행단계·주요기관·핵심일정 등 인프라 프로젝트 정보가 포함되지 않아 요약 불가능합니다.",
+      "summary_en": "The programme, to be held on January 25–26, 2027, reflects the city leaders’ appreciation, affection and deep concern for the overseas Vietnamese community on the occasion of the traditional Lunar New Year. Vietnam showcases modern, peace-loving image to overseas Vietnamese Overseas Vietnamese exper",
+      "source": "vietnamplus",
+      "url": "https://en.vietnamplus.vn/around-1500-overseas-vietnamese-to-attend-tet-gathering-in-ho-chi-minh-city-post357145.vnp",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "VN-TRAN-2055",
+      "plan_id": "VN-TRAN-2055",
+      "rule_stage": "PLANNING",
+      "rule_conf": 1.0,
+      "stage": "PLANNING",
+      "confidence": 1.0,
+      "milestone": "정책·법령 발표",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-19 06:05"
+    },
+    {
+      "date": "2026-12-14",
+      "province": "",
+      "sector": "Transport",
+      "title_ko": "베트남-인도 무역, 신기록 달성",
+      "title_en": "Vietnam-India trade hits new record",
+      "summary_ko": "베트남-인도 교역이 사상 최고 기록을 달성했습니다. 마스터플랜 VN-TRAN-2055에 따른 아시아 태평양 지역 무역 확대 전략의 일환으로, 베트남 산림수산물 수출이 2026년 1-11월 약 701억 달러로 전년대비 9.5% 증가했습니다. 베트남 산업통상부 산하 무역진흥청이 주도하며, 유기농산물 중심의 시장 다변화를 추진 중입니다. 2027년 아페스 개최를 앞두고 국제 교역 협력 강화가 지속될 예정입니다.",
+      "summary_en": "In the first ten months of 2026, Vietnam's exports to India rose 20.9% to 10.35 billion USD, while imports surged 38.9% to 6.75 billion USD, leaving Vietnam with a trade surplus of around 3.59 billion USD. Two-way trade is projected to exceed 19 billion USD for the full year. Vietnam-India trade gai",
+      "source": "vietnamplus",
+      "url": "https://en.vietnamplus.vn/vietnam-india-trade-hits-new-record-post357146.vnp",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "VN-TRAN-2055",
+      "plan_id": "VN-TRAN-2055",
+      "rule_stage": "PLANNING",
+      "rule_conf": 0.971,
+      "stage": "PLANNING",
+      "confidence": 0.971,
+      "milestone": "정책·법령 발표",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 0.97)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-19 06:05"
     },
     {
       "date": "2026-12-12",
@@ -1402,7 +1378,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.94)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:05"
     },
     {
       "date": "2026-12-14",
@@ -1426,7 +1402,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:05"
     },
     {
       "date": "2026-12-16",
@@ -1434,7 +1410,7 @@
       "sector": "Smart City",
       "title_ko": "다낭은 14E번 국도에서 남북 철도 육교를 개통했습니다.",
       "title_en": "Da Nang inaugurated the North-South railway overpass on National Highway 14E",
-      "summary_ko": "①북-남 철도 고가교 ②국도 14E 구간 (규모 미상) ③준공 ④다낭시정부 ⑤2026년 말 완공. 다낭의 교통 인프라 개선 프로젝트로 북-남 철도와 국도 14E의 입체 교차로 건설. 도시 교통 흐름 개선 및 물류 효율성 증대.",
+      "summary_ko": "①북-남 철도 고가교(Quốc lộ 14E) ②규모 미상 ③준공 ④다낭시 발주 ⑤2026년 12월 16일 개통식 완료. 도시 교통 인프라 개선으로 국도 14E 구간의 철도 교차 문제 해결. VN-URB-METRO-2030 도시개발 마스터플랜 추진 사업으로 다낭 지역 교통 체계 고도화",
       "summary_en": "With efforts to complete the project and put it into synchronous operation by the end of 2026 and inaugurate the North-South railway overpass, people passing the route no longer have to stop and wait for the train at this crossing. Hanoi accelerates the construction of 7 bridges over the Red River Metro Ben Thanh-Suoi Tien and installs 8 more elevators at the stations.",
       "source": "vietnamplus",
       "url": "https://www.vietnamplus.vn/da-nang-khanh-thanh-cau-vuot-duong-sat-bac-nam-tren-quoc-lo-14e-post1154937.vnp",
@@ -1450,7 +1426,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.95)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:05"
     },
     {
       "date": "2026-12-17",
@@ -1458,7 +1434,7 @@
       "sector": "Smart City",
       "title_ko": "중국과 베트남 간 스마트시티 구축 협력 가능성",
       "title_en": "Potential for cooperation in building smart cities between China and Vietnam",
-      "summary_ko": "①스마트시티 중국-베트남 협력사업 ②구체적 규모 미명시 ③계획 단계 ④중국-베트남 정부, 전문가(류바오청) ⑤데이터주권, 사이버보안, 개인정보보호 등 협력 과제 우선 검토 필요. VN-URB-METRO-2030, VN-SMART-2025 마스터플랜과 연계된 전략적 협력 추진 중",
+      "summary_ko": "①스마트시티 중국-베트남 협력사업 ②구체적 규모 미기재 ③계획단계 ④중국-베트남 양국 정부, 전문가(류바오청) ⑤2026년 12월 협력 논의 중. 마스터플랜 VN-URB-METRO-2030, VN-SMART-2025 연계 도시 인프라 고도화 추진",
       "summary_en": "Expert Luu Bao Thanh emphasized that cooperation between China and Vietnam in the field of smart cities needs to prioritize issues of data sovereignty, cybersecurity, privacy protection... Cooperation to develop smart, sustainable and inclusive learning cities in Vietnam brings to the Startup Festival",
       "source": "vietnamplus",
       "url": "https://www.vietnamplus.vn/tiem-nang-hop-tac-xay-dung-thanh-pho-thong-minh-trung-quoc-viet-nam-post1155134.vnp",
@@ -1474,7 +1450,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:05"
     },
     {
       "date": "2026-12-18",
@@ -1498,7 +1474,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-18 16:43"
+      "analyzed_at": "2026-12-19 06:05"
     }
   ]
 }
