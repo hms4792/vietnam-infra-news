@@ -35,14 +35,22 @@ import logging
 import os
 import re
 import time
+from collections import Counter
 from datetime import datetime, timedelta
 from pathlib import Path
 
 import openpyxl
 
 # ★ v3.7 (2026-12-13): 오류 페이지·지면 인덱스 차단 + Province 자동 태깅
-from article_quality import is_error_page_text, is_failed_summary, is_index_page
-from province_keywords import GENERIC_PROVINCE_VALUES, canonical_province, resolve_province
+# ★ v3.8 (2026-12-27): Plan_ID 재검증(지역 가드·주제 신호) + Jina HTTP 오류 계상
+from article_quality import (
+    is_error_page_text, is_failed_summary, is_index_page,
+    noninfra_reason, foreign_without_vietnam,
+)
+from province_keywords import (
+    GENERIC_PROVINCE_VALUES, canonical_province, detect_province, resolve_province,
+    _get_region_category,
+)
 
 logging.basicConfig(
     level=logging.INFO,
@@ -82,6 +90,175 @@ RECENT_DAYS = 90
 MIN_SCORE   = 35
 GRADE_HIGH  = 65
 GRADE_MED   = 45
+
+# ══════════════════════════════════════════════════════════════════════════
+# v3.8 (2026-12-27): Plan_ID 재검증 — 지역 가드 + 플랜 주제(관련성) 신호
+#
+# [배경] 수집 쿼리가 plan_id 를 강제로 찍어(VN-TRAN-2055 등) 무관 기사가
+#        마스터플랜에 오매핑됐고, run_matching 은 기존 Plan_ID 를 절대 고치지 않았다.
+#        이제 기존 Plan_ID 도 아래 3가지로 재검증해 잘못된 값은 비우거나 재배정한다.
+#          ① 비인프라/해외 단독 기사 (article_quality)
+#          ② 지역 가드: 하노이·호치민·북부 전용 플랜에 다른 지역 기사
+#          ③ 플랜 주제 신호 없음: 플랜 분야 키워드가 제목·요약 어디에도 없음
+#        ※ knowledge_index(keyword_dict)에 없는 레거시·수동 Plan_ID 는 건드리지 않는다.
+# ══════════════════════════════════════════════════════════════════════════
+
+_POWER_SIGNALS = (
+    'power plant', 'power grid', 'power source', 'power system', 'power development',
+    'power capacity', 'power project', 'electricity', 'electric grid', 'energy',
+    'solar', 'wind power', 'wind farm', 'wind turbine', 'hydropower', 'hydroelectric',
+    'nuclear', 'lng', 'gas power', 'turbine', 'evn', 'rooftop', 'transmission',
+    'substation', 'grid', 'battery', 'bess', 'renewable',
+    'điện', 'năng lượng', 'phát điện', 'lưới điện',
+    '전력', '발전소', '태양광', '풍력', '에너지', '전기',
+)
+
+PLAN_RELEVANCE_KEYWORDS = {
+    'VN-TRAN-2055': (
+        'highway', 'expressway', 'high-speed rail', 'railway', 'rail', 'port', 'airport',
+        'bridge', 'road', 'transport', 'traffic', 'logistics', 'metro', 'seaport',
+        'long thanh', 'long thành', 'ring road', 'tunnel', 'terminal', 'vehicle', 'bus',
+        'cargo', 'freight', 'cao tốc', 'sân bay', 'cảng', 'đường sắt', 'giao thông', 'vận tải',
+        '고속도로', '고속철도', '철도', '항만', '공항', '교통', '물류',
+    ),
+    'VN-URB-METRO-2030': (
+        'metro', 'subway', 'urban rail', 'urban railway', 'mrt', 'tram', 'light rail',
+        'tàu điện ngầm', 'đường sắt đô thị', '지하철', '도시철도', '메트로', '경전철',
+    ),
+    'VN-WAT-URBAN': (
+        'water supply', 'clean water', 'drinking water', 'water treatment', 'tap water',
+        'water utility', 'water plant', 'water pipe', 'water network',
+        'cấp nước', 'nước sạch', 'nhà máy nước', '상수도', '정수장', '수돗물', '급수',
+    ),
+    'VN-IP-NORTH-2030': (
+        'industrial park', 'industrial zone', 'economic zone', 'vsip', 'fdi park',
+        'manufacturing zone', 'industrial estate', 'industrial property', 'industrial land',
+        'industrial real estate', 'khu công nghiệp', 'khu kinh tế',
+        '산업단지', '경제특구', '공업단지',
+    ),
+    'VN-HAN-URBAN-2045': (
+        'hanoi', 'hà nội', 'ha noi', '하노이', 'ring road 4', 'vành đai 4',
+        'dong anh', 'soc son', 'hoa lac', 'urban flooding', 'urban infrastructure', 'master plan',
+    ),
+    'VN-HAN-DONG-ANH': (
+        'dong anh', 'đông anh', 'smart city', 'data center', 'đô thị thông minh',
+        '스마트시티', '데이터센터',
+    ),
+    'VN-HAN-HOA-LAC': (
+        'hoa lac', 'hòa lạc', 'hi-tech park', 'high-tech park', 'khu công nghệ cao',
+    ),
+    'VN-OG-2030': (
+        'oil field', 'crude oil', 'petroleum', 'oil exploration', 'oil refinery',
+        'offshore oil', 'petrovietnam', 'pv gas', 'lng', 'gas pipeline', 'gas field',
+        'gas-electricity', 'refining', 'oil and gas', 'oil & gas',
+        '석유', '원유', '유전', '정유', '페트로베트남', 'dầu khí', 'khí đốt',
+    ),
+    'VN-PWR-PDP8': _POWER_SIGNALS,
+    'VN-PWR-PDP8-RENEWABLE': _POWER_SIGNALS,
+    'VN-PWR-PDP8-LNG': _POWER_SIGNALS,
+    'VN-PWR-PDP8-NUCLEAR': (
+        'nuclear', 'ninh thuan', 'smr', '원자력', '원전', '핵전력', '닌투안',
+    ),
+    'VN-SWM-NATIONAL-2030': (
+        'solid waste', 'waste-to-energy', 'wte', 'incineration', 'incinerator',
+        'landfill', 'waste management', 'waste treatment', 'garbage', 'waste',
+        'waste collection', 'recycling', 'plastic waste', 'rác thải', 'chất thải rắn',
+        'đốt rác', 'tái chế', '고형폐기물', '쓰레기', '소각', '매립',
+    ),
+    'VN-WAT-RESOURCES': (
+        'reservoir', 'dam construction', 'dam reservoir', 'irrigation', 'flood control',
+        'drought', 'water resource', 'hydropower', 'hydroelectric', 'water shortage',
+        'river basin', 'water storage', '저수지', '댐', '홍수', '관개', '수자원', '하천유역',
+    ),
+    'VN-ENV-IND-1894': (
+        'environment', 'pollution', 'waste-to-energy', 'recycling', 'industrial waste',
+        'emission', '1894', '환경', '오염',
+    ),
+    'VN-SMART-2025': (
+        'smart city', 'digital city', 'digital', 'e-government', 'iot', '5g',
+        'electric vehicle', 'electric bus', 'charging', '스마트시티', '전기차',
+    ),
+    'VN-WW-2030': (
+        'wastewater', 'sewage', 'wwtp', 'effluent', 'nước thải', '폐수', '하수', '하수처리',
+    ),
+}
+
+# 지역 전용 플랜 가드
+#   값 = (허용 성/시 set 또는 None(북부 지역권), 본문에 허용 지역 표기가 있으면 통과시킬 키워드)
+_NORTH_REGIONS = {'Northern Mountainous', 'Red River Delta'}
+PLAN_REGION_GUARD = {
+    'VN-HAN-URBAN-2045': ({'Hanoi'}, ('hanoi', 'hà nội', 'ha noi', '하노이')),
+    'VN-HAN-DONG-ANH':   ({'Hanoi'}, ('dong anh', 'đông anh', 'hanoi', 'hà nội', '하노이')),
+    'VN-HAN-HOA-LAC':    ({'Hanoi'}, ('hoa lac', 'hòa lạc', 'hanoi', 'hà nội', '하노이')),
+    'VN-URB-METRO-2030': ({'Hanoi', 'Ho Chi Minh City'},
+                          ('hanoi', 'hà nội', 'ha noi', '하노이',
+                           'ho chi minh', 'hcmc', 'hồ chí minh', 'sài gòn', 'saigon', '호치민')),
+    'VN-IP-NORTH-2030':  (None, ('northern', 'north vietnam', 'bắc bộ', 'miền bắc', '북부')),
+}
+
+
+def _kw_present(text: str, kw: str) -> bool:
+    """키워드 존재 여부. 짧은 영문 키워드는 단어 경계로 검사한다(port≠report)."""
+    kw = str(kw or '').lower().strip()
+    if not kw:
+        return False
+    if re.fullmatch(r'[a-z0-9 \-]+', kw):
+        return re.search(r'(?<![a-z0-9])' + re.escape(kw) + r'(?:e?s|ed|ing)?(?![a-z0-9])',
+                         text) is not None
+    return kw in text
+
+
+def _plan_region_ok(plan_id: str, province: str, title_text: str, full_text: str = '') -> bool:
+    """지역 전용 플랜에 다른 지역 기사가 붙지 않도록 하는 가드.
+
+    · 제목에 플랜의 지역 키워드가 보이면 통과 (요약의 오역·관련기사 문구는 보지 않는다)
+    · 기사 Province(또는 텍스트에서 감지한 Province)가 없으면 판단 불가 → 통과
+    """
+    guard = PLAN_REGION_GUARD.get(plan_id)
+    if not guard:
+        return True
+    allowed, kws = guard
+    tt = (title_text or '').lower()
+    if any(_kw_present(tt, k) for k in kws):
+        return True
+    prov = canonical_province(province) or detect_province((full_text or title_text or '').lower())
+    if not prov:
+        return True
+    if allowed is not None:
+        return prov in allowed
+    return _get_region_category(prov) in _NORTH_REGIONS
+
+
+def _plan_relevance_ok(plan_id: str, text: str) -> bool:
+    """플랜 주제 신호가 기사에 하나라도 있는지 (신호 사전이 없는 플랜은 항상 통과)."""
+    kws = PLAN_RELEVANCE_KEYWORDS.get(plan_id)
+    if not kws:
+        return True
+    text = (text or '').lower()
+    return any(_kw_present(text, k) for k in kws)
+
+
+def _invalid_plan_reason(plan_id: str, title_en: str, title_vi: str, title_ko: str,
+                         summary_en: str, summary_ko: str,
+                         province: str, article_text: str,
+                         valid_plan_ids) -> str:
+    """기존 Plan_ID 가 무효인 이유 반환 (정상이거나 판단불가면 '')."""
+    if plan_id not in valid_plan_ids:
+        return ''          # 레거시·수동 Plan_ID 는 건드리지 않는다
+    art = {'title': title_en or title_ko, 'title_en': title_en, 'title_ko': title_ko,
+           'summary': summary_en, 'summary_en': summary_en,
+           'summary_ko': summary_ko, 'sum_en': summary_en, 'sum_ko': summary_ko}
+    if noninfra_reason(art):
+        return 'NON_INFRA'
+    if foreign_without_vietnam(art):
+        return 'FOREIGN'
+    if not _plan_region_ok(plan_id, province,
+                           ' '.join(x for x in (title_en, title_vi, title_ko) if x),
+                           article_text):
+        return 'PROVINCE_MISMATCH'
+    if not _plan_relevance_ok(plan_id, article_text):
+        return 'OFF_TOPIC'
+    return ''
 
 # ── Province 정규화 (v3.7: province_keywords 표준 사전 사용) ────────────
 # [배경] 기존 PROVINCE_MAP 은 17개 별칭만 처리했고, 빈 값은 그대로 두어
@@ -251,11 +428,17 @@ LEGAL_PATTERNS = [
 # ★ v3.6 패치: 법령 번호 패턴 보너스 + SECTOR_SUPPLEMENT 키워드 반영
 # ══════════════════════════════════════════════════════════════════════════
 def score_article(title_en: str, title_ko: str, summary_en: str, summary_ko: str,
-                  plan: dict) -> float:
+                  plan: dict, province: str = '') -> float:
     score = 0.0
     en_text = (title_en + ' ' + summary_en).lower()
     ko_text = (title_ko + ' ' + summary_ko).lower()
     all_text = en_text + ' ' + ko_text
+
+    # ★ v3.8 (2026-12-27): 지역 가드 — 하노이/호치민/북부 전용 플랜에 다른 지역 기사가
+    #   매칭되지 않도록 한다 (예: 동나이 롱탄공항 기사 → VN-HAN-URBAN-2045 금지)
+    if province and not _plan_region_ok(plan.get('plan_id', ''), province,
+                                        title_en + ' ' + title_ko, all_text):
+        return 0.0
 
     # [수정] 치명적인 부분 단어 매칭 오류 방지 헬퍼 함수
     # 'port'가 'opportunities'에 매칭되는 것을 막기 위해 단어 경계(\b)를 사용합니다.
@@ -334,8 +517,10 @@ def run_matching(plans: dict, keyword_dict: list) -> dict:
     C = {
         'date':       col(['date']),
         'title_en':   col(['title_(en/vi)', 'title', 'news_title', 'title_en']),
+        'title_vi':   col(['title_vi']),
         'title_ko':   col(['tit_ko', 'title_ko']),
         'summary_en': col(['short_summary', 'summary_en', 'sum_en']),
+        'summary_vi': col(['sum_vi', 'summary_vi']),
         'summary_ko': col(['sum_ko', 'summary_ko']),
         'province':   col(['province']),
         'plan_id':    col(['plan_id', 'matched_plan']),
@@ -350,9 +535,13 @@ def run_matching(plans: dict, keyword_dict: list) -> dict:
         'total': 0, 'matched': 0, 'high': 0, 'medium': 0,
         'province_fixed': 0, 'skipped_old': 0,
         'plan_counts': {},
+        'plan_cleared': 0, 'plan_reassigned': 0, 'plan_kept': 0,
+        'plan_invalid_reasons': {},
     }
 
+    kd_by_id = {p['plan_id']: p for p in keyword_dict}
     matched_rows = []
+    plan_actions = []       # (row_num, 'assign'|'reassign'|'clear', plan_id, grade)
     province_updates = []   # (row_num, province) — 빈 값/비표준 값 보정 대상
 
     for row_num, row in enumerate(ws.iter_rows(min_row=2, values_only=True), 2):
@@ -366,10 +555,15 @@ def run_matching(plans: dict, keyword_dict: list) -> dict:
 
         date_val    = rv(C['date'])[:10]
         title_en    = rv(C['title_en'])
+        title_vi    = rv(C['title_vi'])
         title_ko    = rv(C['title_ko'])
         summary_en  = rv(C['summary_en'])
+        summary_vi  = rv(C['summary_vi'])
         summary_ko  = rv(C['summary_ko'])
         province    = rv(C['province'])
+        existing_pid = rv(C['plan_id'])
+        article_text = ' '.join(x for x in (title_en, title_vi, title_ko,
+                                            summary_en, summary_vi, summary_ko) if x)
 
         if date_val and date_val < cutoff:
             stats['skipped_old'] += 1
@@ -381,20 +575,44 @@ def run_matching(plans: dict, keyword_dict: list) -> dict:
         best_plan  = None
         best_score = 0.0
         for plan in keyword_dict:
-            sc = score_article(title_en, title_ko, summary_en, summary_ko, plan)
+            sc = score_article(title_en, title_ko, summary_en, summary_ko, plan,
+                               province=province)
             if sc >= plan['threshold'] and sc > best_score:
                 best_score = sc
                 best_plan  = plan
 
+        best_grade = ''
         if best_plan:
             pid   = best_plan['plan_id']
             grade = ('HIGH'   if best_score >= GRADE_HIGH else
                      'MEDIUM' if best_score >= GRADE_MED  else 'LOW')
+            best_grade = grade
             stats['matched'] += 1
             stats['plan_counts'][pid] = stats['plan_counts'].get(pid, 0) + 1
             if grade == 'HIGH':     stats['high']   += 1
             elif grade == 'MEDIUM': stats['medium'] += 1
             matched_rows.append((row_num, pid, grade, best_score))
+
+        # ★ v3.8 (2026-12-27): 기존 Plan_ID 재검증
+        #   수집 쿼리가 찍은 잘못된 Plan_ID(비인프라·타 지역·주제 무관)는 비우거나
+        #   키워드 점수가 기준을 넘는 다른 플랜으로 재배정한다. 정상 Plan_ID 는 유지.
+        if existing_pid:
+            invalid = _invalid_plan_reason(existing_pid, title_en, title_vi, title_ko,
+                                           summary_en, summary_ko,
+                                           province, article_text, kd_by_id)
+            if invalid:
+                stats['plan_cleared'] += 1
+                stats['plan_invalid_reasons'][invalid] = \
+                    stats['plan_invalid_reasons'].get(invalid, 0) + 1
+                if best_plan and best_plan['plan_id'] != existing_pid:
+                    plan_actions.append((row_num, 'reassign', best_plan['plan_id'], best_grade))
+                    stats['plan_reassigned'] += 1
+                else:
+                    plan_actions.append((row_num, 'clear', '', ''))
+            else:
+                stats['plan_kept'] += 1
+        elif best_plan:
+            plan_actions.append((row_num, 'assign', best_plan['plan_id'], best_grade))
 
         # ★ v3.7: Province 보정 — 비어 있거나 비표준인 값만 제목/요약 키워드로 재태깅
         #   (이미 올바른 값은 건드리지 않음 — 멱등)
@@ -415,6 +633,13 @@ def run_matching(plans: dict, keyword_dict: list) -> dict:
     log.info(f"  HIGH: {stats['high']}건  MEDIUM: {stats['medium']}건")
     log.info(f"  오래된 기사 스킵: {stats['skipped_old']}건")
     log.info(f"  Province 정규화: {stats['province_fixed']}건")
+    if stats['plan_cleared']:
+        log.info(f"  기존 Plan_ID 재검증: 잘못된 매핑 {stats['plan_cleared']}건 정리 "
+                 f"(비움 {stats['plan_cleared'] - stats['plan_reassigned']} · "
+                 f"재배정 {stats['plan_reassigned']} · 유지 {stats['plan_kept']}) "
+                 f"사유={stats['plan_invalid_reasons']}")
+    else:
+        log.info(f"  기존 Plan_ID 재검증: 정리 0건 · 유지 {stats['plan_kept']}건")
 
     # ★ v3.2: News Database Grade·Plan_ID 컬럼만 업데이트
     wb2 = openpyxl.load_workbook(EXCEL_PATH, data_only=False)
@@ -451,13 +676,20 @@ def run_matching(plans: dict, keyword_dict: list) -> dict:
         log.info(f"  Province 보정 기록: {prov_written}건")
 
     updated_count = 0
-    for row_num, pid, grade, score in matched_rows:
-        existing_pid   = str(ws2.cell(row=row_num, column=plan_col).value  or '').strip()
+    cleared_count = 0
+    reassigned_count = 0
+    for row_num, action, pid, grade in plan_actions:
         existing_grade = str(ws2.cell(row=row_num, column=grade_col).value or '').strip()
-        if not existing_pid:
-            ws2.cell(row=row_num, column=plan_col,  value=pid)
-            updated_count += 1
-        if not existing_grade:
+        if action == 'clear':
+            ws2.cell(row=row_num, column=plan_col, value='')
+            cleared_count += 1
+            continue
+        ws2.cell(row=row_num, column=plan_col, value=pid)
+        updated_count += 1
+        if action == 'reassign':
+            ws2.cell(row=row_num, column=grade_col, value=grade)
+            reassigned_count += 1
+        elif not existing_grade:
             ws2.cell(row=row_num, column=grade_col, value=grade)
 
     # ★ v3.7 패치: Plan있고 Grade없는 기사 일괄 MEDIUM 설정
@@ -485,7 +717,8 @@ def run_matching(plans: dict, keyword_dict: list) -> dict:
     wb2.save(EXCEL_PATH)
     wb2.close()
 
-    log.info(f"Excel 업데이트 완료: News DB Plan_ID/Grade {updated_count}건 기록")
+    log.info(f"Excel 업데이트 완료: News DB Plan_ID/Grade {updated_count}건 기록 "
+             f"(재배정 {reassigned_count}건, 잘못된 Plan_ID 비움 {cleared_count}건)")
     log.info(f"  ★ Matched_Plan 시트: 변경 없음 (ExcelUpdater 전용)")
 
     return stats
@@ -506,6 +739,8 @@ def save_report(stats: dict):
         'grade_high':      stats.get('high', 0),
         'grade_medium':    stats.get('medium', 0),
         'province_fixed':  stats.get('province_fixed', 0),
+        'plan_cleared':    stats.get('plan_cleared', 0),
+        'plan_reassigned': stats.get('plan_reassigned', 0),
         'plan_counts':     stats.get('plan_counts', {}),
         'skipped_old':     stats.get('skipped_old', 0),
     }
@@ -544,6 +779,23 @@ def _call_haiku(system_prompt: str, user_prompt: str, api_key: str) -> str:
     return ''
 
 
+# Jina 호출 상태 계상 (v3.8, 2026-12-27) — 비-200 응답을 조용히 버리지 않는다
+JINA_STATUS = Counter()
+
+
+def reset_jina_stats():
+    JINA_STATUS.clear()
+
+
+def jina_status_summary() -> str:
+    if not JINA_STATUS:
+        return ''
+    ok = JINA_STATUS.get('200', 0)
+    errs = {k: v for k, v in JINA_STATUS.items() if k != '200'}
+    err_txt = ', '.join(f'{k}={v}' for k, v in sorted(errs.items())) or '없음'
+    return f'Jina HTTP 요약: 200={ok}, 오류 {err_txt}'
+
+
 def fetch_jina_text(url: str) -> str:
     """Jina Reader 로 기사 본문을 가져온다.
 
@@ -555,6 +807,12 @@ def fetch_jina_text(url: str) -> str:
       기존 코드는 status_code==200 만 보고 이 텍스트를 정상 본문으로 반환하여
       Haiku 요약이 "기사에 접근할 수 없습니다(403 Forbidden)" 로 채워졌다.
       이제 오류 페이지/지면 인덱스는 빈 문자열로 돌려보내 요약을 생성하지 않는다.
+
+    ★ v3.8 (2026-12-27): 조용한 실패 제거
+      · JINA_API_KEY 환경변수가 있으면 Authorization: Bearer 헤더를 붙인다
+        (specialist_crawler.py 와 동일한 방식; 없으면 기존처럼 무키 요청).
+      · 비-200 응답(Cloudflare 403 challenge 등)을 상태코드·URL 과 함께 WARNING 로그로 남기고
+        JINA_STATUS 에 계상한다. 호출부는 루프 후 jina_status_summary() 를 로그로 남긴다.
     """
     import requests as req
 
@@ -563,16 +821,31 @@ def fetch_jina_text(url: str) -> str:
         return ''
 
     jina_url = JINA_BASE + url.strip()
+    headers = {'User-Agent': 'Mozilla/5.0'}
+    jina_key = os.environ.get('JINA_API_KEY', '').strip()
+    if jina_key:
+        headers['Authorization'] = f'Bearer {jina_key}'
     try:
-        r = req.get(jina_url, headers={'User-Agent': 'Mozilla/5.0'}, timeout=15)
-        if r.status_code == 200:
-            text = r.text[:3000]
-            if is_error_page_text(text):
-                log.info(f"  [Jina] 오류 페이지 응답(차단/404) — 본문 폐기: {str(url)[:70]}")
-                return ''
-            return text
+        r = req.get(jina_url, headers=headers, timeout=15)
+        JINA_STATUS[str(r.status_code)] += 1
+        if r.status_code != 200:
+            cf = 'cf-mitigated' in r.headers
+            if cf:
+                JINA_STATUS['cf_challenge'] += 1
+            log.warning(
+                f"  [Jina] HTTP {r.status_code} "
+                f"({'CF challenge' if cf else 'non-200'}): {str(url)[:80]}"
+            )
+            return ''
+        text = r.text[:3000]
+        if is_error_page_text(text):
+            JINA_STATUS['blocked_page'] += 1
+            log.info(f"  [Jina] 오류 페이지 응답(차단/404) — 본문 폐기: {str(url)[:70]}")
+            return ''
+        return text
     except Exception as e:
-        log.debug(f"  Jina 오류: {e}")
+        JINA_STATUS['error'] += 1
+        log.warning(f"  [Jina] 요청 오류: {e} — {str(url)[:60]}")
     return ''
 
 
@@ -790,6 +1063,8 @@ def run_haiku_enhancement(plans: dict, api_key: str) -> dict:
 
     log.info(f"  [방법 A] Haiku 분류: {classified}건 추가 매핑")
     log.info(f"  [방법 B] Jina 보강: {enriched}건 요약 갱신")
+    if JINA_STATUS:
+        log.info(f"  [방법 B] {jina_status_summary()}")
     return {'haiku_classified': classified, 'jina_enriched': enriched}
 
 
@@ -895,6 +1170,8 @@ def run_jina_enrichment_for_matched(plans: dict, api_key: str = '') -> dict:
         log.info("  Jina 보강 대상 없음 — 종료")
         return {'jina_matched': 0}
 
+    before_jina = Counter(JINA_STATUS)
+
     updates = []
 
     for art in candidates:
@@ -979,6 +1256,10 @@ def run_jina_enrichment_for_matched(plans: dict, api_key: str = '') -> dict:
             log.warning(f"  Excel 저장 오류: {e}")
 
     # ★ v3.5: 반환 키 'jina_matched'로 통일 (KeyError 수정 핵심)
+    delta = JINA_STATUS - before_jina
+    if delta:
+        log.warning(f"  Jina 보강 HTTP 결과: " +
+                    ", ".join(f'{k}={v}' for k, v in sorted(delta.items())))
     return {'jina_matched': len(updates)}
 
 
@@ -998,6 +1279,7 @@ def main():
     keyword_dict = build_keyword_dict(plans)
     stats        = run_matching(plans, keyword_dict)
     save_report(stats)
+    reset_jina_stats()
 
     api_key     = os.getenv('ANTHROPIC_API_KEY', '').strip()
     haiku_stats = run_haiku_enhancement(plans, api_key)
@@ -1007,6 +1289,9 @@ def main():
 
     log.info("━" * 58)
     log.info(f"SA-6 v3.6 완료: {stats.get('matched', 0)}건 키워드매핑 / {stats.get('total', 0)}건 전체")
+    log.info(f"  Plan_ID 재검증: 정리 {stats.get('plan_cleared', 0)}건 (재배정 {stats.get('plan_reassigned', 0)}건)")
+    if JINA_STATUS:
+        log.info(f"  {jina_status_summary()}")
     log.info(f"  키워드 매핑률: {round(stats.get('matched',0)/max(stats.get('total',1),1)*100,1)}%")
     log.info(f"  Haiku 추가분류: {haiku_stats.get('haiku_classified', 0)}건")
     log.info(f"  Jina 요약보강(방법B): {haiku_stats.get('jina_enriched', 0)}건")
