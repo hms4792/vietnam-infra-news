@@ -86,14 +86,16 @@ AREA_MAP = {
 }
 
 INFRA_KEYWORDS = {
-    'en': ['wastewater','sewage','water supply','drainage','waste management',
+    'en': ['wastewater','sewage','water supply','drainage','waste management','waste',
            'power','electricity','energy','solar','wind','lng','hydropower',
+           'hydroelectric','reservoir','recycling',
            'oil','gas','petroleum','pipeline','refinery',
            'transport','highway','airport','railway','metro','bridge','port','seaport',
-           'industrial park','industrial zone','smart city','infrastructure',
+           'industrial park','industrial zone','industrial property','smart city',
+           'infrastructure',
            'master plan','development plan','construction','urban','wwtp',
            'ring road','expressway','renewable','grid','transmission'],
-    'vi': ['nước thải','xử lý nước','cấp nước','thoát nước','chất thải','môi trường',
+    'vi': ['nước thải','xử lý nước','cấp nước','thoát nước','chất thải','rác thải','xử lý rác','đốt rác','tái chế','môi trường',
            'điện','năng lượng','dầu khí','khí đốt','giao thông','đường','cầu',
            'sân bay','metro','khu công nghiệp','khu kinh tế','đô thị thông minh',
            'cơ sở hạ tầng','quy hoạch','xây dựng','cảng','đường sắt'],
@@ -151,14 +153,17 @@ def _kw_hit(text: str, kw: str) -> bool:
 def _is_infra_article(title_en: str, title_ko: str, plan_id: str, summary_en: str = "", summary_ko: str = "") -> bool:
     # ★ v4.2: 스포츠·농산물 무역 등 명백한 비인프라 기사는 plan_id 가 있어도 제외
     #   (plan_id 는 수집 쿼리가 붙인 값이라 무관 외신에도 붙어 있었다)
-    noninfra = noninfra_reason(' '.join(str(x or '') for x in
-                                        (title_en, title_ko, summary_en, summary_ko)))
+    # ★ v4.3 (2026-12-27): 제목/요약을 분리한 dict 로 전달 — v1.3 비인프라 패턴은
+    #   VnExpress 요약 꼬리 문단 오탐을 막기 위해 제목에서만 검사한다.
+    noninfra = noninfra_reason({'title_en': title_en, 'title_ko': title_ko,
+                                'summary_en': summary_en, 'summary_ko': summary_ko})
     if noninfra:
         return False
 
-    # 마스터플랜이 확정된 기사(plan_id 있음)는 인프라 기사로 간주 (기존 동작 유지)
-    if str(plan_id or '').strip():
-        return True
+    # ★ v4.3 (2026-12-27): plan_id 가 있다고 무조건 통과시키던 우회 제거
+    #   수집 쿼리(NEWSDATA_MASTER_QUERIES)가 붙인 plan_id 때문에 비인프라 기사가
+    #   키워드 검증 없이 DB 에 들어왔다. 이제 plan_id 유무와 무관하게
+    #   모든 기사가 실제 제목·요약의 인프라 키워드 검사를 통과해야 한다.
 
     # 제목뿐만 아니라 요약문 내용까지 모두 합쳐서 검사
     text = (str(title_en or '') + ' ' + str(title_ko or '') + ' ' + str(summary_en or '') + ' ' + str(summary_ko or '')).lower()
@@ -169,17 +174,6 @@ def _is_infra_article(title_en: str, title_ko: str, plan_id: str, summary_en: st
     if any(_kw_hit(text, kw) for kw in INFRA_KEYWORDS['en'] + extra_keywords): return True
     if any(_kw_hit(text, kw) for kw in INFRA_KEYWORDS['vi']): return True
     if any(_kw_hit(text, kw) for kw in INFRA_KEYWORDS['ko']): return True
-    return False
-    
-    # 제목뿐만 아니라 요약문 내용까지 모두 합쳐서 검사
-    text = (str(title_en or '') + ' ' + str(title_ko or '') + ' ' + str(summary_en or '') + ' ' + str(summary_ko or '')).lower()
-    
-    # 억울하게 탈락하는 것을 막기 위해 'project', 'investment', 'funding', 'loan', 'oda', 'facility', 'fdi', 'development', 'plant' 등 필수 키워드 추가
-    extra_keywords = ['project', 'investment', 'funding', 'loan', 'oda', 'facility', 'fdi', 'development', 'plant', 'construction', 'expansion', 'approval', 'master plan', 'expressway', 'metro', 'Enviornment', 'Waste water Treatment', 'Solid Waste Treatment', 'Water supply', 'Urban Development', 'Industrial Park']
-    
-    if any(kw in text for kw in INFRA_KEYWORDS['en'] + extra_keywords): return True
-    if any(kw in text for kw in INFRA_KEYWORDS['vi']): return True
-    if any(kw in text for kw in INFRA_KEYWORDS['ko']): return True
     return False
 
 def _sector_from_plan(plan_id: str) -> str:

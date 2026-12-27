@@ -243,7 +243,22 @@ FOREIGN_FOCUS_PATTERNS = [
     r'(?<![a-z])dubai(?![a-z])', r'\babu\s*dhabi\b',
     r'(?<![a-z])eu(?![a-z])', r'\beuropean\b', r'\beurope\b',
     r'\bchâu\s*âu\b',
+    # 12/27 DB 유입 외신 보강 (아제르바이잔 상가찰 발전소, 홍콩 공항 계약자 기각)
+    r'\bazerbaijan\b', r'\bsangachal\b', r'\bhong\s*kong\b',
 ]
+
+# 제목이 '해외 국가/도시 단독' 또는 상식 퀴즈인지 판별하는 시그널 (v1.3, 2026-12-27)
+#   · 베트남 지명이 본문/메타데이터에 잘못 붙어도(예: 아제르바이잔 기사 → Khanh Hoa)
+#     제목 자체에 베트남 신호가 없고 해외가 중심이면 차단한다.
+QUIZ_TITLE_PATTERNS = [
+    r'^\s*which\s+(?:[a-z]+\s+){0,2}(?:country|nation|city|place)\b',
+    r'^\s*(?:quiz|brainteaser|trivia)\b',
+    r'\bworld\'?s\s+(?:tallest|largest|longest|biggest|highest|most)\b[^.]{0,60}\?\s*$',
+]
+
+_TITLE_KEYS = ('title', 'title_en', 'title_vi', 'title_ko', 'tit_ko')
+_QUIZ_TITLE_RE = re.compile('|'.join(f'(?:{p})' for p in QUIZ_TITLE_PATTERNS), re.IGNORECASE)
+_VND_RE = re.compile(r'\bvnd\b|\bđồng\b', re.IGNORECASE)
 
 # 비인프라 주제 (스포츠·스폰서십·농산물 무역)
 #   (패턴, 라벨) — 라벨은 로그/통계에 그대로 표시된다
@@ -266,8 +281,143 @@ NON_INFRA_PATTERNS = [
     (r'\b(?:fruit|vegetable)\s+(?:export|import)', 'agri-trade'),
 ]
 
+# ══════════════════════════════════════════════════════════════════════════
+# v1.3 (2026-12-27): 2026-12-21~25 DB 유입 비인프라 실사례 기반 보강
+#   [원칙] 인프라 기사에도 흔한 단어(project/fire/energy 등) 단독 매칭 금지 —
+#          사건·사고 / 소비자 제품 / 광고 / 문화·복지 구문(compound phrase)만 잡는다.
+#   [제목 전용] VnExpress 요약(sum_en)에는 '관련 기사' 꼬리 문단이 덧붙어
+#          (예: 가스전 기사 요약 끝에 "Da Nang bustles with festive atmosphere...")
+#          요약까지 검사하면 정상 인프라 기사를 오탐할 수 있다. 그래서 아래 패턴은
+#          제목 계열(title/title_en/title_vi/title_ko/tit_ko)에서만 매칭한다.
+#          (문자열 입력은 호출부가 제목으로 넘긴 것으로 보고 전체 검사)
+# ══════════════════════════════════════════════════════════════════════════
+NON_INFRA_TITLE_PATTERNS = [
+    # (1) 사건·사고 — 주택 화재
+    #     예: "Fire in a 4-storey house on Christmas Eve left 4 people injured"
+    (r'\bfire\b[^.]{0,60}\b(?:house|home|apartment|residential|storeys?|stories)\b', 'accident-fire'),
+    (r'\b(?:house|home|apartment|residential)\b[^.]{0,40}\bfire\b', 'accident-fire'),
+    (r'\bcháy\s+(?:nhà|nhà\s+ở|nhà\s+dân)\b', 'accident-fire'),
+    (r'(?:주택|아파트|가옥|단독주택)[^.]{0,15}화재|화재[^.]{0,15}(?:주택|아파트|가옥)', 'accident-fire'),
+    # (2) 여객 분실물/현금·금 회수 사건
+    #     예: "airport recovers $190,000 in cash and gold left behind by passenger"
+    (r'\bcash\b[^.]{0,60}\bleft behind\b', 'crime-lost-property'),
+    (r'\bleft behind\b[^.]{0,40}\b(?:passenger|flight)\b', 'crime-lost-property'),
+    (r'(?:현금과?\s*금|금과?\s*현금)[^.]{0,30}(?:회수|남긴|두고|습득)', 'crime-lost-property'),
+    # (3) 전사자 유해 수색·보관기록
+    #     예: "Over 4,000 archival records support search for fallen soldiers' remains"
+    (r'\bfallen soldiers?\b', 'war-remains'),
+    (r'\bsoldiers[\'’]?\s+remains\b', 'war-remains'),
+    (r'\bremains\b[^.]{0,40}\bsoldiers?\b', 'war-remains'),
+    (r'\barchival records\b[^.]{0,60}\b(?:remains|soldiers|graves)\b', 'war-remains'),
+    (r'(?:전사자|군인)[^.]{0,10}유해|유해[^.]{0,10}(?:수색|발굴)', 'war-remains'),
+    (r'hài cốt liệt sĩ|tìm kiếm hài cốt', 'war-remains'),
+    # (4) 크리스마스·연말 인사/화합 기사
+    #     예: "Christmas brings warmth and unity to communities building a better future"
+    (r'\bchristmas\b[^.]{0,80}\b(?:warmth|unity|communities|community|celebrat\w*|greetings)\b', 'holiday-greeting'),
+    (r'\b(?:warmth|unity)\b[^.]{0,60}\bchristmas\b', 'holiday-greeting'),
+    (r'크리스마스[^.]{0,40}(?:따뜻|화합)', 'holiday-greeting'),
+    (r'giáng sinh[^.]{0,40}(?:ấm áp|đoàn kết|sum họp)', 'holiday-greeting'),
+    # (5) 기념비·동상 제막식
+    #     예: "Inaugurating the monument 'Uncle Ho with Border Guard soldiers'"
+    (r'\b(?:inaugurat|unveil)\w*\b[^.]{0,60}\bmonument\b', 'monument'),
+    (r'\bmonument\b[^.]{0,60}\b(?:inaugurat|unveil)\w*\b', 'monument'),
+    (r'\btượng\s+đài\b', 'monument'),
+    (r'기념비[^.]{0,10}(?:제막|건립)|(?:제막|건립)[^.]{0,10}기념비', 'monument'),
+    # (6) 전자상거래의 농촌·공동체 보급
+    #     예: "Bringing e-commerce to the commune"
+    (r'\be-?commerce\b[^.]{0,80}\b(?:commune|xã|rural|community)\b', 'ecommerce-commune'),
+    (r'\b(?:bringing|bring|đưa)\b[^.]{0,30}\be-?commerce\b', 'ecommerce-commune'),
+    (r'전자상거래[^.]{0,20}(?:공동체|마을|농촌|도입)', 'ecommerce-commune'),
+    (r'thương mại điện tử[^.]{0,30}(?:xã|nông thôn)', 'ecommerce-commune'),
+    # (7) 문화·스포츠(관광) 개발 — 인프라 사업 아님
+    #     예: "Hanoi offers incentives to support grassroots cultural and sports facility development"
+    (r'\bcultural[, ]+(?:and\s+)?sports?\b', 'culture-sports'),
+    (r'\bsports?\s+and\s+cultural\b', 'culture-sports'),
+    (r'문화[·,\s]+(?:및\s*)?스포츠|스포츠[·,\s]+(?:및\s*)?문화', 'culture-sports'),
+    (r'văn hóa[,\s]+(?:và\s+)?thể thao', 'culture-sports'),
+    # (8) 안보·시민 보호 외교 협력 (인프라 아닌 일반 외교)
+    #     예: "Vietnam, Hungary step up cooperation on security, citizen protection"
+    #     ※ 'cooperation across ... security'(안보 전반 협력) 같은 일반 외교 표현은 제외
+    (r'\bcooperation\s+(?:on|in)\s+(?:security|citizen protection)\b', 'diplomacy-general'),
+    (r'\bsecurity,?\s+(?:and\s+)?citizen protection\b', 'diplomacy-general'),
+    (r'안보[^.]{0,10}시민\s*보호', 'diplomacy-general'),
+    # (9) 축제 분위기·연말 행사 기사
+    #     예: "Da Nang bustles with festive atmosphere as New Year 2027 approaches"
+    (r'\bfestive\s+atmosphere\b', 'festival'),
+    (r'\bfestive\b[^.]{0,60}\b(?:new year|tet|christmas|holiday|season)\b', 'festival'),
+    (r'\b(?:new year|tet|christmas)\b[^.]{0,40}\bfestive\b', 'festival'),
+    (r'축제\s*분위기', 'festival'),
+    (r'không khí\s+(?:lễ hội|Tết)', 'festival'),
+    # (10) 소비자 브랜드·유통 (도시 소비자 겨냥)
+    #      예: "Chinese brands target urban consumers as they expand in Vietnam"
+    (r'\bconsumer\s+brands?\b', 'consumer-retail'),
+    (r'\b(?:brands?|retailers?)\b[^.]{0,40}\b(?:target|eye|woo)\w*\b[^.]{0,30}\bconsumers?\b', 'consumer-retail'),
+    (r'브랜드[^.]{0,20}소비자|소비자[^.]{0,20}브랜드', 'consumer-retail'),
+    (r'thương hiệu[^.]{0,30}người tiêu dùng', 'consumer-retail'),
+    # (11) 식품·소시지 광고
+    #      예: "Get energy and nutrition anytime with TH true FOOD sterilized sausages"
+    (r'\bth\s+true\s+(?:food|milk)\b', 'advertorial-food'),
+    (r'\bsausage', 'advertorial-food'),
+    (r'소시지', 'advertorial-food'),
+    (r'xúc xích', 'advertorial-food'),
+    # (12) 마약·모닝 다이제스트 류 사건 소식
+    #      예: "...3 arrested with over 7,800 synthetic drug pills"
+    (r'\bsynthetic\s+drugs?\b', 'crime-drugs'),
+    (r'\bdrug\s+pills?\b', 'crime-drugs'),
+    (r'\bmorning\s+monitor\b', 'news-digest'),
+    (r'모닝\s*모니터|합성\s*약물|마약\s*알약', 'crime-drugs'),
+    (r'ma túy', 'crime-drugs'),
+    # (13) 민족·종교 행정
+    #      예: "Replication of effective digital transformation models in ethnic and religious affairs"
+    (r'\bethnic\s+and\s+religious\b', 'ethnic-religion'),
+    (r'\breligious\s+affairs\b', 'ethnic-religion'),
+    (r'민족[·,\s]*(?:및\s*)?종교|종교[·,\s]*(?:및\s*)?민족', 'ethnic-religion'),
+    (r'dân tộc và tôn giáo', 'ethnic-religion'),
+    # (14) 인간미·일상 영웅 스토리
+    #      예: "Vietnam's everyday heroes: Ordinary people who risked everything to save others"
+    (r'\beveryday\s+heroes\b', 'human-interest'),
+    (r'\bordinary\s+people\b[^.]{0,40}\b(?:save|risk)\b', 'human-interest'),
+    (r'일상\s*영웅|평범한\s+(?:사람들|영웅)', 'human-interest'),
+    # (15) 무역협정·경제통합 일반 (인프라 사업 아님)
+    #      예: "Vietnam-EFTA trade deal expands integration opportunities ahead of 2027"
+    (r'\btrade\s+(?:deal|agreement|pact)\b', 'trade-policy'),
+    (r'\bfree\s+trade\s+agreement\b', 'trade-policy'),
+    (r'\bintegration\s+opportunities\b', 'trade-policy'),
+    (r'무역\s*협정|자유무역', 'trade-policy'),
+    (r'hiệp định thương mại', 'trade-policy'),
+    # (16) 고아·취약 청소년 복지
+    #      예: "New support programme launched for orphans, disadvantaged young people"
+    (r'\borphans?\b', 'welfare'),
+    (r'\bdisadvantaged\s+(?:youth|young\s+people|children)\b', 'welfare'),
+    (r'\bvulnerable\s+(?:youth|young\s+people|children)\b', 'welfare'),
+    (r'고아|취약\s*청소년', 'welfare'),
+    (r'trẻ em mồ côi|mồ côi', 'welfare'),
+    # (17) 저출산·출산 인센티브
+    #      예: "Five localities offer higher incentives for women having two children before 35"
+    (r'\btwo\s+children\b', 'fertility-policy'),
+    (r'\bbefore\s+35\b', 'fertility-policy'),
+    (r'\bfertility\b', 'fertility-policy'),
+    (r'두\s*(?:명의\s*)?자녀|둘째|출산\s*인센티브|저출산', 'fertility-policy'),
+    (r'sinh hai con|con thứ hai|mức sinh', 'fertility-policy'),
+    # (18) 무역 통계 (수출입 실적)
+    #      예: "Vietnam trade projected to hit record $1.25 trillion this year"
+    (r'\bimport-?export\s+(?:turnover|value|revenue)\b', 'trade-stats'),
+    (r'\btrade\s+(?:turnover|volume|value|projected)\b', 'trade-stats'),
+    (r'\b(?:export|import)\s+turnover\b', 'trade-stats'),
+    (r'\btrade\s+(?:surplus|deficit)\b', 'trade-stats'),
+    (r'무역액|수출입액', 'trade-stats'),
+    (r'kim ngạch (?:xuất nhập khẩu|thương mại|ngoại thương)', 'trade-stats'),
+    # (19) 소비자 IT 기기 리뷰·구매 가이드 (아이폰 등)
+    #      예: "The iPhone is worth buying even more than the iPhone Duo"
+    (r'\biphone\b[^.]{0,60}\b(?:worth|review|buying|price|pro\s*max|duo|chip)\b', 'consumer-tech'),
+    (r'\b(?:worth buying|hands-on review|review:)\b[^.]{0,60}\b(?:iphone|smartphone|phone|tablet|laptop)\b', 'consumer-tech'),
+    (r'\b(?:smartphone|laptop|tablet)\b[^.]{0,40}\b(?:review|worth buying|price from)\b', 'consumer-tech'),
+    (r'아이폰[^.]{0,40}(?:살 가치|가격|리뷰|구매)', 'consumer-tech'),
+]
+
 _FOREIGN_RE   = re.compile('|'.join(f'(?:{p})' for p in FOREIGN_FOCUS_PATTERNS), re.IGNORECASE)
 _NON_INFRA_RE = [(re.compile(p, re.IGNORECASE), label) for p, label in NON_INFRA_PATTERNS]
+_NON_INFRA_TITLE_RE = [(re.compile(p, re.IGNORECASE), label) for p, label in NON_INFRA_TITLE_PATTERNS]
 
 
 def _article_text(article: dict) -> str:
@@ -306,18 +456,49 @@ def has_vietnam_signal(text: str) -> bool:
 
 
 def noninfra_reason(article) -> str:
-    """비인프라 주제(스포츠·농산물 무역) 사유 반환. 정상/판단불가면 ''.
+    """비인프라 주제 사유 반환. 정상/판단불가면 ''.
 
-    article 은 dict 또는 문자열(제목+요약)을 받는다.
+    article 은 dict 또는 문자열(제목)을 받는다.
+      · v1.1 패턴(스포츠·농산물 무역): 제목+요약 전체 검사
+      · v1.3 패턴(사건·사고/소비자 IT/광고/문화·복지/무역통계 등): 제목 계열에서만 검사
+        (VnExpress 요약 꼬리 문단 오탐 방지)
     """
-    text = article if isinstance(article, str) else _article_text(article)
+    if isinstance(article, str):
+        text = title = article
+    elif isinstance(article, dict):
+        title = _title_text(article)
+        text = _article_text(article)
+    else:
+        return ''
     if not text:
         return ''
     for rx, label in _NON_INFRA_RE:
         m = rx.search(text)
         if m:
             return f'NON_INFRA:{label}:{m.group(0).strip()[:30]}'
+    for rx, label in _NON_INFRA_TITLE_RE:
+        m = rx.search(title)
+        if m:
+            return f'NON_INFRA:{label}:{m.group(0).strip()[:30]}'
     return ''
+
+
+def _title_text(article: dict) -> str:
+    """제목 계열 키(요약 제외)만 합친다 — 제목 기준 해외 단독 기사 판정용."""
+    seen, parts = set(), []
+    for k in _TITLE_KEYS:
+        v = _as_text(article.get(k)).strip()
+        if v and v not in seen:
+            seen.add(v)
+            parts.append(v)
+    return '  '.join(parts)
+
+
+def _has_vietnam_title_signal(title: str) -> bool:
+    """제목에 베트남 신호가 있는지 (베트남어/지명/국가명 + 'VND' 통화 표기)."""
+    if has_vietnam_signal(title):
+        return True
+    return bool(_VND_RE.search(title))
 
 
 def foreign_without_vietnam(article) -> str:
@@ -325,7 +506,27 @@ def foreign_without_vietnam(article) -> str:
 
     예) 'Hội nghị G20 bế mạc ...', 'Trung Quốc vận hành dự án ... 350 MW'
     베트남 지명·국가명이 하나라도 있으면 통과시킨다(정상 기사 오탐 방지).
+
+    ★ v1.3 (2026-12-27): 제목 기준 선차단 추가
+      제목이 해외 국가/도시명으로 '시작'하거나(예: Azerbaijan..., Hong Kong airport...)
+      상식 퀴즈(Which ... country ...?)이면, 제목에 베트남 신호가 없을 때
+      본문/메타데이터에 베트남 지명이 잘못 붙어 있어도 차단한다.
+      (아제르바이잔 기사에 Province=Khanh Hoa 가 오태깅된 사례)
+      ※ 제목 중간에 나오는 외국명(예: "...Korean National Assembly")만으로는 차단하지 않는다 —
+        베트남 인사·기업이 외국을 언급하는 정상 기사 오탐 방지.
     """
+    if isinstance(article, dict):
+        title = _title_text(article)
+        if title and not _has_vietnam_title_signal(title):
+            m = _FOREIGN_RE.match(title)        # 제목 맨 앞이 해외 국가·도시명일 때만
+            if m:
+                return f'FOREIGN_NO_VIETNAM:{m.group(0).strip()[:30]}'
+            q = _QUIZ_TITLE_RE.search(title)
+            if q:
+                return f'FOREIGN_QUIZ:{q.group(0).strip()[:30]}'
+            if '/brainteaser/' in _as_text(article.get('url')).lower():
+                return 'FOREIGN_QUIZ:brainteaser-url'
+
     text = article if isinstance(article, str) else _article_text(article)
     if not text:
         return ''
@@ -333,6 +534,9 @@ def foreign_without_vietnam(article) -> str:
         return ''
     m = _FOREIGN_RE.search(text)
     if not m:
+        q = _QUIZ_TITLE_RE.search(text)
+        if q:
+            return f'FOREIGN_QUIZ:{q.group(0).strip()[:30]}'
         return ''
     return f'FOREIGN_NO_VIETNAM:{m.group(0).strip()[:30]}'
 
