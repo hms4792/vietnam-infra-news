@@ -1,16 +1,23 @@
 {
-  "generated_at": "2026-12-26 07:01",
+  "generated_at": "2026-12-28 21:20",
   "plans": {
     "VN-SWM-NATIONAL-2030": {
       "plan_id": "VN-SWM-NATIONAL-2030",
       "title_ko": "VN-SWM-NATIONAL-2030",
       "sector": "Solid Waste",
       "area": "환경 인프라 (Environment)",
-      "current_stage": "PLANNING",
-      "stage_label_ko": "계획·승인 단계",
-      "stage_color": "3B82F6",
-      "stage_order": 1,
+      "current_stage": "COMPLETION",
+      "stage_label_ko": "준공·개통 완료",
+      "stage_color": "10B981",
+      "stage_order": 4,
       "stage_history": [
+        {
+          "date": "2026-12-27",
+          "stage": "COMPLETION",
+          "milestone": "준공·운영 개시",
+          "source": "nhandan_vn",
+          "title_ko": "Tua Thang의 문은 손님을 환영하기 위해 활짝 열려 있습니다."
+        },
         {
           "date": "2026-12-25",
           "stage": "PLANNING",
@@ -33,9 +40,9 @@
           "title_ko": "Quang Ninh: Bai Chay가 폐기물 수집 및 처리 비용을 인상했으며, 사람들은 계산 방법을 명확히 해달라고 요청했습니다."
         }
       ],
-      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "next_watch": "상업운전 성과 지표 (처리량·발전량) 첫 보고",
       "latest_insight": "",
-      "latest_article_date": "2026-12-25",
+      "latest_article_date": "2026-12-27",
       "article_count": 8,
       "haiku_count": 0,
       "kpi_targets": []
@@ -54,8 +61,15 @@
           "date": "2026-12-22",
           "stage": "PLANNING",
           "milestone": "정책·법령 발표",
-          "source": "Moi truong & Cuoc song",
-          "title_ko": "부온쿠옵(Buon Kuop) 수력발전소는 2027년 건기 물 부족 위험에 대비해 선제적으로 물을 저장하고 있다."
+          "source": "vtv_vn",
+          "title_ko": "호치민시가 스마트 시티를 개발하려면 무엇이 필요합니까?"
+        },
+        {
+          "date": "2026-12-22",
+          "stage": "CONSTRUCTION",
+          "milestone": "착공·건설 진행 중",
+          "source": "cafef",
+          "title_ko": "호치민시가 스마트 시티를 개발하려면 무엇이 필요합니까?"
         },
         {
           "date": "2026-12-22",
@@ -68,7 +82,7 @@
       "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
       "latest_article_date": "2026-12-22",
-      "article_count": 2,
+      "article_count": 4,
       "haiku_count": 0,
       "kpi_targets": []
     },
@@ -100,7 +114,7 @@
       "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
       "latest_article_date": "2026-12-22",
-      "article_count": 3,
+      "article_count": 2,
       "haiku_count": 0,
       "kpi_targets": []
     },
@@ -120,12 +134,19 @@
           "milestone": "정책·법령 발표",
           "source": "Unknown",
           "title_ko": "None"
+        },
+        {
+          "date": "2026-12-28",
+          "stage": "CONSTRUCTION",
+          "milestone": "착공·건설 진행 중",
+          "source": "Moi truong & Cuoc song",
+          "title_ko": "하노이: 하동구는 밝은 - 녹색 - 깨끗하고 아름다운 도시 지역을 목표로 환경 위생 방법을 혁신합니다."
         }
       ],
       "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
       "latest_article_date": "None",
-      "article_count": 1,
+      "article_count": 3,
       "haiku_count": 0,
       "kpi_targets": []
     },
@@ -174,7 +195,7 @@
         {
           "date": "2026-12-22",
           "stage": "OPERATION",
-          "milestone": "하띠닉 주 옥상태양광 확대 운영 중",
+          "milestone": "하띠닉 주 옥상 태양광 확대 사업 진행 중",
           "source": "Moi truong & Cuoc song",
           "title_ko": "Ha Tinh은 옥상 태양광 발전을 확장하여 전력망에 대한 압력을 줄입니다."
         },
@@ -211,18 +232,25 @@
       "stage_order": 1,
       "stage_history": [
         {
-          "date": "2026-12-24",
+          "date": "2026-12-28",
           "stage": "PLANNING",
           "milestone": "정책·법령 발표",
-          "source": "menafn",
-          "title_ko": "아제르바이잔의 상가찰 발전소, 185억 Kwh 이정표 도달"
+          "source": "kenh14",
+          "title_ko": "인기: 한 전자상거래 플랫폼이 거의 20년 만에 운영을 중단한다고 공식 발표했습니다."
+        },
+        {
+          "date": "2026-12-25",
+          "stage": "UNKNOWN",
+          "milestone": "해당 사항 없음",
+          "source": "kenh14",
+          "title_ko": "아이폰은 아이폰 듀오보다 더 살 가치가 있다"
         }
       ],
       "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
-      "latest_article_date": "2026-12-24",
-      "article_count": 2,
-      "haiku_count": 0,
+      "latest_article_date": "2026-12-28",
+      "article_count": 5,
+      "haiku_count": 1,
       "kpi_targets": []
     },
     "VN-PWR-PDP8-NUCLEAR": {
@@ -236,18 +264,25 @@
       "stage_order": 1,
       "stage_history": [
         {
+          "date": "2026-12-28",
+          "stage": "PLANNING",
+          "milestone": "정책·법령 발표",
+          "source": "kenh14",
+          "title_ko": "인기: 한 전자상거래 플랫폼이 거의 20년 만에 운영을 중단한다고 공식 발표했습니다."
+        },
+        {
           "date": "2026-12-25",
           "stage": "PLANNING",
-          "milestone": "원자력 안전 인력 기반 구축",
+          "milestone": "원자력 안전 인력 기반 구축 단계",
           "source": "vietstock",
           "title_ko": "베트남은 원자력 안전을 평가하기 위해 더 많은 전문가가 필요하다"
         },
         {
-          "date": "2026-12-24",
-          "stage": "PLANNING",
-          "milestone": "정책·법령 발표",
-          "source": "menafn",
-          "title_ko": "아제르바이잔의 상가찰 발전소, 185억 Kwh 이정표 도달"
+          "date": "2026-12-25",
+          "stage": "UNKNOWN",
+          "milestone": "해당 없음",
+          "source": "kenh14",
+          "title_ko": "아이폰은 아이폰 듀오보다 더 살 가치가 있다"
         },
         {
           "date": "2026-12-22",
@@ -257,11 +292,11 @@
           "title_ko": "베트남-러시아 협력이 가시적인 결과를 향해 나아가고 있다"
         }
       ],
-      "next_watch": "2030년 300명, 2035년 400명 충원 계획 진행",
-      "latest_insight": "원자력 발전 사업 추진을 위한 규제 기반 마련 단계. 안전 평가 체계 구축이 사업 착공 전제조건으로 작용할 가능성",
-      "latest_article_date": "2026-12-25",
-      "article_count": 5,
-      "haiku_count": 1,
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "latest_insight": "",
+      "latest_article_date": "2026-12-28",
+      "article_count": 8,
+      "haiku_count": 2,
       "kpi_targets": []
     },
     "VN-PWR-PDP8-RENEWABLE": {
@@ -275,25 +310,32 @@
       "stage_order": 1,
       "stage_history": [
         {
-          "date": "2026-12-24",
+          "date": "2026-12-28",
           "stage": "PLANNING",
-          "milestone": "2030년 이전 전력 생산 프로젝트 우선순위 결정",
-          "source": "dantri_vn",
-          "title_ko": "부총리는 어떤 상황에서도 전력이 부족하지 않도록 당부했다."
+          "milestone": "정책·법령 발표",
+          "source": "kenh14",
+          "title_ko": "인기: 한 전자상거래 플랫폼이 거의 20년 만에 운영을 중단한다고 공식 발표했습니다."
+        },
+        {
+          "date": "2026-12-25",
+          "stage": "UNKNOWN",
+          "milestone": "해당 사항 없음",
+          "source": "kenh14",
+          "title_ko": "아이폰은 아이폰 듀오보다 더 살 가치가 있다"
         },
         {
           "date": "2026-12-24",
           "stage": "PLANNING",
-          "milestone": "정책·법령 발표",
-          "source": "menafn",
-          "title_ko": "아제르바이잔의 상가찰 발전소, 185억 Kwh 이정표 도달"
+          "milestone": "2030년 이전 발전 프로젝트 우선순위 결정",
+          "source": "dantri_vn",
+          "title_ko": "부총리는 어떤 상황에서도 전력이 부족하지 않도록 당부했다."
         }
       ],
-      "next_watch": "재생에너지 프로젝트 입찰 공시 및 투자사 모집",
-      "latest_insight": "부총리 지시로 재생에너지 프로젝트 가속화 추진 중. 2030년 목표 달성을 위한 정책 추진 단계로 향후 입찰 단계 진입 예상",
-      "latest_article_date": "2026-12-24",
-      "article_count": 6,
-      "haiku_count": 1,
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "latest_insight": "",
+      "latest_article_date": "2026-12-28",
+      "article_count": 8,
+      "haiku_count": 2,
       "kpi_targets": []
     },
     "VN-OG-2030": {
@@ -301,22 +343,22 @@
       "title_ko": "VN-OG-2030",
       "sector": "Oil & Gas",
       "area": "에너지·전력 (Energy & Power)",
-      "current_stage": "PLANNING",
-      "stage_label_ko": "계획·승인 단계",
-      "stage_color": "3B82F6",
-      "stage_order": 1,
+      "current_stage": "CONSTRUCTION",
+      "stage_label_ko": "건설·시공 단계",
+      "stage_color": "EF4444",
+      "stage_order": 3,
       "stage_history": [
         {
-          "date": "2026-12-21",
-          "stage": "PLANNING",
-          "milestone": "정책·법령 발표",
-          "source": "vtv_vn",
-          "title_ko": "2026년에는 12억 톤 이상의 상품이 항구를 통과하며 두 자릿수 성장을 유지할 것입니다."
+          "date": "2026-12-28",
+          "stage": "CONSTRUCTION",
+          "milestone": "착공·건설 진행 중",
+          "source": "vietnamnews_vn",
+          "title_ko": "하띤(Ha Tinh) Vung Ang LNG 터미널 프로젝트 건설 시작"
         }
       ],
-      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
       "latest_insight": "",
-      "latest_article_date": "2026-12-21",
+      "latest_article_date": "2026-12-28",
       "article_count": 1,
       "haiku_count": 0,
       "kpi_targets": []
@@ -324,172 +366,6 @@
     "VN-HAN-URBAN-2045": {
       "plan_id": "VN-HAN-URBAN-2045",
       "title_ko": "VN-HAN-URBAN-2045",
-      "sector": "Smart City",
-      "area": "도시·교통·산업 (Urban & Transport)",
-      "current_stage": "UNKNOWN",
-      "stage_label_ko": "단계 미확정",
-      "stage_color": "9CA3AF",
-      "stage_order": 0,
-      "stage_history": [
-        {
-          "date": "2026-12-24",
-          "stage": "UNKNOWN",
-          "milestone": "해당 사항 없음",
-          "source": "menafn",
-          "title_ko": "보다 에너지 효율적인 데이터 센터를 개발하기 위한 경쟁"
-        },
-        {
-          "date": "2026-12-23",
-          "stage": "CONSTRUCTION",
-          "milestone": "롱탄공항 1단계 개장 2027년 10월 목표",
-          "source": "Construction Review",
-          "title_ko": "베트남, 인프라 마무리를 위해 롱탄 공항 개장을 2027년으로 연기 제안"
-        },
-        {
-          "date": "2026-12-23",
-          "stage": "PLANNING",
-          "milestone": "정책·법령 발표",
-          "source": "vietnamplus",
-          "title_ko": "하노이는 풀뿌리 문화 및 스포츠 시설 개발을 지원하기 위해 인센티브를 제공합니다."
-        },
-        {
-          "date": "2026-12-23",
-          "stage": "OPERATION",
-          "milestone": "운영 성과 업데이트",
-          "source": "Moi truong & Cuoc song",
-          "title_ko": "Metro Hanoi는 Dinh Mui Tet 5일 동안 운영 시간을 어떻게 조정합니까?"
-        },
-        {
-          "date": "2026-12-23",
-          "stage": "OPERATION",
-          "milestone": "도시 홍수 방지 솔루션 운영 단계",
-          "source": "Moi truong & Cuoc song",
-          "title_ko": "하노이는 도시 홍수를 줄이기 위해 많은 구체적인 솔루션을 구현했습니다."
-        },
-        {
-          "date": "2026-12-22",
-          "stage": "CONSTRUCTION",
-          "milestone": "착공·건설 진행 중",
-          "source": "soha",
-          "title_ko": "베트남에서 가장 살기 좋은 도시는 공항 관문과 Dragon Bridge 서쪽에 서로 다른 층에 2개의 교차로를 건설할 계획이며, 지하 주차장과 결합된 2개의 공원을 추가로 건설할 계획입니다."
-        }
-      ],
-      "next_watch": "베트남 인프라 사업 관련 정보 없음",
-      "latest_insight": "본 기사는 스위스 제네바의 데이터센터 에너지 효율성 경쟁에 관한 내용으로 VN-HAN-URBAN-2045 사업과 무관함",
-      "latest_article_date": "2026-12-24",
-      "article_count": 7,
-      "haiku_count": 3,
-      "kpi_targets": []
-    },
-    "VN-IP-NORTH-2030": {
-      "plan_id": "VN-IP-NORTH-2030",
-      "title_ko": "VN-IP-NORTH-2030",
-      "sector": "Industrial Parks",
-      "area": "도시·교통·산업 (Urban & Transport)",
-      "current_stage": "CONSTRUCTION",
-      "stage_label_ko": "건설·시공 단계",
-      "stage_color": "EF4444",
-      "stage_order": 3,
-      "stage_history": [
-        {
-          "date": "None",
-          "stage": "CONSTRUCTION",
-          "milestone": "착공·건설 진행 중",
-          "source": "Hanoi Times",
-          "title_ko": "호아팟, 베트남 북부에 미화 1억 3천만 달러 규모의 산업단지 건설"
-        },
-        {
-          "date": "2026-12-25",
-          "stage": "OPERATION",
-          "milestone": "운영 성과 업데이트",
-          "source": "vietnamnews_vn",
-          "title_ko": "새로운 성장의 물결을 맞이하는 산업용 부동산 시장"
-        },
-        {
-          "date": "2026-12-24",
-          "stage": "PLANNING",
-          "milestone": "정책·법령 발표",
-          "source": "vietnamnews_vn",
-          "title_ko": "에너지는 베트남의 두 자릿수 성장 야망의 전략적 동인으로 부상"
-        },
-        {
-          "date": "2026-12-22",
-          "stage": "OPERATION",
-          "milestone": "2026년 FDI 58.11억 달러 투자 유입, 제조업 26.28억 달러",
-          "source": "VNA",
-          "title_ko": "베트남 산업단지는 제조업 투자 증가로 새로운 수요에 직면"
-        },
-        {
-          "date": "2026-12-21",
-          "stage": "TENDERING",
-          "milestone": "입찰·계약 진행",
-          "source": "vietnamplus",
-          "title_ko": "투자유치, 산악인 고용기회 확대"
-        }
-      ],
-      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
-      "latest_insight": "",
-      "latest_article_date": "None",
-      "article_count": 8,
-      "haiku_count": 1,
-      "kpi_targets": []
-    },
-    "VN-TRAN-2055": {
-      "plan_id": "VN-TRAN-2055",
-      "title_ko": "VN-TRAN-2055",
-      "sector": "Transport",
-      "area": "도시·교통·산업 (Urban & Transport)",
-      "current_stage": "PLANNING",
-      "stage_label_ko": "계획·승인 단계",
-      "stage_color": "3B82F6",
-      "stage_order": 1,
-      "stage_history": [
-        {
-          "date": "2026-12-21",
-          "stage": "PLANNING",
-          "milestone": "정책·법령 발표",
-          "source": "news_tuoitre_vn",
-          "title_ko": "다낭은 공항과 Dragon Bridge에 2개의 등급 분리 교차로를 계획하고 있습니다."
-        },
-        {
-          "date": "2026-12-21",
-          "stage": "COMPLETION",
-          "milestone": "준공·운영 개시",
-          "source": "vietnamplus",
-          "title_ko": "고아, 소외계층 청소년을 위한 새로운 지원 프로그램 출시"
-        },
-        {
-          "date": "2026-12-21",
-          "stage": "OPERATION",
-          "milestone": "운영 중 요금 현실화 조정",
-          "source": "sggp_org_vn",
-          "title_ko": "연료비 하락에도 불구하고 교통요금은 여전히 ​​높은 수준"
-        },
-        {
-          "date": "2026-12-21",
-          "stage": "CONSTRUCTION",
-          "milestone": "착공·건설 진행 중",
-          "source": "vietnamplus",
-          "title_ko": "Quang Tri 풍력 발전소 착공"
-        },
-        {
-          "date": "2026-12-20",
-          "stage": "UNKNOWN",
-          "milestone": "해당 없음",
-          "source": "VnExpress International",
-          "title_ko": "빚 문제로 강도를 저지른 중국인 3명이 베트남 공항에서 체포됐다."
-        }
-      ],
-      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
-      "latest_insight": "",
-      "latest_article_date": "2026-12-21",
-      "article_count": 8,
-      "haiku_count": 2,
-      "kpi_targets": []
-    },
-    "VN-URB-METRO-2030": {
-      "plan_id": "VN-URB-METRO-2030",
-      "title_ko": "VN-URB-METRO-2030",
       "sector": "Smart City",
       "area": "도시·교통·산업 (Urban & Transport)",
       "current_stage": "PLANNING",
@@ -524,12 +400,178 @@
           "milestone": "운영 성과 업데이트",
           "source": "nhandan_vn",
           "title_ko": "전자상거래를 공동체에 도입"
+        },
+        {
+          "date": "2026-12-23",
+          "stage": "OPERATION",
+          "milestone": "우수 처리 및 홍수 방지 솔루션 배치 완료",
+          "source": "Moi truong & Cuoc song",
+          "title_ko": "하노이는 도시 홍수를 줄이기 위해 많은 구체적인 솔루션을 구현했습니다."
         }
       ],
       "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
       "latest_article_date": "2026-12-25",
       "article_count": 8,
+      "haiku_count": 2,
+      "kpi_targets": []
+    },
+    "VN-IP-NORTH-2030": {
+      "plan_id": "VN-IP-NORTH-2030",
+      "title_ko": "VN-IP-NORTH-2030",
+      "sector": "Industrial Parks",
+      "area": "도시·교통·산업 (Urban & Transport)",
+      "current_stage": "CONSTRUCTION",
+      "stage_label_ko": "건설·시공 단계",
+      "stage_color": "EF4444",
+      "stage_order": 3,
+      "stage_history": [
+        {
+          "date": "None",
+          "stage": "CONSTRUCTION",
+          "milestone": "착공·건설 진행 중",
+          "source": "Hanoi Times",
+          "title_ko": "호아팟, 베트남 북부에 미화 1억 3천만 달러 규모의 산업단지 건설"
+        },
+        {
+          "date": "2026-12-27",
+          "stage": "TENDERING",
+          "milestone": "입찰·계약 진행",
+          "source": "vietnamplus",
+          "title_ko": "Lang Son은 국경 관문의 이점을 FDI 모멘텀으로 전환하려고 합니다."
+        },
+        {
+          "date": "2026-12-25",
+          "stage": "OPERATION",
+          "milestone": "운영 성과 업데이트",
+          "source": "vietnamnews_vn",
+          "title_ko": "새로운 성장의 물결을 맞이하는 산업용 부동산 시장"
+        },
+        {
+          "date": "2026-12-24",
+          "stage": "PLANNING",
+          "milestone": "정책·법령 발표",
+          "source": "vietnamnews_vn",
+          "title_ko": "에너지는 베트남의 두 자릿수 성장 야망의 전략적 동인으로 부상"
+        },
+        {
+          "date": "2026-12-22",
+          "stage": "OPERATION",
+          "milestone": "2026년 FDI 58.11억 달러 투자 유치, 제조업 26.28억 달러",
+          "source": "VNA",
+          "title_ko": "베트남 산업단지는 제조업 투자 증가로 새로운 수요에 직면"
+        }
+      ],
+      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
+      "latest_insight": "",
+      "latest_article_date": "None",
+      "article_count": 7,
+      "haiku_count": 1,
+      "kpi_targets": []
+    },
+    "VN-TRAN-2055": {
+      "plan_id": "VN-TRAN-2055",
+      "title_ko": "VN-TRAN-2055",
+      "sector": "Transport",
+      "area": "도시·교통·산업 (Urban & Transport)",
+      "current_stage": "CONSTRUCTION",
+      "stage_label_ko": "건설·시공 단계",
+      "stage_color": "EF4444",
+      "stage_order": 3,
+      "stage_history": [
+        {
+          "date": "2026-12-23",
+          "stage": "CONSTRUCTION",
+          "milestone": "롱탄공항 1단계 개장 2027년 10월 목표",
+          "source": "Construction Review",
+          "title_ko": "베트남, 인프라 마무리를 위해 롱탄 공항 개장을 2027년으로 연기 제안"
+        },
+        {
+          "date": "2026-12-21",
+          "stage": "PLANNING",
+          "milestone": "정책·법령 발표",
+          "source": "news_tuoitre_vn",
+          "title_ko": "다낭은 공항과 Dragon Bridge에 2개의 등급 분리 교차로를 계획하고 있습니다."
+        },
+        {
+          "date": "2026-12-21",
+          "stage": "COMPLETION",
+          "milestone": "준공·운영 개시",
+          "source": "vietnamplus",
+          "title_ko": "고아, 소외계층 청소년을 위한 새로운 지원 프로그램 출시"
+        },
+        {
+          "date": "2026-12-21",
+          "stage": "OPERATION",
+          "milestone": "운영 단계 중 요금 현실화 조정",
+          "source": "sggp_org_vn",
+          "title_ko": "연료비 하락에도 불구하고 교통요금은 여전히 ​​높은 수준"
+        },
+        {
+          "date": "2026-12-21",
+          "stage": "CONSTRUCTION",
+          "milestone": "착공·건설 진행 중",
+          "source": "vietnamplus",
+          "title_ko": "Quang Tri 풍력 발전소 착공"
+        },
+        {
+          "date": "2026-12-21",
+          "stage": "OPERATION",
+          "milestone": "국내 탄소거래소 시범운영 개시(2026.6) 및 7건 거래 달성",
+          "source": "vietnamplus",
+          "title_ko": "베트남 탄소 시장은 녹색 투자 기회를 열어줍니다"
+        }
+      ],
+      "next_watch": "터미널·도로 완공, 시운전 일정 확인",
+      "latest_insight": "160억 달러 규모 대형 인프라 최종 단계. 개장 연기로 인한 추가비용·일정 리스크 모니터링 필요",
+      "latest_article_date": "2026-12-23",
+      "article_count": 8,
+      "haiku_count": 3,
+      "kpi_targets": []
+    },
+    "VN-URB-METRO-2030": {
+      "plan_id": "VN-URB-METRO-2030",
+      "title_ko": "VN-URB-METRO-2030",
+      "sector": "Smart City",
+      "area": "도시·교통·산업 (Urban & Transport)",
+      "current_stage": "PLANNING",
+      "stage_label_ko": "계획·승인 단계",
+      "stage_color": "3B82F6",
+      "stage_order": 1,
+      "stage_history": [
+        {
+          "date": "2026-12-25",
+          "stage": "PLANNING",
+          "milestone": "정책·법령 발표",
+          "source": "vietnamplus",
+          "title_ko": "크리스마스 이브에 4층 주택에서 화재가 발생해 4명이 부상당했다."
+        },
+        {
+          "date": "2026-12-24",
+          "stage": "UNKNOWN",
+          "milestone": "해당 사항 없음",
+          "source": "menafn",
+          "title_ko": "보다 에너지 효율적인 데이터 센터를 개발하기 위한 경쟁"
+        },
+        {
+          "date": "2026-12-24",
+          "stage": "CONSTRUCTION",
+          "milestone": "착공·건설 진행 중",
+          "source": "nhandan_vn",
+          "title_ko": "\"국경수비대 병사들과 함께한 호 아저씨\" 기념비 제막식"
+        },
+        {
+          "date": "2026-12-24",
+          "stage": "OPERATION",
+          "milestone": "운영 성과 업데이트",
+          "source": "nhandan_vn",
+          "title_ko": "전자상거래를 공동체에 도입"
+        }
+      ],
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "latest_insight": "",
+      "latest_article_date": "2026-12-25",
+      "article_count": 6,
       "haiku_count": 1,
       "kpi_targets": []
     },

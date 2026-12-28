@@ -1,41 +1,17 @@
 {
-  "generated_at": "2026-12-26 07:01",
+  "generated_at": "2026-12-28 21:20",
   "model": "claude-haiku-4-5-20251001",
-  "total_articles": 71,
-  "haiku_used": 11,
+  "total_articles": 80,
+  "haiku_used": 14,
   "stage_summary": {
-    "PLANNING": 36,
+    "PLANNING": 41,
     "TENDERING": 7,
-    "CONSTRUCTION": 15,
-    "COMPLETION": 2,
-    "OPERATION": 8,
-    "UNKNOWN": 3
+    "CONSTRUCTION": 14,
+    "COMPLETION": 3,
+    "OPERATION": 10,
+    "UNKNOWN": 5
   },
   "articles": [
-    {
-      "date": "2026-12-20",
-      "province": "",
-      "sector": "Solid Waste",
-      "title_ko": "Green Life에서 쓰레기를 나무와 녹색 영감으로 교환하세요",
-      "title_en": "Exchange trash for trees and green inspiration from Green Life",
-      "summary_ko": "Green Life는 2018년 12월 2일 하노이 바흐호아 대학의 기계전자공학과 대학생 Hoàng Quý Bình(아센)가 시작한 쓰레기 교환 나무 심기 사업입니다. 국가 폐기물 관리 계획(VN-SWM-NATIONAL-2030)과 연계한 환경 개선 프로젝트로, 플라스틱병, 종이 등 생활 폐기물을 가져오면 선인장·석송·관엽식물 등으로 교환하는 운영 중인 프로그램입니다. 하노이 책거리 등에서 주민참여 기반으로 진행되며, 순환경제와 도시녹화를 동시에 추진하고 있습니다.",
-      "summary_en": "For more than seven years of persistently turning waste into green plants and old furniture into stone lotus, young people at Green Life have quietly collected more than 600 tons of trash in the heart of Hanoi. Without shouting slogans, they go through the hardships of funding, collection yards and recycling output with a simple belief: One less piece of trash is one more trash.",
-      "source": "nhandan_vn",
-      "url": "https://nhandan.vn/doi-rac-lay-cay-va-cam-hung-xanh-cua-green-life-post1011963.html",
-      "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-SWM-NATIONAL-2030",
-      "plan_id": "VN-SWM-NATIONAL-2030",
-      "rule_stage": "PLANNING",
-      "rule_conf": 0.7,
-      "stage": "PLANNING",
-      "confidence": 0.7,
-      "milestone": "정책·법령 발표",
-      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
-      "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 0.70)",
-      "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
-    },
     {
       "date": "2026-12-21",
       "province": "Hai Phong",
@@ -58,7 +34,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-22",
@@ -82,7 +58,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-25",
@@ -95,7 +71,7 @@
       "source": "tienphong_vn",
       "url": "https://tienphong.vn/5-tuyen-metro-ha-noi-qua-han-thu-tuc-doan-giam-sat-de-nghi-som-duyet-quy-hoach-chi-tiet-post1906283.tpo",
       "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-SWM-NATIONAL-2030",
+      "ctx_plans": "",
       "plan_id": "VN-SWM-NATIONAL-2030",
       "rule_stage": "PLANNING",
       "rule_conf": 1.0,
@@ -106,7 +82,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-25",
@@ -119,7 +95,7 @@
       "source": "nhandan_vn",
       "url": "https://nhandan.vn/thoat-nuoc-thu-do-day-manh-co-gioi-hoa-giam-thieu-diem-ung-ngap-post1013379.html",
       "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-SWM-NATIONAL-2030",
+      "ctx_plans": "",
       "plan_id": "VN-SWM-NATIONAL-2030",
       "rule_stage": "CONSTRUCTION",
       "rule_conf": 1.0,
@@ -130,7 +106,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-25",
@@ -143,7 +119,7 @@
       "source": "cafef",
       "url": "https://cafef.vn/5-tuyen-metro-ha-noi-qua-han-thu-tuc-doan-giam-sat-de-nghi-som-duyet-quy-hoach-chi-tiet-188261225214602124.chn",
       "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-SWM-NATIONAL-2030",
+      "ctx_plans": "",
       "plan_id": "VN-SWM-NATIONAL-2030",
       "rule_stage": "PLANNING",
       "rule_conf": 1.0,
@@ -154,7 +130,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-25",
@@ -178,7 +154,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.69)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-25",
@@ -202,7 +178,79 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
+    },
+    {
+      "date": "2026-12-27",
+      "province": "",
+      "sector": "Solid Waste",
+      "title_ko": "Tua Thang의 문은 손님을 환영하기 위해 활짝 열려 있습니다.",
+      "title_en": "Tua Thang's doors are wide open to welcome guests",
+      "summary_ko": "내가 처음 투아탕(Tua Thang) 마을(디엔비엔)에 온 지 2년이 넘었습니다. 새로운 도로는 넓고, 전력망이 마을에 들어오고, 파퐁 현수교가 밤에 반짝거리고, 더 많은 문이 열려 각지에서 온 방문객을 맞이합니다. 다강(Da River) 호수바닥의 매력적인 풍경과 소수민족의 독특한 문화적 정체성으로 이 땅은 짜여져 있습니다.",
+      "summary_en": "It's been more than two years since I first came to Tua Thang commune (Dien Bien). The new road is wide, the electricity grid comes to the village, the Pa Phong suspension bridge shimmers in the night and many more doors are opened to welcome visitors from all over. With the charming landscape of the Da River lakebed and the unique cultural identities of the ethnic groups, this land is woven",
+      "source": "nhandan_vn",
+      "url": "https://nhandan.vn/tua-thang-rong-cua-don-khach-post1013560.html",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "",
+      "plan_id": "VN-SWM-NATIONAL-2030",
+      "rule_stage": "COMPLETION",
+      "rule_conf": 1.0,
+      "stage": "COMPLETION",
+      "confidence": 1.0,
+      "milestone": "준공·운영 개시",
+      "next_watch": "상업운전 성과 지표 (처리량·발전량) 첫 보고",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-28 21:20"
+    },
+    {
+      "date": "2026-12-22",
+      "province": "Ho Chi Minh City",
+      "sector": "Water Supply/Drainage",
+      "title_ko": "호치민시가 스마트 시티를 개발하려면 무엇이 필요합니까?",
+      "title_en": "What does Ho Chi Minh City need to develop a smart city?",
+      "summary_ko": "호찌민시 스마트시티 개발 사업(VN-WAT-URBAN 관련). 도시 인프라의 디지털화를 통한 지속가능한 도시개발이 목표. 현재 계획 단계로 물 관리, 에너지, 교통 등 핵심 인프라 통합 관리 시스템 구축 필요. 호찌민시 정부 주도 추진 중이며, 2030년까지 단계적 완성 목표. 차기 단계로 구체적 투자 계획 수립 예정.",
+      "summary_en": "VTV.vn - Smart urban development in Ho Chi Minh City requires synchronous digital infrastructure, effective AI applications, high-quality human resources and appropriate investment mechanisms.",
+      "source": "vtv_vn",
+      "url": "https://vtv.vn/tp-ho-chi-minh-can-gi-de-phat-trien-do-thi-thong-minh-100261222192340659.htm",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "",
+      "plan_id": "VN-WAT-RESOURCES",
+      "rule_stage": "PLANNING",
+      "rule_conf": 0.913,
+      "stage": "PLANNING",
+      "confidence": 0.913,
+      "milestone": "정책·법령 발표",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 0.91)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-28 21:20"
+    },
+    {
+      "date": "2026-12-22",
+      "province": "Ho Chi Minh City",
+      "sector": "Water Supply/Drainage",
+      "title_ko": "호치민시가 스마트 시티를 개발하려면 무엇이 필요합니까?",
+      "title_en": "What does Ho Chi Minh City need to develop a smart city?",
+      "summary_ko": "호찌민시 스마트시티 개발 계획(VN-WAT-URBAN)은 디지털 인프라 통합, AI 효율적 적용, 고급 인력 확보, 투자 메커니즘 구축을 요구한다. 2026년 국가 디지털정부 포럼에서 논의되었으며, 데이터 표준화, 통합 거버넌스, 데이터센터 에너지 효율화가 핵심 과제다. 주도 기관은 호찌민시 정부·PwC·호찌민공대이며, 통합 아키텍처 구축 및 그린 데이터센터 조성이 중점 추진 사항이다.",
+      "summary_en": "Smart urban development in Ho Chi Minh City requires synchronous digital infrastructure, effective AI applications, high-quality human resources and appropriate investment mechanisms.",
+      "source": "cafef",
+      "url": "https://cafef.vn/tp-ho-chi-minh-can-gi-de-phat-trien-do-thi-thong-minh-188261222201921334.chn",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "",
+      "plan_id": "VN-WAT-RESOURCES",
+      "rule_stage": "CONSTRUCTION",
+      "rule_conf": 0.708,
+      "stage": "CONSTRUCTION",
+      "confidence": 0.708,
+      "milestone": "착공·건설 진행 중",
+      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 0.71)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-22",
@@ -226,7 +274,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.90)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-22",
@@ -250,31 +298,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
-    },
-    {
-      "date": "2026-12-20",
-      "province": "",
-      "sector": "Water Supply/Drainage",
-      "title_ko": "스마트 시티는 데이터, 친환경 전력, 인적 자원에 대한 갈증 문제에 직면해 있습니다.",
-      "title_en": "Smart cities face the problem of data, green electricity and the thirst for human resources",
-      "summary_ko": "베트남 스마트시티 사업(VN-WAT-URBAN)은 도시 데이터 관리, 재생에너지 공급, 인력 확보라는 세 가지 핵심 과제를 직면하고 있습니다. 현재 계획 단계에서 도시 물관리 인프라 현대화와 스마트 솔루션 구축을 추진 중이며, 정부는 디지털 기술 기반 도시 운영체계 고도화와 녹색 전력 인프라 확충을 위해 관련 부처와 협력하고 있습니다.",
-      "summary_en": "Smart cities face the problem of data, green electricity and the thirst for human resources",
-      "source": "investing_vn",
-      "url": "https://vn.investing.com/news/stock-market-news/do-thi-thong-minh-truoc-bai-toan-du-lieu-dien-xanh-va-con-khat-nhan-luc-2789845",
-      "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-WAT-URBAN",
-      "plan_id": "VN-WAT-URBAN",
-      "rule_stage": "CONSTRUCTION",
-      "rule_conf": 0.695,
-      "stage": "CONSTRUCTION",
-      "confidence": 0.695,
-      "milestone": "착공·건설 진행 중",
-      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
-      "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 0.70)",
-      "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-22",
@@ -287,7 +311,7 @@
       "source": "vtv_vn",
       "url": "https://vtv.vn/tp-ho-chi-minh-can-gi-de-phat-trien-do-thi-thong-minh-100261222192340659.htm",
       "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-WAT-URBAN",
+      "ctx_plans": "",
       "plan_id": "VN-WAT-URBAN",
       "rule_stage": "PLANNING",
       "rule_conf": 0.913,
@@ -298,7 +322,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.91)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-22",
@@ -311,7 +335,7 @@
       "source": "cafef",
       "url": "https://cafef.vn/tp-ho-chi-minh-can-gi-de-phat-trien-do-thi-thong-minh-188261222201921334.chn",
       "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-WAT-URBAN",
+      "ctx_plans": "",
       "plan_id": "VN-WAT-URBAN",
       "rule_stage": "CONSTRUCTION",
       "rule_conf": 0.708,
@@ -322,7 +346,55 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.71)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
+    },
+    {
+      "date": "2026-12-28",
+      "province": "Hanoi",
+      "sector": "Waste Water",
+      "title_ko": "하노이는 수많은 수처리장에서 지하수 추출을 단계적으로 중단할 계획이다.",
+      "title_en": "Hanoi plans to phase out groundwater extraction at numerous water plants",
+      "summary_ko": "하노이는 현재 공개 협의를 위해 공개된 100년 물 공급 마스터 플랜에 따라 레드 강에서 끌어온 두 개의 새로운 지표수 공장을 건설할 계획과 함께 일련의 수처리 공장에서 지하수 추출을 단계적으로 중단하는 것을 고려하고 있습니다.",
+      "summary_en": "Hanoi is considering a gradual phase-out of groundwater extraction at a series of water treatment plants, alongside plans to build two new surface water plants drawing from the Red River, under a 100-year water supply master plan currently open for public consultation.",
+      "source": "news_tuoitre_vn",
+      "url": "https://news.tuoitre.vn/hanoi-plans-to-phase-out-groundwater-extraction-at-numerous-water-plants-103261228155427119.htm",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "",
+      "plan_id": "VN-WW-2030",
+      "rule_stage": "PLANNING",
+      "rule_conf": 1.0,
+      "stage": "PLANNING",
+      "confidence": 1.0,
+      "milestone": "정책·법령 발표",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-28 21:20"
+    },
+    {
+      "date": "2026-12-28",
+      "province": "Hanoi",
+      "sector": "General",
+      "title_ko": "하노이: 하동구는 밝은 - 녹색 - 깨끗하고 아름다운 도시 지역을 목표로 환경 위생 방법을 혁신합니다.",
+      "title_en": "Hanoi: Ha Dong Ward innovates environmental sanitation methods, aiming for a bright - green - clean - beautiful urban area",
+      "summary_ko": "하동구는 위생관리의 범위를 확대하는 것부터 폐기물 수집 및 운반방식의 혁신을 통한 기계화까지 점차적으로 환경위생 업무의 질을 향상시켜 문명적이고 깨끗하며 아름다운 도시미관을 조성하는데 기여하고 있습니다. 이러한 변화가 효과적이고 지속가능하기 위해서는 정부와 기능부서의 노력과 더불어 국민의 공감과 주도가 중요한 요소가 되고 있습니다.",
+      "summary_en": "From expanding the scope of maintaining hygiene to innovating methods of collecting and transporting waste towards mechanization, Ha Dong ward is gradually improving the quality of environmental sanitation work, contributing to building a civilized, clean and beautiful urban appearance. Along with the efforts of the government and functional units, the companionship and initiative of the people are becoming an important factor for these changes to be effective and sustainable.",
+      "source": "Moi truong & Cuoc song",
+      "url": "https://moitruong.net.vn/ha-noi-phuong-ha-dong-doi-moi-phuong-thuc-ve-sinh-moi-truong-huong-toi-do-thi-sang-xanh-sach-dep-105885.html",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "VN-WW-2030",
+      "plan_id": "VN-WW-2030",
+      "rule_stage": "CONSTRUCTION",
+      "rule_conf": 0.724,
+      "stage": "CONSTRUCTION",
+      "confidence": 0.724,
+      "milestone": "착공·건설 진행 중",
+      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 0.72)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "None",
@@ -346,7 +418,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-23",
@@ -370,7 +442,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-23",
@@ -394,7 +466,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.79)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-21",
@@ -418,7 +490,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-21",
@@ -438,11 +510,11 @@
       "stage": "OPERATION",
       "confidence": 0.95,
       "milestone": "18년 운영, 271조VND 세금납부 달성",
-      "next_watch": "시설 현대화, 처리량 증대 계획 모니터링",
-      "insight": "베트남 최초 정유공장으로 18년 안정적 운영 중. 국내수요 35% 충당하며 중부지역 경제 기여. 향후 확장 또는 현대화 가능성 주시 필요.",
-      "stage_reason": "18년 운영 중인 성숙기 사업, 안정적 수익 창출",
+      "next_watch": "시설 현대화, 생산능력 확대 계획 모니터링",
+      "insight": "베트남 최초 정유공장으로 18년 안정적 운영 중. 국내 에너지 수요 35% 충당하며 중부지역 경제 기여. 향후 확장·개선 투자 기회 검토 필요",
+      "stage_reason": "18년 운영 중인 성숙기 사업, 안정적 수익창출 단계",
       "haiku_used": true,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-21",
@@ -466,7 +538,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-21",
@@ -490,7 +562,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-22",
@@ -509,12 +581,12 @@
       "rule_conf": 0.552,
       "stage": "OPERATION",
       "confidence": 0.75,
-      "milestone": "하띠닉 주 옥상태양광 확대 운영 중",
-      "next_watch": "용량 목표 달성률 및 전력망 기여도 모니터링",
-      "insight": "PDP8 분산형 태양광 정책에 부응한 운영 단계로, 전력수급 안정화 목표 달성 추진 중. 향후 용량 확대 규모와 경제성 평가 필요",
-      "stage_reason": "2026년 말 현재 사업 진행 중이며 운영 중인 태양광 시설 확대 추진",
+      "milestone": "하띠닉 주 옥상 태양광 확대 사업 진행 중",
+      "next_watch": "PDP8 목표 달성도, 추가 용량 확대 계획 공시",
+      "insight": "분산형 태양광 보급으로 전력망 안정화. 베트남 재정의무화정책 부응으로 정책 리스크 감소. 태양광 확산 추세 가속화 예상",
+      "stage_reason": "2026년 말 진행 중, 전력망 부하 경감 목표 달성 단계",
       "haiku_used": true,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-22",
@@ -538,7 +610,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-22",
@@ -562,7 +634,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-23",
@@ -586,7 +658,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-21",
@@ -610,7 +682,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-24",
@@ -634,7 +706,79 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.82)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
+    },
+    {
+      "date": "2026-12-25",
+      "province": "",
+      "sector": "Power",
+      "title_ko": "아이폰은 아이폰 듀오보다 더 살 가치가 있다",
+      "title_en": "The iPhone is worth buying even more than the iPhone Duo",
+      "summary_ko": "4,149만 VND의 가격으로 제공되는 iPhone 18 Pro Max는 A20 Pro 칩, 6.9인치 Super Retina XDR 화면, 최대 43시간의 비디오 재생 기능을 갖추고 있습니다. 이 전화기 모델은 iPhone Duo보다 약 2,350만 VND 저렴하여 사용자에게 가치 있는 선택이 됩니다.",
+      "summary_en": "With a price from 41.49 million VND, iPhone 18 Pro Max owns an A20 Pro chip, 6.9-inch Super Retina XDR screen, and up to 43 hours of video playback. This phone model is about 23.5 million VND cheaper than the iPhone Duo, making it a worthy choice for users.",
+      "source": "kenh14",
+      "url": "https://kenh14.vn/chiec-iphone-dang-mua-hon-ca-iphone-duo-215261225115449056.chn",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "",
+      "plan_id": "VN-PWR-PDP8-LNG",
+      "rule_stage": "UNKNOWN",
+      "rule_conf": 0.0,
+      "stage": "UNKNOWN",
+      "confidence": 1.0,
+      "milestone": "해당 사항 없음",
+      "next_watch": "인프라 관련 소식 추적 필요",
+      "insight": "기사는 스마트폰 제품 비교 콘텐츠로 베트남 LNG 발전 인프라 사업과 무관합니다.",
+      "stage_reason": "인프라 사업과 완전히 무관한 소비재 기사",
+      "haiku_used": true,
+      "analyzed_at": "2026-12-28 21:20"
+    },
+    {
+      "date": "2026-12-28",
+      "province": "",
+      "sector": "Power",
+      "title_ko": "인기: 한 전자상거래 플랫폼이 거의 20년 만에 운영을 중단한다고 공식 발표했습니다.",
+      "title_en": "Hot: An e-commerce platform has just officially announced to stop operating after nearly 20 years",
+      "summary_ko": "한때 하루 최대 120만명의 방문자를 기록했던 이 전자상거래 플랫폼은 2026년 말까지 치열한 경쟁으로 인해 약 20년 만에 공식적으로 운영을 중단했습니다.",
+      "summary_en": "Once having up to 1.2 million visitors per day, by the end of 2026, this e-commerce platform officially stopped operating after nearly 20 years due to fierce competition.",
+      "source": "kenh14",
+      "url": "https://kenh14.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-21526122816152542.chn",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "",
+      "plan_id": "VN-PWR-PDP8-LNG",
+      "rule_stage": "PLANNING",
+      "rule_conf": 1.0,
+      "stage": "PLANNING",
+      "confidence": 1.0,
+      "milestone": "정책·법령 발표",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-28 21:20"
+    },
+    {
+      "date": "2026-12-28",
+      "province": "",
+      "sector": "Power",
+      "title_ko": "Vinachem은 이름을 변경하고 놀라운 수치를 기록했습니다. 0.1mm를 줄이면 거의 80억 VND의 이익을 얻었고, 용광로를 개선하면 거의 2,800톤의 석탄과 거의 100만 kWh의 전기를 절약할 수 있었습니다.",
+      "title_en": "Vinachem changed name and surprising numbers: Reducing 0.1 mm benefited nearly 8 billion VND, improving furnaces saved nearly 2,800 tons of coal and nearly 1 million kWh of electricity",
+      "summary_ko": "베트남화학그룹(Vinachem)이 베트남 국립화학그룹(Vietnam National Chemical Group)이라는 새 사명을 공식 발표했다.",
+      "summary_en": "Vietnam Chemical Group (Vinachem) officially announced the new name - Vietnam National Chemical Group.",
+      "source": "cafef",
+      "url": "https://cafef.vn/vinachem-doi-ten-va-nhung-con-so-bat-ngo-bot-01-mm-lam-loi-gan-8-ty-dong-cai-tien-lo-tiet-kiem-gan-2800-tan-than-va-gan-1-trieu-kwh-dien-188261228161807965.chn",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "",
+      "plan_id": "VN-PWR-PDP8-LNG",
+      "rule_stage": "PLANNING",
+      "rule_conf": 1.0,
+      "stage": "PLANNING",
+      "confidence": 1.0,
+      "milestone": "정책·법령 발표",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-21",
@@ -658,7 +802,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-22",
@@ -682,7 +826,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-22",
@@ -706,7 +850,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.98)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-24",
@@ -730,7 +874,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.82)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-25",
@@ -749,12 +893,84 @@
       "rule_conf": 0.0,
       "stage": "PLANNING",
       "confidence": 0.75,
-      "milestone": "원자력 안전 인력 기반 구축",
-      "next_watch": "2030년 300명, 2035년 400명 충원 계획 진행",
-      "insight": "원자력 발전 사업 추진을 위한 규제 기반 마련 단계. 안전 평가 체계 구축이 사업 착공 전제조건으로 작용할 가능성",
-      "stage_reason": "규제·인력·안전 체계 구축 중",
+      "milestone": "원자력 안전 인력 기반 구축 단계",
+      "next_watch": "규제 기관 역량 강화 및 전문가 양성 프로그램 추진",
+      "insight": "원자력 발전소 본격 추진 전 안전 규제 체계 정비 중. 국제 지침 부합을 위한 기관 역량 강화가 선행 조건",
+      "stage_reason": "규제기관 역량 평가 단계로 본격 사업 추진 전 준비 단계",
       "haiku_used": true,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
+    },
+    {
+      "date": "2026-12-25",
+      "province": "",
+      "sector": "Power",
+      "title_ko": "아이폰은 아이폰 듀오보다 더 살 가치가 있다",
+      "title_en": "The iPhone is worth buying even more than the iPhone Duo",
+      "summary_ko": "4,149만 VND의 가격으로 제공되는 iPhone 18 Pro Max는 A20 Pro 칩, 6.9인치 Super Retina XDR 화면, 최대 43시간의 비디오 재생 기능을 갖추고 있습니다. 이 전화기 모델은 iPhone Duo보다 약 2,350만 VND 저렴하여 사용자에게 가치 있는 선택이 됩니다.",
+      "summary_en": "With a price from 41.49 million VND, iPhone 18 Pro Max owns an A20 Pro chip, 6.9-inch Super Retina XDR screen, and up to 43 hours of video playback. This phone model is about 23.5 million VND cheaper than the iPhone Duo, making it a worthy choice for users.",
+      "source": "kenh14",
+      "url": "https://kenh14.vn/chiec-iphone-dang-mua-hon-ca-iphone-duo-215261225115449056.chn",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "",
+      "plan_id": "VN-PWR-PDP8-NUCLEAR",
+      "rule_stage": "UNKNOWN",
+      "rule_conf": 0.0,
+      "stage": "UNKNOWN",
+      "confidence": 1.0,
+      "milestone": "해당 없음",
+      "next_watch": "해당 없음",
+      "insight": "본 기사는 iPhone 18 Pro Max의 가격 및 사양 비교에 관한 내용으로, 베트남 인프라 사업과 무관합니다.",
+      "stage_reason": "인프라 사업과 완전히 무관한 기사",
+      "haiku_used": true,
+      "analyzed_at": "2026-12-28 21:20"
+    },
+    {
+      "date": "2026-12-28",
+      "province": "",
+      "sector": "Power",
+      "title_ko": "인기: 한 전자상거래 플랫폼이 거의 20년 만에 운영을 중단한다고 공식 발표했습니다.",
+      "title_en": "Hot: An e-commerce platform has just officially announced to stop operating after nearly 20 years",
+      "summary_ko": "한때 하루 최대 120만명의 방문자를 기록했던 이 전자상거래 플랫폼은 2026년 말까지 치열한 경쟁으로 인해 약 20년 만에 공식적으로 운영을 중단했습니다.",
+      "summary_en": "Once having up to 1.2 million visitors per day, by the end of 2026, this e-commerce platform officially stopped operating after nearly 20 years due to fierce competition.",
+      "source": "kenh14",
+      "url": "https://kenh14.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-21526122816152542.chn",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "",
+      "plan_id": "VN-PWR-PDP8-NUCLEAR",
+      "rule_stage": "PLANNING",
+      "rule_conf": 1.0,
+      "stage": "PLANNING",
+      "confidence": 1.0,
+      "milestone": "정책·법령 발표",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-28 21:20"
+    },
+    {
+      "date": "2026-12-28",
+      "province": "",
+      "sector": "Power",
+      "title_ko": "Vinachem은 이름을 변경하고 놀라운 수치를 기록했습니다. 0.1mm를 줄이면 거의 80억 VND의 이익을 얻었고, 용광로를 개선하면 거의 2,800톤의 석탄과 거의 100만 kWh의 전기를 절약할 수 있었습니다.",
+      "title_en": "Vinachem changed name and surprising numbers: Reducing 0.1 mm benefited nearly 8 billion VND, improving furnaces saved nearly 2,800 tons of coal and nearly 1 million kWh of electricity",
+      "summary_ko": "베트남화학그룹(Vinachem)이 베트남 국립화학그룹(Vietnam National Chemical Group)이라는 새 사명을 공식 발표했다.",
+      "summary_en": "Vietnam Chemical Group (Vinachem) officially announced the new name - Vietnam National Chemical Group.",
+      "source": "cafef",
+      "url": "https://cafef.vn/vinachem-doi-ten-va-nhung-con-so-bat-ngo-bot-01-mm-lam-loi-gan-8-ty-dong-cai-tien-lo-tiet-kiem-gan-2800-tan-than-va-gan-1-trieu-kwh-dien-188261228161807965.chn",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "",
+      "plan_id": "VN-PWR-PDP8-NUCLEAR",
+      "rule_stage": "PLANNING",
+      "rule_conf": 1.0,
+      "stage": "PLANNING",
+      "confidence": 1.0,
+      "milestone": "정책·법령 발표",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-21",
@@ -778,7 +994,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-21",
@@ -802,7 +1018,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-22",
@@ -826,7 +1042,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-23",
@@ -850,7 +1066,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-24",
@@ -869,12 +1085,12 @@
       "rule_conf": 0.0,
       "stage": "PLANNING",
       "confidence": 0.75,
-      "milestone": "2030년 이전 전력 생산 프로젝트 우선순위 결정",
-      "next_watch": "재생에너지 프로젝트 입찰 공시 및 투자사 모집",
-      "insight": "부총리 지시로 재생에너지 프로젝트 가속화 추진 중. 2030년 목표 달성을 위한 정책 추진 단계로 향후 입찰 단계 진입 예상",
-      "stage_reason": "정부 정책 추진 단계, 구체적 사업 착수 미확정",
+      "milestone": "2030년 이전 발전 프로젝트 우선순위 결정",
+      "next_watch": "재정기획·투자자 선정·입찰 공시 모니터링",
+      "insight": "부총리 지시로 재생에너지 프로젝트 가속화 신호. 2030년 목표달성을 위해 향후 테더링 단계로의 진입이 임박한 상황.",
+      "stage_reason": "계획·정책 단계의 고위급 지시사항 단계",
       "haiku_used": true,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-24",
@@ -898,69 +1114,45 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.82)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
-      "date": "2026-12-21",
-      "province": "Da Nang",
-      "sector": "General",
-      "title_ko": "2026년에는 12억 톤 이상의 상품이 항구를 통과하며 두 자릿수 성장을 유지할 것입니다.",
-      "title_en": "More than 1.2 billion tons of goods will pass through seaports in 2026, maintaining double-digit growth",
-      "summary_ko": "①베트남 해상항만 화물처리 ②2026년 12억 톤 이상 ③운영 중 ④베트남 정부·해운항만청 ⑤2026년 말까지 이중숫자 성장 유지. 베트남 해상항만이 연 12억 톤 이상의 화물 처리로 지속적인 이중숫자 성장을 유지하며, 국가 해양경제 활성화와 무역 거점으로서의 역할을 강화하고 있음. VN-OG-2030 전략에 부합하는 항만 인프라 확대 추진 중.",
-      "summary_en": "VTV.vn - Vietnam Maritime and Waterway Administration (Ministry of Construction) has just held a conference to summarize the work in 2026 and implement the plan for 2027.",
-      "source": "vtv_vn",
-      "url": "https://vtv.vn/hon-12-ty-tan-hang-hoa-qua-cang-bien-nam-2026-duy-tri-tang-truong-hai-con-so-100261220103632837.htm",
+      "date": "2026-12-25",
+      "province": "",
+      "sector": "Power",
+      "title_ko": "아이폰은 아이폰 듀오보다 더 살 가치가 있다",
+      "title_en": "The iPhone is worth buying even more than the iPhone Duo",
+      "summary_ko": "4,149만 VND의 가격으로 제공되는 iPhone 18 Pro Max는 A20 Pro 칩, 6.9인치 Super Retina XDR 화면, 최대 43시간의 비디오 재생 기능을 갖추고 있습니다. 이 전화기 모델은 iPhone Duo보다 약 2,350만 VND 저렴하여 사용자에게 가치 있는 선택이 됩니다.",
+      "summary_en": "With a price from 41.49 million VND, iPhone 18 Pro Max owns an A20 Pro chip, 6.9-inch Super Retina XDR screen, and up to 43 hours of video playback. This phone model is about 23.5 million VND cheaper than the iPhone Duo, making it a worthy choice for users.",
+      "source": "kenh14",
+      "url": "https://kenh14.vn/chiec-iphone-dang-mua-hon-ca-iphone-duo-215261225115449056.chn",
       "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-OG-2030",
-      "plan_id": "VN-OG-2030",
-      "rule_stage": "PLANNING",
-      "rule_conf": 0.665,
-      "stage": "PLANNING",
-      "confidence": 0.665,
-      "milestone": "정책·법령 발표",
-      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
-      "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 0.67)",
-      "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
-    },
-    {
-      "date": "2026-12-23",
-      "province": "Dong Nai",
-      "sector": "Transport",
-      "title_ko": "베트남, 인프라 마무리를 위해 롱탄 공항 개장을 2027년으로 연기 제안",
-      "title_en": "Vietnam Proposes Delaying Long Thanh Airport Opening to 2027 to Finalize Infrastructure",
-      "summary_ko": "베트남 롱탄 국제공항의 개장이 2026년 12월에서 2027년 10월로 연기된다. 160억 달러 규모의 1단계 사업으로, 여객터미널과 화물터미널 완공 지연, 불충분한 시험기간, 미완성 도로 및 셔틀 운영 계획 미확정 등이 원인이다.",
-      "summary_en": "The opening of Long Thanh International Airport is proposed to be delayed from late 2026 to October 2027.",
-      "source": "Construction Review",
-      "url": "https://constructionreviewonline.com/2026/12/long-thanh-airport-delay-pushes-16bn-opening-to-2027/",
-      "ctx_grade": "HIGH",
-      "ctx_plans": "VN-HAN-URBAN-2045",
-      "plan_id": "VN-HAN-URBAN-2045",
-      "rule_stage": "COMPLETION",
-      "rule_conf": 1.0,
-      "stage": "CONSTRUCTION",
-      "confidence": 0.85,
-      "milestone": "롱탄공항 1단계 개장 2027년 10월 목표",
-      "next_watch": "터미널 완공, 시험운영, 접근도로 준공 추적",
-      "insight": "160억 달러 규모 1단계 사업이 최종 단계에 있으나 개장 연기로 인한 일정 지연 위험 존재. 인프라 완성도 및 시운영 준비 상황 모니터링 필수",
-      "stage_reason": "시설 완공 임박, 개장 연기 중이므로 준공 직전 단계",
+      "ctx_plans": "",
+      "plan_id": "VN-PWR-PDP8-RENEWABLE",
+      "rule_stage": "UNKNOWN",
+      "rule_conf": 0.0,
+      "stage": "UNKNOWN",
+      "confidence": 1.0,
+      "milestone": "해당 사항 없음",
+      "next_watch": "인프라 관련 기사 추적 필요",
+      "insight": "제공된 기사는 iPhone 제품 비교 콘텐츠로 베트남 전력·재생에너지 인프라 사업과 무관합니다.",
+      "stage_reason": "인프라 사업 관련 정보 부재",
       "haiku_used": true,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
-      "date": "2026-12-22",
-      "province": "Hanoi",
-      "sector": "General",
-      "title_ko": "하노이, 문화, 스포츠, 관광 개발 발전",
-      "title_en": "Hanoi advances cultural, sports and tourism development",
-      "summary_ko": "하노이 문화·스포츠·관광 발전 계획(VN-HAN-URBAN-2045)으로 2026년 6월 결의 31호 채택. 비국가자원 동원과 국가자금으로 문화·스포츠 시설 개발 지원. 디지털플랫폼 구축으로 문화산업·관광 생태계 조성 중. 하노이 인민위원회 주도, 진행 단계 중 (정책 시행 중)",
-      "summary_en": "Under the 2026 Capital Law, the Hanoi People’s Council has introduced a series of policies on culture, sports, tourism and cultural industry development. Hanoi ready to implement Capital Law 2026, unlocking new development momentum Hanoi taps Capital Law 2026 to offer transit tourism products at Noi",
-      "source": "vietnamplus",
-      "url": "https://en.vietnamplus.vn/hanoi-advances-cultural-sports-and-tourism-development-post357545.vnp",
+      "date": "2026-12-28",
+      "province": "",
+      "sector": "Power",
+      "title_ko": "인기: 한 전자상거래 플랫폼이 거의 20년 만에 운영을 중단한다고 공식 발표했습니다.",
+      "title_en": "Hot: An e-commerce platform has just officially announced to stop operating after nearly 20 years",
+      "summary_ko": "한때 하루 최대 120만명의 방문자를 기록했던 이 전자상거래 플랫폼은 2026년 말까지 치열한 경쟁으로 인해 약 20년 만에 공식적으로 운영을 중단했습니다.",
+      "summary_en": "Once having up to 1.2 million visitors per day, by the end of 2026, this e-commerce platform officially stopped operating after nearly 20 years due to fierce competition.",
+      "source": "kenh14",
+      "url": "https://kenh14.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-21526122816152542.chn",
       "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-HAN-URBAN-2045",
-      "plan_id": "VN-HAN-URBAN-2045",
+      "ctx_plans": "",
+      "plan_id": "VN-PWR-PDP8-RENEWABLE",
       "rule_stage": "PLANNING",
       "rule_conf": 1.0,
       "stage": "PLANNING",
@@ -970,44 +1162,44 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
-      "date": "2026-12-22",
-      "province": "Da Nang",
+      "date": "2026-12-28",
+      "province": "Ha Tinh",
       "sector": "Transport",
-      "title_ko": "베트남에서 가장 살기 좋은 도시는 공항 관문과 Dragon Bridge 서쪽에 서로 다른 층에 2개의 교차로를 건설할 계획이며, 지하 주차장과 결합된 2개의 공원을 추가로 건설할 계획입니다.",
-      "title_en": "The most livable city in Vietnam plans to build 2 intersections at different levels at the airport gateway and west of Dragon Bridge, with 2 more parks combined with underground parking.",
-      "summary_ko": "①하노이 공항 진입로·용교 서쪽 입체교차로 2개소 건설 ②2개 공원·지하주차장 포함 ③계획단계 ④하노이시정부 ⑤상세 일정 미정",
-      "summary_en": "Two traffic projects in the Nguyen Van Linh - Nguyen Tri Phuong area and the west of Dragon Bridge are being completed by Da Nang with investment proposal documents, expected to start construction in the fourth quarter of 2027 and the first quarter of 2028, respectively.",
-      "source": "soha",
-      "url": "https://soha.vn/thanh-pho-dang-song-bac-nhat-viet-nam-du-kien-xay-2-nut-giao-khac-muc-tai-cua-ngo-san-bay-va-phia-tay-cau-rong-co-them-2-cong-vien-ket-hop-bai-do-xe-ngam-198261222095915641.htm",
+      "title_ko": "하띤(Ha Tinh) Vung Ang LNG 터미널 프로젝트 건설 시작",
+      "title_en": "Construction begins on Vung Ang LNG terminal project in Ha Tinh",
+      "summary_ko": "이 프로젝트의 총 투자액은 약 30조 2280억 VND (11억 6천만 달러)이며 연간 설계 용량은 액화천연가스(LNG) 300만 톤이다. 2030년 1분기부터 운영을 시작할 예정이다.",
+      "summary_en": "The project has a total investment of approximately VND30,228 trillion (US$1.16 billion) and a designed capacity of three million tonnes of liquefied natural gas (LNG) per year. It is expected to begin operations in the first quarter of 2030.",
+      "source": "vietnamnews_vn",
+      "url": "https://vietnamnews.vn/economy/1807421/construction-begins-on-vung-ang-lng-terminal-project-in-ha-tinh.html",
       "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-HAN-URBAN-2045",
-      "plan_id": "VN-HAN-URBAN-2045",
+      "ctx_plans": "VN-OG-2030",
+      "plan_id": "VN-OG-2030",
       "rule_stage": "CONSTRUCTION",
-      "rule_conf": 0.997,
+      "rule_conf": 1.0,
       "stage": "CONSTRUCTION",
-      "confidence": 0.997,
+      "confidence": 1.0,
       "milestone": "착공·건설 진행 중",
       "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
-      "date": "2026-12-23",
-      "province": "Hanoi",
-      "sector": "General",
-      "title_ko": "하노이는 풀뿌리 문화 및 스포츠 시설 개발을 지원하기 위해 인센티브를 제공합니다.",
-      "title_en": "Hanoi offers incentives to support grassroots cultural and sports facility development",
-      "summary_ko": "서울시는 2026 수도법에 따라 문화, 스포츠, 관광 및 문화산업 발전을 위한 정책을 도입했습니다. 디지털 플랫폼 구축을 통해 문화·관광산업 생태계 조성, 시장 확대, 가치 향상 및 베트남의 이미지와 문화 홍보를 추진하고 있습니다.",
-      "summary_en": "Under Capital Law No. 02/2026/QH16, the Hanoi People’s Council issued Resolution No. 31/2026/NQ-HĐND on June 15, 2026, providing for the mobilisation of non-State resources, use of State funding to safeguard and develop culture and sports, and incentives for cultural and sports facility development.",
-      "source": "vietnamplus",
-      "url": "https://en.vietnamplus.vn/hanoi-offers-incentives-to-support-grassroots-cultural-and-sports-facility-development-post357599.vnp",
+      "date": "2026-12-21",
+      "province": "",
+      "sector": "Smart City",
+      "title_ko": "PVEP는 프로젝트 관리 사고를 혁신하여 2026년에 가장 높은 활용 목표를 달성하기 위해 노력합니다.",
+      "title_en": "PVEP innovates project management thinking, striving to achieve the highest exploitation target in 2026",
+      "summary_ko": "①사업명: PVEP 석유개발 사업 ②규모: 2026년 최대 채굴목표 달성 ③진행단계: 운영 중 ④주요기관: PVEP(베트남석유가스그룹) ⑤일정: 2026년 채굴목표 달성 목표, 프로젝트 관리 시스템 혁신 추진 중",
+      "summary_en": "On December 3, the Petroleum Exploration Production Corporation (PVEP) reached the milestone of 4.10 million tons of oil equivalent, completing the 2026 exploitation plan assigned by PETROVIETNAM. This result marks a change in the way PVEP manages projects, from proactively identifying the risk of output shortage to choosing solutions together with the operator.",
+      "source": "vneconomy",
+      "url": "https://vneconomy.vn/pvep-doi-moi-tu-duy-quan-tri-du-an-no-luc-hoan-thanh-cao-nhat-chi-tieu-khai-thac-nam-2026.htm",
       "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-HAN-URBAN-2045",
+      "ctx_plans": "",
       "plan_id": "VN-HAN-URBAN-2045",
       "rule_stage": "PLANNING",
       "rule_conf": 1.0,
@@ -1018,7 +1210,31 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
+    },
+    {
+      "date": "2026-12-22",
+      "province": "Thua Thien Hue",
+      "sector": "Smart City",
+      "title_ko": "후에(Hue)는 유산-문화-생태 도시가 되는 것을 목표로 합니다.",
+      "title_en": "Hue aims to become a heritage - cultural - ecological city",
+      "summary_ko": "①후에시 유산-문화-생태도시 조성 계획 ②구체적 규모 미명시 ③계획단계 ④후에시정부 주관 ⑤2030년까지 단계적 추진. 후에는 세계유산 가치를 활용해 문화관광과 생태보전을 결합한 지속가능 도시로 전환하는 비전 수립 중",
+      "summary_en": "In 2027, Hue city will focus on completing large planning projects, investing in transport infrastructure and expanding urban space associated with heritage preservation. Many transportation projects, industrial parks, seaports and urban infrastructure have been identified as important driving forces shaping the city's development.",
+      "source": "vneconomy",
+      "url": "https://vneconomy.vn/hue-huong-toi-tro-thanh-do-thi-di-san-van-hoa-sinh-thai.htm",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "",
+      "plan_id": "VN-HAN-URBAN-2045",
+      "rule_stage": "PLANNING",
+      "rule_conf": 1.0,
+      "stage": "PLANNING",
+      "confidence": 1.0,
+      "milestone": "정책·법령 발표",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-23",
@@ -1042,7 +1258,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-23",
@@ -1061,12 +1277,12 @@
       "rule_conf": 0.65,
       "stage": "OPERATION",
       "confidence": 0.75,
-      "milestone": "도시 홍수 방지 솔루션 운영 단계",
-      "next_watch": "우수 처리 시스템 효율성 모니터링 및 추가 확충 계획",
-      "insight": "하노이 도시 인프라 고도화 단계. 기후변화 대응 관련 추가 투자기회와 스마트 도시 솔루션 수요 증가 예상",
-      "stage_reason": "이미 구현 중인 구체적 대책들로 보아 운영 단계",
+      "milestone": "우수 처리 및 홍수 방지 솔루션 배치 완료",
+      "next_watch": "하노이 도시 홍수 감소 효과 모니터링 및 추가 확대 계획",
+      "insight": "하노이의 도시 인프라 개선 중점 사업으로 기후변화 대응 역량 강화. 우수 처리 시스템 고도화로 도시 침수 위험 감소 및 도시 개발 안정성 증대.",
+      "stage_reason": "구체적 솔루션 구현 단계로 운영·성과 관리 단계 진입",
       "haiku_used": true,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-24",
@@ -1085,12 +1301,84 @@
       "rule_conf": 0.0,
       "stage": "UNKNOWN",
       "confidence": 0.95,
-      "milestone": "해당 사항 없음",
-      "next_watch": "베트남 인프라 사업 관련 정보 없음",
-      "insight": "본 기사는 스위스 제네바의 데이터센터 에너지 효율성 경쟁에 관한 내용으로 VN-HAN-URBAN-2045 사업과 무관함",
-      "stage_reason": "베트남 인프라 사업과 완전히 무관",
+      "milestone": "해당 없음",
+      "next_watch": "베트남 도시 인프라 관련 기사 재검토",
+      "insight": "본 기사는 스위스 제네바의 데이터센터 에너지 효율 경쟁에 관한 글로벌 이슈로, 베트남 하노이 도시 인프라 마스터플랜(VN-HAN-URBAN-2045)과 직접적 연관 없음",
+      "stage_reason": "베트남 인프라와 무관한 글로벌 에너지 효율 주제",
       "haiku_used": true,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
+    },
+    {
+      "date": "2026-12-24",
+      "province": "",
+      "sector": "Smart City",
+      "title_ko": "\"국경수비대 병사들과 함께한 호 아저씨\" 기념비 제막식",
+      "title_en": "Inaugurating the monument \"Uncle Ho with Border Guard soldiers\"",
+      "summary_ko": "베트남 인민군 창설 82주년(1944년 12월 22일 ~ 2026년 12월 22일)을 맞아 호치민시에서 남부정찰대(국경수비대 정찰부)가 '호 삼촌과 국경수비대 병사들' 기념비 건립식을 조직했다. 적의 디엔비엔 빌딩에서 연락장교로 일했던 사람들",
+      "summary_en": "On the occasion of the 82nd anniversary of the founding of the Vietnam People's Army (December 22, 1944 - December 22, 2026), in Ho Chi Minh City, the Southern Reconnaissance Corps (Border Guard Reconnaissance Department) organized the inauguration of the monument \"Uncle Ho with Border Guard soldiers\". The people who worked as liaison officers in the enemy's Dien Bien building",
+      "source": "nhandan_vn",
+      "url": "https://nhandan.vn/khanh-thanh-tuong-dai-bac-ho-voi-chien-si-bien-phong-post1012811.html",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "",
+      "plan_id": "VN-HAN-URBAN-2045",
+      "rule_stage": "CONSTRUCTION",
+      "rule_conf": 1.0,
+      "stage": "CONSTRUCTION",
+      "confidence": 1.0,
+      "milestone": "착공·건설 진행 중",
+      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-28 21:20"
+    },
+    {
+      "date": "2026-12-24",
+      "province": "",
+      "sector": "Smart City",
+      "title_ko": "전자상거래를 공동체에 도입",
+      "title_en": "Bringing e-commerce to the commune",
+      "summary_ko": "약 380억 달러에 달하는 규모와 연간 약 20%의 성장률을 보이는 전자상거래는 생산, 소비 및 경제 성장에 큰 영향을 미치는 핵심 유통 방식이 되었습니다. 그러나 개발 잠재력은 여전히 ​​하노이와 호치민이라는 두 극에 집중되어 있다. 얕은 경우",
+      "summary_en": "With a scale of nearly 38 billion USD and a growth rate of about 20%/year, e-commerce has become a key distribution method, strongly influencing production, consumption and economic growth. However, the development potential is still concentrated mainly in the two poles of Hanoi and Ho Chi Minh City. When shallow",
+      "source": "nhandan_vn",
+      "url": "https://nhandan.vn/dua-thuong-mai-dien-tu-ve-xa-post1012906.html",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "",
+      "plan_id": "VN-HAN-URBAN-2045",
+      "rule_stage": "OPERATION",
+      "rule_conf": 1.0,
+      "stage": "OPERATION",
+      "confidence": 1.0,
+      "milestone": "운영 성과 업데이트",
+      "next_watch": "분기 성과 및 확장 투자 계획 발표 여부",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-28 21:20"
+    },
+    {
+      "date": "2026-12-25",
+      "province": "",
+      "sector": "Smart City",
+      "title_ko": "크리스마스 이브에 4층 주택에서 화재가 발생해 4명이 부상당했다.",
+      "title_en": "Fire in a 4-storey house on Christmas Eve left 4 people injured",
+      "summary_ko": "12월 24일 저녁 호치민시 리트엉끼엣 거리에 위치한 4층 주택 2층에서 화재가 발생해 어린이 1명을 포함해 4명이 부상을 입어 병원에 입원했다. Can Tho에서 5명이 사망한 화재의 원인은 전기 합선 때문일 수 있습니다. 하노이는 2026년 크리스마스를 축하하느라 바쁘다. 우크라이나는",
+      "summary_en": "On the evening of December 24, a fire broke out on the second floor of a 4-story house on Ly Thuong Kiet Street, Ho Chi Minh City, causing 4 injured people to be hospitalized, including 1 child. The cause of the fire that killed 5 people in Can Tho may have been due to an electrical short circuit. Hanoi is busy celebrating Christmas 2026. Ukraine announced that it would",
+      "source": "vietnamplus",
+      "url": "https://www.vietnamplus.vn/chay-nha-4-tang-trong-dem-giang-sinh-khien-4-nguoi-bi-thuong-post1156696.vnp",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "",
+      "plan_id": "VN-HAN-URBAN-2045",
+      "rule_stage": "PLANNING",
+      "rule_conf": 1.0,
+      "stage": "PLANNING",
+      "confidence": 1.0,
+      "milestone": "정책·법령 발표",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 1.00)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-22",
@@ -1109,36 +1397,12 @@
       "rule_conf": 0.97,
       "stage": "OPERATION",
       "confidence": 0.85,
-      "milestone": "2026년 FDI 58.11억 달러 투자 유입, 제조업 26.28억 달러",
+      "milestone": "2026년 FDI 58.11억 달러 투자 유치, 제조업 26.28억 달러",
       "next_watch": "반도체·전자 공급망 확충 계획, 산업단지 고도화 진행",
-      "insight": "북부 산업단지는 운영 단계로 FDI 72.5% 증가로 가동 중. 고부가가치 제조업 중심 고도화와 반도체·전자 공급망 확충이 차기 성장 과제",
-      "stage_reason": "2026년 활발한 투자 유입과 운영 중인 산업단지 운영사 역할 확인",
+      "insight": "북부 산업단지는 운영 단계로 FDI 72.5% 증가 등 성과 창출 중. 고부가가치 제조업 중심 고도화와 반도체·전자 공급망 확충이 차기 성장동력",
+      "stage_reason": "2026년 활발한 투자 유치 및 운영 성과 창출로 OPERATION 판단",
       "haiku_used": true,
-      "analyzed_at": "2026-12-26 07:01"
-    },
-    {
-      "date": "2026-12-19",
-      "province": "Ho Chi Minh City",
-      "sector": "Industrial Parks",
-      "title_ko": "호치민, 기록적인 220억 달러 외국인 투자 유치",
-      "title_en": "HCMC attracts record $22B in foreign investment",
-      "summary_ko": "호치민시는 2026년 대규모 인프라 및 첨단 기술 프로젝트에 힘입어 역대 최고 수준의 외국인직접투자(FDI) 유치액을 기록했다. 특히 항만, 물류, 디지털 인프라 등의 부문이 글로벌 투자자들의 큰 관심을 받았다. 이번 기록적인 투자 유치는 도시의 비즈니스 환경에 대한 투자자들의 높은 신뢰를 방증한다.",
-      "summary_en": "Ho Chi Minh City reached record FDI inflows in 2026, driven by massive infrastructure and high-tech projects.",
-      "source": "VnExpress International",
-      "url": "https://e.vnexpress.net/news/business/economy/hcmc-attracts-record-22b-in-foreign-investment-4829375.html",
-      "ctx_grade": "MEDIUM",
-      "ctx_plans": "",
-      "plan_id": "VN-IP-NORTH-2030",
-      "rule_stage": "TENDERING",
-      "rule_conf": 1.0,
-      "stage": "TENDERING",
-      "confidence": 1.0,
-      "milestone": "입찰·계약 진행",
-      "next_watch": "낙찰자 선정 및 계약 서명 일정 확인",
-      "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 1.00)",
-      "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-21",
@@ -1151,7 +1415,7 @@
       "source": "vietnamplus",
       "url": "https://en.vietnamplus.vn/attracting-investment-expanding-employment-opportunities-for-mountainous-labourers-post357567.vnp",
       "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-IP-NORTH-2030",
+      "ctx_plans": "",
       "plan_id": "VN-IP-NORTH-2030",
       "rule_stage": "TENDERING",
       "rule_conf": 1.0,
@@ -1162,7 +1426,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-21",
@@ -1186,7 +1450,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-24",
@@ -1210,31 +1474,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
-    },
-    {
-      "date": "2026-12-25",
-      "province": "Da Nang",
-      "sector": "General",
-      "title_ko": "보안 칩, AI 인프라, 해저 광섬유 케이블...: 2026년 베트남의 뛰어난 기술은 무엇입니까?",
-      "title_en": "Security chips, AI infrastructure, undersea fiber optic cables...: What are the outstanding Vietnamese technologies in 2026?",
-      "summary_ko": "최초의 반도체 칩 제조 공장 가동, 베트남이 설계한 보안 칩 개발, AI 인프라 확장 및 국제 해저 광섬유 케이블 구축에 이르기까지 2026년의 전형적인 ICT 행사는 베트남이 연구 개발 과정에 더욱 깊이 참여하겠다는 의지를 보여줍니다.",
-      "summary_en": "From starting the first semiconductor chip manufacturing factory, developing security chips designed by Vietnam, to expanding AI infrastructure and proactively building international undersea fiber optic cables, typical ICT events in 2026 show that Vietnam is determined to participate more deeply in the process of research, development,",
-      "source": "tienphong_vn",
-      "url": "https://tienphong.vn/chip-bao-mat-ha-tang-ai-cap-quang-bien-dau-la-nhung-cong-nghe-viet-noi-troi-nam-2026-post1906209.tpo",
-      "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-IP-NORTH-2030",
-      "plan_id": "VN-IP-NORTH-2030",
-      "rule_stage": "CONSTRUCTION",
-      "rule_conf": 1.0,
-      "stage": "CONSTRUCTION",
-      "confidence": 1.0,
-      "milestone": "착공·건설 진행 중",
-      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
-      "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 1.00)",
-      "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-25",
@@ -1258,7 +1498,31 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
+    },
+    {
+      "date": "2026-12-27",
+      "province": "Lang Son",
+      "sector": "Industrial Parks",
+      "title_ko": "Lang Son은 국경 관문의 이점을 FDI 모멘텀으로 전환하려고 합니다.",
+      "title_en": "Lang Son looks to turn border gate advantages into FDI momentum",
+      "summary_ko": "547,000명 이상의 직원과 67%의 교육을 자랑하는 Lang Son은 현재 중국, 한국 및 싱가포르에서 등록 자본금 4억 1천만 달러 이상의 가치가 있는 18개의 외국인 투자 프로젝트를 운영하고 있습니다. 이는 FDI의 질과 효율성을 확대하기 위한 초기 기반입니다. Lang Son은 tra에서 일합니다.",
+      "summary_en": "Boasting more than 547,000 workers, with 67% trained, Lang Son now has 18 operating foreign-invested projects worth over 410 million USD in registered capital, from China, the Republic of Korea and Singapore. That is an initial base for scaling up FDI quality and effectiveness. Lang Son works to tra",
+      "source": "vietnamplus",
+      "url": "https://en.vietnamplus.vn/lang-son-looks-to-turn-border-gate-advantages-into-fdi-momentum-post357838.vnp",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "",
+      "plan_id": "VN-IP-NORTH-2030",
+      "rule_stage": "TENDERING",
+      "rule_conf": 0.665,
+      "stage": "TENDERING",
+      "confidence": 0.665,
+      "milestone": "입찰·계약 진행",
+      "next_watch": "낙찰자 선정 및 계약 서명 일정 확인",
+      "insight": "",
+      "stage_reason": "규칙기반 (신뢰도 0.67)",
+      "haiku_used": false,
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "None",
@@ -1282,55 +1546,31 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
-      "date": "2026-12-19",
-      "province": "Ho Chi Minh City",
-      "sector": "General",
-      "title_ko": "호치민시, 전기차 전환 페스티벌을 통해 녹색 교통 홍보",
-      "title_en": "Ho Chi Minh City promotes green transportation through the Electric Vehicle Conversion Festival",
-      "summary_ko": "호찌민시 녹색교통 전환 축제를 통해 전기차 보급 추진 중입니다. 사업명은 '전기차 전환 축제(Electric Vehicle Conversion Festival)'이며, 마스터플랜 VN-TRAN-2055에 포함됩니다. 호찌민시 정부 주도로 진행 중(운영 단계)이며, 2026년 12월 현재 축제 개최를 통해 시민 인식 제고 및 전기차 도입 활성화를 도모하고 있습니다. 구체적 예산·규모 미공개, 향후 추가 정책 발표 예정입니다.",
-      "summary_en": "The Electric Vehicle Conversion Festival (EV-Fest) in Ho Chi Minh City provides opportunities to experience electric vehicles, access green financial solutions and preferential policies for people and technology drivers. This is considered one of the activities contributing to promoting the process of green vehicle transformation, towards sustainable transportation development in large cities.",
-      "source": "Moi truong & Cuoc song",
-      "url": "https://moitruong.net.vn/tp-hcm-thuc-day-giao-thong-xanh-thong-qua-ngay-hoi-chuyen-doi-xe-dien-105526.html",
-      "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-TRAN-2055",
-      "plan_id": "VN-TRAN-2055",
-      "rule_stage": "PLANNING",
-      "rule_conf": 1.0,
-      "stage": "PLANNING",
-      "confidence": 1.0,
-      "milestone": "정책·법령 발표",
-      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
-      "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 1.00)",
-      "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
-    },
-    {
-      "date": "2026-12-20",
-      "province": "Da Nang",
+      "date": "2026-12-23",
+      "province": "Dong Nai",
       "sector": "Transport",
-      "title_ko": "빚 문제로 강도를 저지른 중국인 3명이 베트남 공항에서 체포됐다.",
-      "title_en": "Three Chinese nationals arrested at Vietnam airport over robbery in debt dispute",
-      "summary_ko": "<a href=\"https://e.vnexpress.net/news/news/crime/ three-chinese-nationals-arrested-at-vietnam-airport-over-robbery-in-debt-dispute-5158104.html\"><img src=\"https://vcdn1-english.vnecdn.net/2026/12/20/179772762915417977293661118179- 1386-4321-1797736180.png?w=900&h=0&q=100&dpr=1&fit=crop&s=j60DbOj3aFcGiyCTsoxJGQ\" /></a><br />채무 때문에 동포를 폭행, 구금, 강탈한 혐의로 기소된 중국인 3명이 베트남 중부 다낭 국제공항에서 체포됐다.",
-      "summary_en": "<a href=\"https://e.vnexpress.net/news/news/crime/three-chinese-nationals-arrested-at-vietnam-airport-over-robbery-in-debt-dispute-5158104.html\"><img src=\"https://vcdn1-english.vnecdn.net/2026/12/20/179772762915417977293661118179-1386-4321-1797736180.png?w=900&amp;h=0&amp;q=100&amp;dpr=1&amp;fit=crop&amp;s=j60DbOj3aFcGiyCTsoxJGQ\" /></a><br />Three Chinese men accused of assaulting, detaining and robbing a compatriot over a debt were arrested at Da Nang International Airport in central Vietnam as ",
-      "source": "VnExpress International",
-      "url": "https://e.vnexpress.net/news/news/crime/three-chinese-nationals-arrested-at-vietnam-airport-over-robbery-in-debt-dispute-5158104.html",
-      "ctx_grade": "MEDIUM",
+      "title_ko": "베트남, 인프라 마무리를 위해 롱탄 공항 개장을 2027년으로 연기 제안",
+      "title_en": "Vietnam Proposes Delaying Long Thanh Airport Opening to 2027 to Finalize Infrastructure",
+      "summary_ko": "베트남 롱탄 국제공항의 개장이 2026년 12월에서 2027년 10월로 연기된다. 160억 달러 규모의 1단계 사업으로, 여객터미널과 화물터미널 완공 지연, 불충분한 시험기간, 미완성 도로 및 셔틀 운영 계획 미확정 등이 원인이다.",
+      "summary_en": "The opening of Long Thanh International Airport is proposed to be delayed from late 2026 to October 2027.",
+      "source": "Construction Review",
+      "url": "https://constructionreviewonline.com/2026/12/long-thanh-airport-delay-pushes-16bn-opening-to-2027/",
+      "ctx_grade": "HIGH",
       "ctx_plans": "",
       "plan_id": "VN-TRAN-2055",
-      "rule_stage": "UNKNOWN",
-      "rule_conf": 0.0,
-      "stage": "UNKNOWN",
-      "confidence": 1.0,
-      "milestone": "해당 없음",
-      "next_watch": "해당 없음",
-      "insight": "본 기사는 중국인 범죄 사건으로 VN-TRAN-2055 인프라 사업과 무관합니다.",
-      "stage_reason": "인프라 사업과 관계없는 범죄 뉴스",
+      "rule_stage": "COMPLETION",
+      "rule_conf": 1.0,
+      "stage": "CONSTRUCTION",
+      "confidence": 0.85,
+      "milestone": "롱탄공항 1단계 개장 2027년 10월 목표",
+      "next_watch": "터미널·도로 완공, 시운전 일정 확인",
+      "insight": "160억 달러 규모 대형 인프라 최종 단계. 개장 연기로 인한 추가비용·일정 리스크 모니터링 필요",
+      "stage_reason": "주요 시설 완공 단계이나 개장 미확정",
       "haiku_used": true,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-21",
@@ -1354,7 +1594,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.85)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-21",
@@ -1367,7 +1607,7 @@
       "source": "cafef",
       "url": "https://cafef.vn/chap-thuan-nha-dau-tu-khu-cong-nghiep-yen-son-bac-lung-giai-doan-2-188261221140742849.chn",
       "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-TRAN-2055",
+      "ctx_plans": "",
       "plan_id": "VN-TRAN-2055",
       "rule_stage": "PLANNING",
       "rule_conf": 1.0,
@@ -1378,7 +1618,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-21",
@@ -1391,7 +1631,7 @@
       "source": "vietnamplus",
       "url": "https://en.vietnamplus.vn/new-support-programme-launched-for-orphans-disadvantaged-young-people-post357547.vnp",
       "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-TRAN-2055",
+      "ctx_plans": "",
       "plan_id": "VN-TRAN-2055",
       "rule_stage": "COMPLETION",
       "rule_conf": 1.0,
@@ -1402,7 +1642,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-21",
@@ -1415,7 +1655,7 @@
       "source": "vietnamplus",
       "url": "https://en.vietnamplus.vn/five-localities-offer-higher-incentives-for-women-having-two-children-before-35-post357524.vnp",
       "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-TRAN-2055",
+      "ctx_plans": "",
       "plan_id": "VN-TRAN-2055",
       "rule_stage": "PLANNING",
       "rule_conf": 1.0,
@@ -1426,7 +1666,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-21",
@@ -1445,12 +1685,12 @@
       "rule_conf": 0.0,
       "stage": "OPERATION",
       "confidence": 0.95,
-      "milestone": "운영 중 요금 현실화 조정",
-      "next_watch": "연료비 연동 요금 인하율 추이 및 운송업계 수익성 모니터링",
-      "insight": "운영단계 진입으로 수익성 관리가 핵심. 연료비 인하 반영 미흡으로 운송업체 수익성 개선 가능성 있음. 당국의 요금 규제 강화 가능성 주시 필요",
-      "stage_reason": "교통 운영 중이며 요금 정책 조정 단계",
+      "milestone": "운영 단계 중 요금 현실화 조정",
+      "next_watch": "연료비 변동에 따른 운송요금 인하율 모니터링",
+      "insight": "운영 단계에서 요금 정책 조정 중. 연료비 하락에도 불구하고 대부분 운송업체가 인상 유지로 규제 당국 개입 필요. 장기 운영 안정성 확보 단계.",
+      "stage_reason": "상업운전 중이며 요금 정책 운영·관리 단계",
       "haiku_used": true,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-21",
@@ -1463,7 +1703,7 @@
       "source": "vietnamplus",
       "url": "https://en.vietnamplus.vn/quang-tri-breaks-ground-on-wind-power-plant-post357539.vnp",
       "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-TRAN-2055",
+      "ctx_plans": "",
       "plan_id": "VN-TRAN-2055",
       "rule_stage": "CONSTRUCTION",
       "rule_conf": 0.976,
@@ -1474,7 +1714,31 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.98)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
+    },
+    {
+      "date": "2026-12-21",
+      "province": "",
+      "sector": "Transport",
+      "title_ko": "베트남 탄소 시장은 녹색 투자 기회를 열어줍니다",
+      "title_en": "Vietnam’s carbon market opens up opportunities for green investment",
+      "summary_ko": "베트남 국내 탄소거래소 시범운영(2026년 6월 개시)이 7건 거래 달성. 사업규모: 1,210톤 VN2025 배출권, 161백만 VND(약 6,200 USD) 규모. 진행단계: 운영 중. 주요기관: 농업환경부 기후변화국. 차기일정: 국가 탄소시장 공식 확대 추진 예정. 녹색투자 및 국제 기후재정 유치 기대.",
+      "summary_en": "Vietnam has recorded seven transactions on its domestic carbon exchange since its pilot operation was officially launched in late June, marking an important step towards establishing a national carbon market and attracting international climate finance. Vietnam reviews efforts in advancing cooperati",
+      "source": "vietnamplus",
+      "url": "https://en.vietnamplus.vn/vietnams-carbon-market-opens-up-opportunities-for-green-investment-post357541.vnp",
+      "ctx_grade": "MEDIUM",
+      "ctx_plans": "",
+      "plan_id": "VN-TRAN-2055",
+      "rule_stage": "TENDERING",
+      "rule_conf": 0.647,
+      "stage": "OPERATION",
+      "confidence": 0.95,
+      "milestone": "국내 탄소거래소 시범운영 개시(2026.6) 및 7건 거래 달성",
+      "next_watch": "국가 탄소시장 공식 확대 추진 및 국제 기후재정 유치 규모",
+      "insight": "탄소시장 시범운영 성공으로 녹색투자 기반 조성. 국가 공식 확대 단계에서 대규모 국제 자금 유입 예상",
+      "stage_reason": "시범운영 중이며 거래 실적 달성으로 운영 단계 확인",
+      "haiku_used": true,
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-21",
@@ -1487,7 +1751,7 @@
       "source": "vneconomy",
       "url": "https://vneconomy.vn/pvep-doi-moi-tu-duy-quan-tri-du-an-no-luc-hoan-thanh-cao-nhat-chi-tieu-khai-thac-nam-2026.htm",
       "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-URB-METRO-2030",
+      "ctx_plans": "",
       "plan_id": "VN-URB-METRO-2030",
       "rule_stage": "PLANNING",
       "rule_conf": 1.0,
@@ -1498,31 +1762,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
-    },
-    {
-      "date": "2026-12-22",
-      "province": "Da Nang",
-      "sector": "Transport",
-      "title_ko": "베트남에서 가장 살기 좋은 도시는 공항 관문과 Dragon Bridge 서쪽에 서로 다른 층에 2개의 교차로를 건설할 계획이며, 지하 주차장과 결합된 2개의 공원을 추가로 건설할 계획입니다.",
-      "title_en": "The most livable city in Vietnam plans to build 2 intersections at different levels at the airport gateway and west of Dragon Bridge, with 2 more parks combined with underground parking.",
-      "summary_ko": "베트남 가장 살기 좋은 도시에서 공항 진입로와 용다리 서쪽에 2개의 입체교차로 건설 계획. 2개 공원과 지하주차장을 복합 개발. 사업명: 다층 교차로·공원 복합 개발사업. 규모: 2개 입체교차로·2개 공원·지하주차장. 단계: 계획. 주요기관: 베트남 도시개발 담당부처. 일정: 2026년 추진 중.",
-      "summary_en": "Two traffic projects in the Nguyen Van Linh - Nguyen Tri Phuong area and the west of Dragon Bridge are being completed by Da Nang with investment proposal documents, expected to start construction in the fourth quarter of 2027 and the first quarter of 2028, respectively.",
-      "source": "cafef",
-      "url": "https://cafef.vn/thanh-pho-dang-song-bac-nhat-viet-nam-du-kien-xay-2-nut-giao-khac-muc-tai-cua-ngo-san-bay-va-phia-tay-cau-rong-co-them-2-cong-vien-ket-hop-bai-do-xe-ngam-188261222093232762.chn",
-      "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-URB-METRO-2030",
-      "plan_id": "VN-URB-METRO-2030",
-      "rule_stage": "CONSTRUCTION",
-      "rule_conf": 0.997,
-      "stage": "CONSTRUCTION",
-      "confidence": 0.997,
-      "milestone": "착공·건설 진행 중",
-      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
-      "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 1.00)",
-      "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-22",
@@ -1535,7 +1775,7 @@
       "source": "vneconomy",
       "url": "https://vneconomy.vn/hue-huong-toi-tro-thanh-do-thi-di-san-van-hoa-sinh-thai.htm",
       "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-URB-METRO-2030",
+      "ctx_plans": "",
       "plan_id": "VN-URB-METRO-2030",
       "rule_stage": "PLANNING",
       "rule_conf": 1.0,
@@ -1546,31 +1786,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
-    },
-    {
-      "date": "2026-12-23",
-      "province": "Ho Chi Minh City",
-      "sector": "General",
-      "title_ko": "도시. 호치민, AI와 디지털 트윈을 적용해 도시 홍수 예측 및 제어",
-      "title_en": "City. Ho Chi Minh applies AI and digital twins to forecast and control urban flooding",
-      "summary_ko": "호찌민시가 AI와 디지털 쌍둥이 기술을 활용하여 도시 침수 현상을 예측하고 제어하는 시스템을 도입했습니다. 이는 기후변화로 인한 침수 피해를 줄이기 위한 스마트 도시 인프라 구축 사례입니다.",
-      "summary_en": "With urban flooding increasingly affected by heavy rains, high tides, upstream floods and land subsidence, the city. Ho Chi Minh City is researching and applying artificial intelligence (AI), big data and digital twin technology to improve forecasting, early warning and drainage system management capabilities.",
-      "source": "Moi truong & Cuoc song",
-      "url": "https://moitruong.net.vn/tp-ho-chi-minh-ung-dung-ai-ban-sao-so-de-du-bao-va-kiem-soat-ngap-do-thi-105648.html",
-      "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-URB-METRO-2030",
-      "plan_id": "VN-URB-METRO-2030",
-      "rule_stage": "CONSTRUCTION",
-      "rule_conf": 1.0,
-      "stage": "CONSTRUCTION",
-      "confidence": 1.0,
-      "milestone": "착공·건설 진행 중",
-      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
-      "insight": "",
-      "stage_reason": "규칙기반 (신뢰도 1.00)",
-      "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-24",
@@ -1589,12 +1805,12 @@
       "rule_conf": 0.0,
       "stage": "UNKNOWN",
       "confidence": 0.95,
-      "milestone": "해당 없음",
-      "next_watch": "베트남 도시철도 관련 기사 추적 필요",
-      "insight": "기사는 에너지 효율적 데이터센터 개발 경쟁에 관한 것으로 베트남 인프라 사업과 무관함",
-      "stage_reason": "VN-URB-METRO-2030과 완전히 무관한 주제",
+      "milestone": "해당 사항 없음",
+      "next_watch": "베트남 도시철도 사업 관련 기사 추적",
+      "insight": "본 기사는 스위스 제네바의 데이터센터 에너지 효율 경쟁에 관한 내용으로, VN-URB-METRO-2030 베트남 도시철도 인프라 사업과 무관함",
+      "stage_reason": "베트남 도시철도와 완전히 무관한 기사",
       "haiku_used": true,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-24",
@@ -1607,7 +1823,7 @@
       "source": "nhandan_vn",
       "url": "https://nhandan.vn/khanh-thanh-tuong-dai-bac-ho-voi-chien-si-bien-phong-post1012811.html",
       "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-URB-METRO-2030",
+      "ctx_plans": "",
       "plan_id": "VN-URB-METRO-2030",
       "rule_stage": "CONSTRUCTION",
       "rule_conf": 1.0,
@@ -1618,7 +1834,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-24",
@@ -1631,7 +1847,7 @@
       "source": "nhandan_vn",
       "url": "https://nhandan.vn/dua-thuong-mai-dien-tu-ve-xa-post1012906.html",
       "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-URB-METRO-2030",
+      "ctx_plans": "",
       "plan_id": "VN-URB-METRO-2030",
       "rule_stage": "OPERATION",
       "rule_conf": 1.0,
@@ -1642,7 +1858,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-25",
@@ -1655,7 +1871,7 @@
       "source": "vietnamplus",
       "url": "https://www.vietnamplus.vn/chay-nha-4-tang-trong-dem-giang-sinh-khien-4-nguoi-bi-thuong-post1156696.vnp",
       "ctx_grade": "MEDIUM",
-      "ctx_plans": "VN-URB-METRO-2030",
+      "ctx_plans": "",
       "plan_id": "VN-URB-METRO-2030",
       "rule_stage": "PLANNING",
       "rule_conf": 1.0,
@@ -1666,7 +1882,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-21",
@@ -1690,7 +1906,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 1.00)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     },
     {
       "date": "2026-12-21",
@@ -1714,7 +1930,7 @@
       "insight": "",
       "stage_reason": "규칙기반 (신뢰도 0.78)",
       "haiku_used": false,
-      "analyzed_at": "2026-12-26 07:01"
+      "analyzed_at": "2026-12-28 21:20"
     }
   ]
 }
