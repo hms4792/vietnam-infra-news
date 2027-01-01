@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 18:24",
+  "generated_at": "2027-01-01 18:44",
   "plans": {
     "VN-SWM-NATIONAL-2030": {
       "plan_id": "VN-SWM-NATIONAL-2030",
@@ -59,11 +59,18 @@
       "title_ko": "VN-WAT-RESOURCES",
       "sector": "Water Supply/Drainage",
       "area": "환경 인프라 (Environment)",
-      "current_stage": "TENDERING",
-      "stage_label_ko": "입찰·계약 단계",
-      "stage_color": "F59E0B",
-      "stage_order": 2,
+      "current_stage": "CONSTRUCTION",
+      "stage_label_ko": "건설·시공 단계",
+      "stage_color": "EF4444",
+      "stage_order": 3,
       "stage_history": [
+        {
+          "date": "2026-12-31",
+          "stage": "CONSTRUCTION",
+          "milestone": "2027년 완공 목표",
+          "source": "znews_vn",
+          "title_ko": "훌륭한 프로젝트는 2027년에 완료될 것으로 예상됩니다."
+        },
         {
           "date": "2026-12-30",
           "stage": "TENDERING",
@@ -79,11 +86,11 @@
           "title_ko": "베트남은 처음으로 33톤에 달하는 특수 기계를 사용해 거의 18km에 달하는 경전철 노선을 건설했습니다."
         }
       ],
-      "next_watch": "낙찰자 선정 및 계약 서명 일정 확인",
-      "latest_insight": "",
-      "latest_article_date": "2026-12-30",
-      "article_count": 3,
-      "haiku_count": 0,
+      "next_watch": "롱탄공항, 하노이순환도로4번, 홍강교량, 푸꾸옥APEC인프라 준공 일정",
+      "latest_insight": "다중 대규모 인프라 동시 완공 추진 중. 2027년 목표 달성 시 베트남 인프라 투자 신뢰도 제고 예상",
+      "latest_article_date": "2026-12-31",
+      "article_count": 4,
+      "haiku_count": 1,
       "kpi_targets": []
     },
     "VN-WAT-URBAN": {
@@ -91,11 +98,18 @@
       "title_ko": "VN-WAT-URBAN",
       "sector": "Water Supply/Drainage",
       "area": "환경 인프라 (Environment)",
-      "current_stage": "TENDERING",
-      "stage_label_ko": "입찰·계약 단계",
-      "stage_color": "F59E0B",
-      "stage_order": 2,
+      "current_stage": "CONSTRUCTION",
+      "stage_label_ko": "건설·시공 단계",
+      "stage_color": "EF4444",
+      "stage_order": 3,
       "stage_history": [
+        {
+          "date": "2026-12-31",
+          "stage": "CONSTRUCTION",
+          "milestone": "2027년 완공 목표 설정",
+          "source": "znews_vn",
+          "title_ko": "훌륭한 프로젝트는 2027년에 완료될 것으로 예상됩니다."
+        },
         {
           "date": "2026-12-30",
           "stage": "TENDERING",
@@ -111,11 +125,11 @@
           "title_ko": "베트남은 처음으로 33톤에 달하는 특수 기계를 사용해 거의 18km에 달하는 경전철 노선을 건설했습니다."
         }
       ],
-      "next_watch": "낙찰자 선정 및 계약 서명 일정 확인",
-      "latest_insight": "",
-      "latest_article_date": "2026-12-30",
-      "article_count": 3,
-      "haiku_count": 0,
+      "next_watch": "2027년 상반기 준공 일정 모니터링",
+      "latest_insight": "롱탄공항, 하노이 순환도로 등 주요 인프라 동시 완공 추진. 푸꾸옥 APEC 인프라 지원으로 정치적 우선순위 높음",
+      "latest_article_date": "2026-12-31",
+      "article_count": 4,
+      "haiku_count": 1,
       "kpi_targets": []
     },
     "VN-WW-2030": {
@@ -134,12 +148,19 @@
           "milestone": "정책·법령 발표",
           "source": "Unknown",
           "title_ko": "None"
+        },
+        {
+          "date": "2026-12-28",
+          "stage": "CONSTRUCTION",
+          "milestone": "착공·건설 진행 중",
+          "source": "Moi truong & Cuoc song",
+          "title_ko": "하노이: 하동구는 밝은 - 녹색 - 깨끗하고 아름다운 도시 지역을 목표로 환경 위생 방법을 혁신합니다."
         }
       ],
       "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
       "latest_article_date": "None",
-      "article_count": 5,
+      "article_count": 6,
       "haiku_count": 0,
       "kpi_targets": []
     },
@@ -148,15 +169,22 @@
       "title_ko": "VN-PWR-PDP8-LNG",
       "sector": "Power",
       "area": "에너지·전력 (Energy & Power)",
-      "current_stage": "UNKNOWN",
-      "stage_label_ko": "단계 미확정",
-      "stage_color": "9CA3AF",
-      "stage_order": 0,
+      "current_stage": "COMPLETION",
+      "stage_label_ko": "준공·개통 완료",
+      "stage_color": "10B981",
+      "stage_order": 4,
       "stage_history": [
+        {
+          "date": "2027-01-01",
+          "stage": "COMPLETION",
+          "milestone": "준공·운영 개시",
+          "source": "qdnd_vn",
+          "title_ko": "Tien Phong 마라톤 - Dien Bien에 4,500명 이상의 선수가 참가했습니다."
+        },
         {
           "date": "2026-12-29",
           "stage": "UNKNOWN",
-          "milestone": "디지털 서명 보급률 70.6% 달성",
+          "milestone": "해당 없음",
           "source": "vietnamnet",
           "title_ko": "베트남 성인의 70.6% 이상이 디지털 서명과 전자 서명을 가지고 있습니다."
         },
@@ -170,14 +198,14 @@
         {
           "date": "2026-12-25",
           "stage": "UNKNOWN",
-          "milestone": "해당 없음",
+          "milestone": "인프라사업 무관",
           "source": "kenh14",
           "title_ko": "아이폰은 아이폰 듀오보다 더 살 가치가 있다"
         }
       ],
-      "next_watch": "LNG 사업과 무관한 디지털 행정 뉴스",
-      "latest_insight": "본 기사는 베트남의 디지털 서명 인증서 보급 현황으로, VN-PWR-PDP8-LNG 사업과 직접적 연관성이 없습니다.",
-      "latest_article_date": "2026-12-29",
+      "next_watch": "상업운전 성과 지표 (처리량·발전량) 첫 보고",
+      "latest_insight": "",
+      "latest_article_date": "2027-01-01",
       "article_count": 5,
       "haiku_count": 2,
       "kpi_targets": []
@@ -187,15 +215,22 @@
       "title_ko": "VN-PWR-PDP8-NUCLEAR",
       "sector": "Power",
       "area": "에너지·전력 (Energy & Power)",
-      "current_stage": "UNKNOWN",
-      "stage_label_ko": "단계 미확정",
-      "stage_color": "9CA3AF",
-      "stage_order": 0,
+      "current_stage": "COMPLETION",
+      "stage_label_ko": "준공·개통 완료",
+      "stage_color": "10B981",
+      "stage_order": 4,
       "stage_history": [
+        {
+          "date": "2027-01-01",
+          "stage": "COMPLETION",
+          "milestone": "준공·운영 개시",
+          "source": "qdnd_vn",
+          "title_ko": "Tien Phong 마라톤 - Dien Bien에 4,500명 이상의 선수가 참가했습니다."
+        },
         {
           "date": "2026-12-29",
           "stage": "UNKNOWN",
-          "milestone": "디지털 서명 인증서 발급 현황",
+          "milestone": "디지털 인증서 70.6% 보급",
           "source": "vietnamnet",
           "title_ko": "베트남 성인의 70.6% 이상이 디지털 서명과 전자 서명을 가지고 있습니다."
         },
@@ -209,7 +244,7 @@
         {
           "date": "2026-12-25",
           "stage": "PLANNING",
-          "milestone": "원자력 안전 인력 확충 계획 수립",
+          "milestone": "원자력 안전 인력 확충 계획",
           "source": "vietstock",
           "title_ko": "베트남은 원자력 안전을 평가하기 위해 더 많은 전문가가 필요하다"
         },
@@ -221,9 +256,9 @@
           "title_ko": "아이폰은 아이폰 듀오보다 더 살 가치가 있다"
         }
       ],
-      "next_watch": "원전 사업과의 연관성 확인 필요",
-      "latest_insight": "기사는 디지털 인증 인프라 현황을 다루며, VN-PWR-PDP8-NUCLEAR 원전 사업과 직접 관련 없음",
-      "latest_article_date": "2026-12-29",
+      "next_watch": "상업운전 성과 지표 (처리량·발전량) 첫 보고",
+      "latest_insight": "",
+      "latest_article_date": "2027-01-01",
       "article_count": 6,
       "haiku_count": 3,
       "kpi_targets": []
@@ -233,11 +268,18 @@
       "title_ko": "VN-PWR-PDP8-RENEWABLE",
       "sector": "Power",
       "area": "에너지·전력 (Energy & Power)",
-      "current_stage": "UNKNOWN",
-      "stage_label_ko": "단계 미확정",
-      "stage_color": "9CA3AF",
-      "stage_order": 0,
+      "current_stage": "COMPLETION",
+      "stage_label_ko": "준공·개통 완료",
+      "stage_color": "10B981",
+      "stage_order": 4,
       "stage_history": [
+        {
+          "date": "2027-01-01",
+          "stage": "COMPLETION",
+          "milestone": "준공·운영 개시",
+          "source": "qdnd_vn",
+          "title_ko": "Tien Phong 마라톤 - Dien Bien에 4,500명 이상의 선수가 참가했습니다."
+        },
         {
           "date": "2026-12-29",
           "stage": "UNKNOWN",
@@ -255,23 +297,16 @@
         {
           "date": "2026-12-25",
           "stage": "UNKNOWN",
-          "milestone": "인프라 사업 무관",
+          "milestone": "인프라 사업과 무관",
           "source": "kenh14",
           "title_ko": "아이폰은 아이폰 듀오보다 더 살 가치가 있다"
-        },
-        {
-          "date": "2026-12-24",
-          "stage": "PLANNING",
-          "milestone": "2030년 이전 전력생산 프로젝트 우선순위 결정",
-          "source": "dantri_vn",
-          "title_ko": "부총리는 어떤 상황에서도 전력이 부족하지 않도록 당부했다."
         }
       ],
-      "next_watch": "전자정부 인프라 고도화 추적",
-      "latest_insight": "본 기사는 재정재정부 디지털 서명 보급 현황으로, VN-PWR-PDP8-RENEWABLE(재생에너지) 사업과 무관합니다.",
-      "latest_article_date": "2026-12-29",
-      "article_count": 6,
-      "haiku_count": 3,
+      "next_watch": "상업운전 성과 지표 (처리량·발전량) 첫 보고",
+      "latest_insight": "",
+      "latest_article_date": "2027-01-01",
+      "article_count": 5,
+      "haiku_count": 2,
       "kpi_targets": []
     },
     "VN-OG-2030": {
@@ -287,7 +322,7 @@
         {
           "date": "2026-12-30",
           "stage": "UNKNOWN",
-          "milestone": "베트남 국영석유그룹 AAA 신용등급 획득",
+          "milestone": "베트남 국영석유의 AAA 신용등급 획득",
           "source": "vir_vn",
           "title_ko": "Petrolimex, S I 등급 평가에서 최고 신용등급 확보"
         },
@@ -306,8 +341,8 @@
           "title_ko": "하띤(Ha Tinh) Vung Ang LNG 터미널 프로젝트 건설 시작"
         }
       ],
-      "next_watch": "유가 변동에 따른 경영 안정성 모니터링",
-      "latest_insight": "석유회사의 신용등급 향상은 인프라 사업과 무관. VN-OG-2030 사업 진행 현황 정보 없음",
+      "next_watch": "석유·가스 인프라 투자 계획 공시",
+      "latest_insight": "높은 신용등급은 에너지 인프라 프로젝트 자금조달 용이성 강화. 베트남의 에너지 인프라 투자 여력 개선 신호",
       "latest_article_date": "2026-12-30",
       "article_count": 3,
       "haiku_count": 2,
@@ -329,34 +364,13 @@
           "milestone": "정책·법령 발표",
           "source": "vietnamplus",
           "title_ko": "크리스마스 이브에 4층 주택에서 화재가 발생해 4명이 부상당했다."
-        },
-        {
-          "date": "2026-12-24",
-          "stage": "UNKNOWN",
-          "milestone": "해당 사항 없음",
-          "source": "menafn",
-          "title_ko": "보다 에너지 효율적인 데이터 센터를 개발하기 위한 경쟁"
-        },
-        {
-          "date": "2026-12-24",
-          "stage": "CONSTRUCTION",
-          "milestone": "착공·건설 진행 중",
-          "source": "nhandan_vn",
-          "title_ko": "\"국경수비대 병사들과 함께한 호 아저씨\" 기념비 제막식"
-        },
-        {
-          "date": "2026-12-24",
-          "stage": "OPERATION",
-          "milestone": "운영 성과 업데이트",
-          "source": "nhandan_vn",
-          "title_ko": "전자상거래를 공동체에 도입"
         }
       ],
       "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
       "latest_article_date": "2026-12-25",
-      "article_count": 4,
-      "haiku_count": 1,
+      "article_count": 1,
+      "haiku_count": 0,
       "kpi_targets": []
     },
     "VN-IP-NORTH-2030": {
@@ -364,24 +378,17 @@
       "title_ko": "VN-IP-NORTH-2030",
       "sector": "Industrial Parks",
       "area": "도시·교통·산업 (Urban & Transport)",
-      "current_stage": "CONSTRUCTION",
-      "stage_label_ko": "건설·시공 단계",
-      "stage_color": "EF4444",
-      "stage_order": 3,
+      "current_stage": "PLANNING",
+      "stage_label_ko": "계획·승인 단계",
+      "stage_color": "3B82F6",
+      "stage_order": 1,
       "stage_history": [
         {
-          "date": "None",
-          "stage": "CONSTRUCTION",
-          "milestone": "착공·건설 진행 중",
-          "source": "Hanoi Times",
-          "title_ko": "호아팟, 베트남 북부에 미화 1억 3천만 달러 규모의 산업단지 건설"
-        },
-        {
-          "date": "2026-12-30",
+          "date": "2027-01-01",
           "stage": "PLANNING",
           "milestone": "정책·법령 발표",
-          "source": "vir_vn",
-          "title_ko": "COSMOPARK는 친환경 산업 및 첨단 기술 개발로의 전환을 수용합니다."
+          "source": "Moi truong & Cuoc song",
+          "title_ko": "도시. 호치민, 생태산업단지 변화 촉진"
         },
         {
           "date": "2026-12-30",
@@ -393,9 +400,16 @@
         {
           "date": "2026-12-29",
           "stage": "CONSTRUCTION",
-          "milestone": "다낭 공항 인프라 업그레이드 사업 추진 중",
+          "milestone": "다낭 공항 인프라 업그레이드 사업 진행 중",
           "source": "vietnamplus",
           "title_ko": "다낭, 경제 성장의 돌파구를 마련하다"
+        },
+        {
+          "date": "2026-12-28",
+          "stage": "PLANNING",
+          "milestone": "데이터센터·항만물류 프로젝트 승인",
+          "source": "Vietnam Investment Review",
+          "title_ko": "호치민시, 2026년 FDI 220억 달러 유치"
         },
         {
           "date": "2026-12-25",
@@ -405,11 +419,11 @@
           "title_ko": "새로운 성장의 물결을 맞이하는 산업용 부동산 시장"
         }
       ],
-      "next_watch": "공정률 업데이트 및 준공 예정일 변경 여부",
+      "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
-      "latest_article_date": "None",
+      "latest_article_date": "2027-01-01",
       "article_count": 8,
-      "haiku_count": 1,
+      "haiku_count": 2,
       "kpi_targets": []
     },
     "VN-TRAN-2055": {
@@ -437,25 +451,32 @@
           "title_ko": "현지화 추진으로 섬유의류산업에 새로운 성장 기회 열어"
         },
         {
-          "date": "2026-12-24",
-          "stage": "CONSTRUCTION",
-          "milestone": "착공·건설 진행 중",
-          "source": "vietnamplus",
-          "title_ko": "크리스마스는 더 나은 미래를 건설하는 지역사회에 따뜻함과 화합을 가져다줍니다."
+          "date": "2026-12-25",
+          "stage": "OPERATION",
+          "milestone": "생체인식 게이트, CT 스캐너 등 첨단 기술 도입 완료",
+          "source": "VnExpress International",
+          "title_ko": "베트남 최대 공항인 롱탄(Long Thanh) 공항에 생체인식 게이트, CT 스캐너, 첨단 기술 '두뇌' 지원"
         },
         {
-          "date": "2026-12-24",
+          "date": "2026-12-25",
+          "stage": "COMPLETION",
+          "milestone": "ORAT 프로그램 시뮬레이션 완료",
+          "source": "vietnamnet",
+          "title_ko": "Long Thanh 공항에서 200명의 승객을 태운 국제선 시뮬레이션"
+        },
+        {
+          "date": "2026-12-25",
           "stage": "OPERATION",
           "milestone": "운영 성과 업데이트",
           "source": "vietnamplus",
-          "title_ko": "적극적인 재정 관리로 베트남의 2026년 성장 지원"
+          "title_ko": "과학과 기술을 주류 경제 성장에 접목"
         }
       ],
       "next_watch": "낙찰자 선정 및 계약 서명 일정 확인",
       "latest_insight": "",
       "latest_article_date": "2026-12-25",
       "article_count": 8,
-      "haiku_count": 0,
+      "haiku_count": 2,
       "kpi_targets": []
     },
     "VN-URB-METRO-2030": {
@@ -474,34 +495,13 @@
           "milestone": "정책·법령 발표",
           "source": "vietnamplus",
           "title_ko": "크리스마스 이브에 4층 주택에서 화재가 발생해 4명이 부상당했다."
-        },
-        {
-          "date": "2026-12-24",
-          "stage": "UNKNOWN",
-          "milestone": "해당사항 없음",
-          "source": "menafn",
-          "title_ko": "보다 에너지 효율적인 데이터 센터를 개발하기 위한 경쟁"
-        },
-        {
-          "date": "2026-12-24",
-          "stage": "CONSTRUCTION",
-          "milestone": "착공·건설 진행 중",
-          "source": "nhandan_vn",
-          "title_ko": "\"국경수비대 병사들과 함께한 호 아저씨\" 기념비 제막식"
-        },
-        {
-          "date": "2026-12-24",
-          "stage": "OPERATION",
-          "milestone": "운영 성과 업데이트",
-          "source": "nhandan_vn",
-          "title_ko": "전자상거래를 공동체에 도입"
         }
       ],
       "next_watch": "입찰 공고 또는 EPC 계약 발표 여부 확인",
       "latest_insight": "",
       "latest_article_date": "2026-12-25",
-      "article_count": 4,
-      "haiku_count": 1,
+      "article_count": 1,
+      "haiku_count": 0,
       "kpi_targets": []
     }
   }
